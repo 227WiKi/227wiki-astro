@@ -4,6 +4,7 @@ import { z } from "astro/zod";
 import { liveShows, livePerformer, liveReference } from "./lib/live-schema";
 import { checkSongClassification, songCoverOf, songOrigin, songVersions } from "./lib/song-schema";
 import { songLyricsSchema } from "./lib/song-lyrics";
+import { bonusMedia } from "./lib/bonus-media-schema";
 
 const memberPhotoPath = z.string().min(1).regex(
   /^(?!\/)(?![a-z][a-z0-9+.-]*:)(?!.*(?:^|\/)\.\.(?:\/|$))[^\\?#]+$/i,
@@ -127,12 +128,6 @@ const releaseTrack = z.object({
 const audioDisc = z.object({
   label: z.string().min(1).optional(),
   tracks: z.array(releaseTrack).min(1),
-});
-
-const bonusMedia = z.object({
-  medium: z.enum(["dvd", "bluray"]),
-  label: z.string().min(1).optional(),
-  items: z.array(z.string().min(1)).min(1),
 });
 
 const edition = z.object({

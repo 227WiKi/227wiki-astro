@@ -1,0 +1,46 @@
+---
+import { CalendarDays, MapPin } from "lucide-react";
+import type { MediaContentRow } from "@/lib/releases";
+
+interface Props { rows: MediaContentRow[]; label: string; }
+const { rows, label } = Astro.props;
+const hasDuration = rows.some(({ duration }) => Boolean(duration));
+---
+
+<div class="media-contents min-w-0 rounded-xl border">
+  <table class="w-full table-fixed border-collapse text-sm">
+    <caption class="sr-only">{label}</caption>
+    <thead class="bg-muted/50 text-left text-muted-foreground">
+      <tr>
+        <th scope="col" class="w-12 px-3 py-3 font-medium">No.</th>
+        <th scope="col" class="px-3 py-3 font-medium">Title</th>
+        {hasDuration && <th scope="col" class="w-24 px-3 py-3 text-right font-medium">Duration</th>}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((row, index) => (
+        <tr class="border-t align-top">
+          <td class="px-3 py-3 tabular-nums text-muted-foreground">{row.number ?? index + 1}</td>
+          <th scope="row" class="px-3 py-3 text-left font-normal [overflow-wrap:anywhere]">
+            {row.href ? (
+              <a href={row.href} class:list={["block rounded-sm", !row.offVocal && "font-medium"]} lang="ja">{row.title}</a>
+            ) : (
+              <span class:list={["block whitespace-pre-line", row.offVocal ? "text-muted-foreground" : !row.unstructured && "font-medium"]} lang="ja">{row.title}</span>
+            )}
+            {row.titleZh && row.titleZh !== row.title && <span class="mt-1 block text-xs text-muted-foreground">{row.titleZh}</span>}
+            {row.subtitle && <span class="mt-1 block">{row.subtitle}</span>}
+            {row.description && <span class="mt-1 block whitespace-pre-line">{row.description}</span>}
+            {row.date && <span class="mt-1 flex items-start gap-2 text-muted-foreground"><CalendarDays className="mt-1 size-4 shrink-0" aria-hidden="true" /><span><span class="sr-only">演出日期：</span><time datetime={row.date}>{row.date}</time></span></span>}
+            {row.venue && <span class="mt-1 flex items-start gap-2 text-muted-foreground"><MapPin className="mt-1 size-4 shrink-0" aria-hidden="true" /><span><span class="sr-only">会场：</span>{row.venue}</span></span>}
+          </th>
+          {hasDuration && <td class="px-3 py-3 text-right tabular-nums text-muted-foreground [overflow-wrap:anywhere]">{row.duration}</td>}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style>
+  /* Override WikiArticle's generic scrolling table; titles wrap within the page. */
+  .media-contents table { display: table; }
+</style>

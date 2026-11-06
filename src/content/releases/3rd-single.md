@@ -35,9 +35,11 @@ editions:
             variant: off-vocal
     bonusMedia:
       - medium: dvd
-        items:
-          - 理解者 -music video-
-          - 理解者 -music video making-
+        contents:
+          - number: 1
+            title: 理解者 -music video-
+          - number: 2
+            title: 理解者 -music video making-
   - id: type-b
     name: 初回仕様限定盤 Type-B
     catalogNumber: SRCL-9893〜9894
@@ -65,9 +67,11 @@ editions:
             variant: off-vocal
     bonusMedia:
       - medium: dvd
-        items:
-          - 22/7 割り切れないライブ ～シャンプーの匂いがした～ @ディファ有明 (2018.2.27)
-          - 22/7 割り切れないライブ ～シャンプーの匂いがした～ making
+        contents:
+          - number: 1
+            title: 22/7 割り切れないライブ ～シャンプーの匂いがした～ @ディファ有明 (2018.2.27)
+          - number: 2
+            title: 22/7 割り切れないライブ ～シャンプーの匂いがした～ making
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-9895

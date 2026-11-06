@@ -1,6 +1,8 @@
 ---
 import TrackList from "./TrackList.astro";
-import { editionAnchor, type ReleaseEdition } from "@/lib/releases";
+import BonusMediaList from "./BonusMediaList.astro";
+import { ChevronRight } from "lucide-react";
+import { audioDiscLabel, bonusMediaLabel, editionAnchor, type ReleaseEdition } from "@/lib/releases";
 import { resourceUrl } from "@/lib/assets";
 
 interface Props { edition: ReleaseEdition; defaultOpen?: boolean; }
@@ -11,7 +13,7 @@ const anchor = editionAnchor(edition.id);
 <details open={defaultOpen} class="edition-section group mt-6 min-w-0 border-t">
   <summary id={anchor} class="flex cursor-pointer list-none items-start gap-3 rounded-lg py-4 outline-none transition-colors duration-(--duration-fast,130ms) ease-(--ease-out-subtle) hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
     <h3 class="flex min-w-0 flex-1 items-start gap-3">
-      <span aria-hidden="true" class="disclosure-arrow mt-1 shrink-0 text-sm transition-transform duration-(--duration-normal,170ms) ease-(--ease-out-subtle) group-open:rotate-90">▶</span>
+      <ChevronRight aria-hidden="true" className="disclosure-arrow mt-1 size-4 shrink-0 text-muted-foreground transition-transform duration-(--duration-normal,170ms) ease-(--ease-out-subtle) group-open:rotate-90" />
       <span class="flex min-w-0 flex-1 flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <span>{edition.name}</span>
         {edition.catalogNumber && <span class="text-sm font-normal text-muted-foreground">{edition.catalogNumber}</span>}
@@ -23,14 +25,14 @@ const anchor = editionAnchor(edition.id);
       {edition.cover && <img src={resourceUrl(edition.cover)} alt={`${edition.name}封面`} width="160" height="160" loading="lazy" decoding="async" class="size-28 rounded-lg border object-cover" />}
       {edition.audioDiscs.map((disc, index) => (
         <section aria-labelledby={`${anchor}-disc-${index + 1}`} class="min-w-0">
-          <h4 id={`${anchor}-disc-${index + 1}`} class="mb-3 font-heading text-base font-semibold">{disc.label ?? `Disc ${index + 1}`}</h4>
-          <TrackList tracks={disc.tracks} label={`${edition.name} ${disc.label ?? `Disc ${index + 1}`}`} />
+          <h4 id={`${anchor}-disc-${index + 1}`} class="mb-3 font-heading text-base font-semibold">{audioDiscLabel(disc, index, edition.audioDiscs.length)}</h4>
+          <TrackList tracks={disc.tracks} label={`${edition.name} ${audioDiscLabel(disc, index, edition.audioDiscs.length)}`} />
         </section>
       ))}
       {edition.bonusMedia?.map((media, index) => (
-        <section aria-labelledby={`${anchor}-bonus-${index + 1}`} class="min-w-0 rounded-xl border bg-muted/30 px-4 py-3 text-sm">
-          <h4 id={`${anchor}-bonus-${index + 1}`} class="font-heading text-base font-semibold">{media.medium === "dvd" ? "DVD" : "Blu-ray"}{media.label && ` ${media.label}`}</h4>
-          <ul>{media.items.map((item) => <li>{item}</li>)}</ul>
+        <section aria-labelledby={`${anchor}-bonus-${index + 1}`} class="min-w-0">
+          <h4 id={`${anchor}-bonus-${index + 1}`} class="mb-3 font-heading text-base font-semibold">{bonusMediaLabel(media, index, edition.bonusMedia ?? [])}</h4>
+          <BonusMediaList media={media} label={`${edition.name} ${bonusMediaLabel(media, index, edition.bonusMedia ?? [])}`} />
         </section>
       ))}
     </div>

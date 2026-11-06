@@ -5,6 +5,10 @@ import fs from "node:fs";
 
 /** Files covered by source checks; inherited styles and rendered layout still need review. */
 export const RULED_FILES = [
+  "src/components/wiki/release/EditionSection.astro",
+  "src/components/wiki/release/TrackList.astro",
+  "src/components/wiki/release/BonusMediaList.astro",
+  "src/components/wiki/release/MediaContentsTable.astro",
   "src/components/wiki/song/LyricsSection.astro",
   "src/pages/discography/songs/[slug].astro",
   "src/components/wiki/song/ListeningLinks.astro",
