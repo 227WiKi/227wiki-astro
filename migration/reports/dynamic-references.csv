@@ -1,0 +1,30 @@
+old_key,bucket,source_file,line_number,column_number,reference_type,reference_value,reference_status,dynamic_prefix,scope
+,227wiki,README.md,8,1,DYNAMIC_CONSUMER,- TypeScript strict；`@/*` 对应 `src/*`。站点、栏目和资源配置集中于 `src/config/site.ts`，资源地址由 `resourceUrl(path)` 生成。,REVIEW,,SUPPORTING_ONLY
+,227wiki,README.md,26,9,DYNAMIC_PATH,photo/avatar/{activeSet}/{member.id}.jpg,REVIEW,photo/avatar/,SUPPORTING_ONLY
+,227wiki,README.md,27,9,DYNAMIC_PATH,photo/avatar/graduated/{member.id}.jpg,REVIEW,photo/avatar/graduated/,SUPPORTING_ONLY
+,227wiki,README.md,30,1,DYNAMIC_CONSUMER,新单曲的头像全部上传后再修改 `activeSet`；不会根据发行日期自动切换。`memberAvatarPath()` 只返回相对路径，完整地址仍通过 `resourceUrl()` 生成，不回退到宣传照。`MemberAvatar` 统一显示比例和尺寸。成员索引及个人详情页原有的 `avatar` 字段与宣传照逻辑未迁移。,REVIEW,,SUPPORTING_ONLY
+,227wiki,src/components/wiki/MemberCard.astro,16,1,DYNAMIC_CONSUMER,const photoUrl = photoPath ? resourceUrl(photoPath) : undefined;,REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/MemberHeader.astro,14,1,DYNAMIC_CONSUMER,const avatarUrl = member.data.avatar ? resourceUrl(member.data.avatar) : undefined;,REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/live/LiveEventCard.astro,14,1,DYNAMIC_CONSUMER,const posterUrl = data.poster ? resourceUrl(data.poster) : undefined;,REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/live/LiveInfobox.astro,13,1,DYNAMIC_CONSUMER,"{data.poster && <div class=""wiki-inset-media""><img src={resourceUrl(data.poster)} alt={`${data.titleJa} 海报`} decoding=""async"" class=""w-full rounded-[var(--wiki-media-radius)] object-contain"" /></div>}",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/member/MemberInfobox.astro,29,1,DYNAMIC_CONSUMER,"url: resourceUrl(photo.path),",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/member/MemberInfobox.astro,81,1,DYNAMIC_CONSUMER,src={resourceUrl(data.avatar)},REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/release/EditionSection.astro,25,1,DYNAMIC_CONSUMER,"{edition.cover && <img src={resourceUrl(edition.cover)} alt={`${edition.name}封面`} width=""160"" height=""160"" loading=""lazy"" decoding=""async"" class=""size-28 rounded-lg border object-cover"" />}",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/release/JewelCase.astro,9,1,DYNAMIC_CONSUMER,const coverUrl = cover ? resourceUrl(cover) : undefined;,REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/release/ReleaseInfobox.astro,15,1,DYNAMIC_CONSUMER,"{data.cover && <div class=""wiki-inset-media""><img src={resourceUrl(data.cover)} alt={title} width=""320"" height=""320"" decoding=""async"" class=""aspect-square w-full rounded-[var(--wiki-media-radius)] object-cover"" /></div>}",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/song/SongInfobox.astro,28,1,DYNAMIC_CONSUMER,"<img src={resourceUrl(facts.cover.path)} alt={facts.cover.alt} width=""320"" height=""320"" decoding=""async"" class=""aspect-square w-full rounded-[var(--wiki-media-radius)] object-cover"" />",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/song/SongReleaseCard.tsx,23,1,DYNAMIC_CONSUMER,src={resourceUrl(cover)},REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/tv/ProgramHeader.astro,9,1,DYNAMIC_CONSUMER,"{logo && <img data-program-logo src={resourceUrl(logo)} alt="""" aria-hidden=""true"" loading=""eager"" decoding=""async"" fetchpriority=""high"" class=""program-logo block object-contain"" />}",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/tv/ProgramInfobox.astro,15,1,DYNAMIC_CONSUMER,"{data.image && <div class=""wiki-inset-media""><img src={resourceUrl(data.image)} alt={`${data.titleJa} 宣传海报`} loading=""eager"" decoding=""async"" class=""block w-full rounded-[var(--wiki-media-radius)] object-contain"" /></div>}",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/components/wiki/tv/TVProgramCard.tsx,17,1,DYNAMIC_CONSUMER,"{data.image && <img src={resourceUrl(data.image)} alt={`${data.titleJa} 宣传图`} width={1200} height={675} loading=""lazy"" decoding=""async"" className=""aspect-video w-full shrink-0 rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*4-1px))] object-contain"" />}",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/lib/assets.ts,4,1,DYNAMIC_CONSUMER,export function resourceUrl(path: string): string {,REVIEW,,RUNTIME_SOURCE
+,227wiki,src/lib/member-avatars.ts,9,1,DYNAMIC_CONSUMER,"export function memberAvatarPath(member: AvatarMember, config: MemberAvatarConfig = memberAvatars): string {",REVIEW,,RUNTIME_SOURCE
+,227wiki,src/lib/member-avatars.ts,13,11,DYNAMIC_PATH,photo/avatar/${folder}/${member.id}.jpg,REVIEW,photo/avatar/,RUNTIME_SOURCE
+,227wiki,src/lib/voice-samples.ts,26,1,DYNAMIC_CONSUMER,return resourceUrl(src);,REVIEW,,RUNTIME_SOURCE
+,227wiki,src/pages/live/[...id].astro,34,1,DYNAMIC_CONSUMER,"return { type: person.type, name: person.name, ...(member ? { href: `/member/${member.id}/`, avatar: resourceUrl(memberAvatarPath(member)) } : {}) };",REVIEW,,RUNTIME_SOURCE
+,227wiki,tests/member-avatars.test.mjs,10,43,DYNAMIC_PATH,photo/avatar/${memberAvatars.activeSet}/alice.jpg,REVIEW,photo/avatar/,SUPPORTING_ONLY
+,227wiki,tests/member-avatars.test.mjs,10,1,DYNAMIC_CONSUMER,"assert.equal(memberAvatarPath(active), `photo/avatar/${memberAvatars.activeSet}/alice.jpg`);",REVIEW,,SUPPORTING_ONLY
+,227wiki,tests/member-avatars.test.mjs,11,1,DYNAMIC_CONSUMER,"assert.equal(memberAvatarPath(graduated), ""photo/avatar/graduated/aina.jpg"");",REVIEW,,SUPPORTING_ONLY
+,227wiki,tests/member-avatars.test.mjs,13,1,DYNAMIC_CONSUMER,"assert.equal(memberAvatarPath(active, next), ""photo/avatar/17th/alice.jpg"");",REVIEW,,SUPPORTING_ONLY
+,227wiki,tests/member-avatars.test.mjs,14,1,DYNAMIC_CONSUMER,"assert.equal(memberAvatarPath(graduated, next), ""photo/avatar/graduated/aina.jpg"");",REVIEW,,SUPPORTING_ONLY
+,227wiki,tests/member-avatars.test.mjs,18,1,DYNAMIC_CONSUMER,"assert.equal(memberAvatarPath(active, {",REVIEW,,SUPPORTING_ONLY

@@ -28,27 +28,27 @@ birthplace: "山梨県"
 heightCm: 158
 bloodType: O
 
-avatar: photo/avatar/16th/satsuki.jpg
+avatar: members/satsuki/profile/avatars/sets/16th/avatar.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "photo/satsuki/16th.webp"
+    path: "members/satsuki/official-photos/singles/16th-single/16th.webp"
   - id: "3rd-album"
     label: "三专"
-    path: "photo/satsuki/3rd_album.webp"
+    path: "members/satsuki/official-photos/albums/3rd-album/3rd-album.webp"
   - id: "15th"
     label: "十五单"
-    path: "photo/satsuki/15th.webp"
+    path: "members/satsuki/official-photos/singles/15th-single/15th.webp"
   - id: "14th"
     label: "十四单"
-    path: "photo/satsuki/14th.webp"
+    path: "members/satsuki/official-photos/singles/14th-single/14th.webp"
   - id: "13th"
     label: "十三单"
-    path: "photo/satsuki/13th.jpg"
+    path: "members/satsuki/official-photos/singles/13th-single/13th.jpg"
   - id: "12th"
     label: "十二单"
-    path: "photo/satsuki/12th.jpg"
+    path: "members/satsuki/official-photos/singles/12th-single/12th.jpg"
   - id: "2nd-album"
     label: "二专"
     path: "photo/satsuki/2nd-album.jpg"

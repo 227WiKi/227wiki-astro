@@ -6,12 +6,12 @@ releaseNumber: 14
 releaseDate: "2025-02-26"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/14th-1.jpg
+cover: music/singles/14th-single/artwork/cover.jpg
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-13134〜13136
-    cover: photo/songs/single/14th-1.jpg
+    cover: music/singles/14th-single/artwork/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -39,7 +39,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-13137〜13139
-    cover: photo/songs/single/14th-1.jpg
+    cover: music/singles/14th-single/artwork/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -67,7 +67,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-13140
-    cover: photo/songs/single/14th-1.jpg
+    cover: music/singles/14th-single/artwork/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -91,7 +91,7 @@ editions:
   - id: limited-anime
     name: 期間生産限定盤
     catalogNumber: SRCL-13141〜13142
-    cover: photo/songs/single/14th-1.jpg
+    cover: music/singles/14th-single/artwork/cover.jpg
     audioDiscs:
       - label: CD
         tracks:

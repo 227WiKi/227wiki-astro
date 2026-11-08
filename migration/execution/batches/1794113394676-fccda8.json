@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/julie/16th.webp",
+      "new_key": "members/julie/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:42.665Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "dea4e8e04f06287b86c703d75fa18aee0b8bbdf0b482a1017c5dfddfc9ed68d6",
+      "target_sha256": "dea4e8e04f06287b86c703d75fa18aee0b8bbdf0b482a1017c5dfddfc9ed68d6",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 95542,
+      "source_metadata": {
+        "key": "photo/julie/16th.webp",
+        "etag": "97fe7554cb5363e331cd57787bee21fd",
+        "last_modified": "2026-08-11T14:57:11.551Z",
+        "size": 95542,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/julie/official-photos/singles/16th-single/16th.webp",
+        "etag": "97fe7554cb5363e331cd57787bee21fd",
+        "last_modified": "2026-11-08T04:49:45.513Z",
+        "size": 95542,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:46.681Z"
+    },
+    {
+      "old_key": "photo/julie/debut.webp",
+      "new_key": "members/julie/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:42.665Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "adf9d79a8d6ab468babf8703b9c9999b6f6b5c0ed9d463b2780041cb12864a0e",
+      "target_sha256": "adf9d79a8d6ab468babf8703b9c9999b6f6b5c0ed9d463b2780041cb12864a0e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 107170,
+      "source_metadata": {
+        "key": "photo/julie/debut.webp",
+        "etag": "67820e45b90426444db55da126e64974",
+        "last_modified": "2026-08-11T14:57:12.750Z",
+        "size": 107170,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/julie/official-photos/other/debut.webp",
+        "etag": "67820e45b90426444db55da126e64974",
+        "last_modified": "2026-11-08T04:49:45.402Z",
+        "size": 107170,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:46.683Z"
+    },
+    {
+      "old_key": "photo/kanae/10th.jpeg",
+      "new_key": "members/kanae/official-photos/singles/10th-single/10th.jpeg",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:42.665Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "257ed8c8b18d0ff17bf0ce406e6a0347254dc0606d95a780949536873ae50734",
+      "target_sha256": "257ed8c8b18d0ff17bf0ce406e6a0347254dc0606d95a780949536873ae50734",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 421219,
+      "source_metadata": {
+        "key": "photo/kanae/10th.jpeg",
+        "etag": "92479c4a4a541bf86fa2c19feecff400",
+        "last_modified": "2026-09-18T06:21:30.671Z",
+        "size": 421219,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/10th-single/10th.jpeg",
+        "etag": "92479c4a4a541bf86fa2c19feecff400",
+        "last_modified": "2026-11-08T04:49:45.380Z",
+        "size": 421219,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:46.823Z"
+    },
+    {
+      "old_key": "photo/kanae/11th.jpeg",
+      "new_key": "members/kanae/official-photos/singles/11th-single/11th.jpeg",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:42.665Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "efba4dc948ab08312011a60d0038b12960731e59d4a857987ba0b02cfa915463",
+      "target_sha256": "efba4dc948ab08312011a60d0038b12960731e59d4a857987ba0b02cfa915463",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 86664,
+      "source_metadata": {
+        "key": "photo/kanae/11th.jpeg",
+        "etag": "f91a33e1bdb95df6c05eabd12a79cb0c",
+        "last_modified": "2026-09-18T06:21:30.631Z",
+        "size": 86664,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/11th-single/11th.jpeg",
+        "etag": "f91a33e1bdb95df6c05eabd12a79cb0c",
+        "last_modified": "2026-11-08T04:49:45.556Z",
+        "size": 86664,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:46.992Z"
+    },
+    {
+      "old_key": "photo/kanae/1st-album.webp",
+      "new_key": "members/kanae/official-photos/albums/1st-album/1st-album.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:46.681Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "6504c6e7df085d675d488ffba800f33fc2c2042c77b4bcc2c8cbbdb8975fed7e",
+      "target_sha256": "6504c6e7df085d675d488ffba800f33fc2c2042c77b4bcc2c8cbbdb8975fed7e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 57642,
+      "source_metadata": {
+        "key": "photo/kanae/1st-album.webp",
+        "etag": "4d7a82144083c6b3744fcbae91e019f2",
+        "last_modified": "2026-09-18T06:21:30.607Z",
+        "size": 57642,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/albums/1st-album/1st-album.webp",
+        "etag": "4d7a82144083c6b3744fcbae91e019f2",
+        "last_modified": "2026-11-08T04:49:49.201Z",
+        "size": 57642,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:50.462Z"
+    },
+    {
+      "old_key": "photo/kanae/3rd.webp",
+      "new_key": "members/kanae/official-photos/singles/3rd-single/3rd.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:46.823Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8cfd0af9c0cc74b75e45dce91d5722ae226c5f91a069860362099f7039027866",
+      "target_sha256": "8cfd0af9c0cc74b75e45dce91d5722ae226c5f91a069860362099f7039027866",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 85468,
+      "source_metadata": {
+        "key": "photo/kanae/3rd.webp",
+        "etag": "fe9e35bff5196e149f510c99b8154172",
+        "last_modified": "2026-09-18T06:21:30.539Z",
+        "size": 85468,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/3rd-single/3rd.webp",
+        "etag": "fe9e35bff5196e149f510c99b8154172",
+        "last_modified": "2026-11-08T04:49:49.163Z",
+        "size": 85468,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:50.499Z"
+    },
+    {
+      "old_key": "photo/kanae/2nd.webp",
+      "new_key": "members/kanae/official-photos/singles/2nd-single/2nd.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:46.683Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f6975e6429925a52fc72ceb80be97f1e9c358291aa5818390d6bfb740ab4dda8",
+      "target_sha256": "f6975e6429925a52fc72ceb80be97f1e9c358291aa5818390d6bfb740ab4dda8",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 49756,
+      "source_metadata": {
+        "key": "photo/kanae/2nd.webp",
+        "etag": "92af10438060202fbfb5a8e4b53b4897",
+        "last_modified": "2026-09-18T06:21:30.643Z",
+        "size": 49756,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/2nd-single/2nd.webp",
+        "etag": "92af10438060202fbfb5a8e4b53b4897",
+        "last_modified": "2026-11-08T04:49:49.321Z",
+        "size": 49756,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:50.777Z"
+    },
+    {
+      "old_key": "photo/kanae/4th.webp",
+      "new_key": "members/kanae/official-photos/singles/4th-single/4th.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:46.992Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d2f20cb4aa8a4b1676a77c95c3106c320aae4b0b3ea583a6b85421227425989c",
+      "target_sha256": "d2f20cb4aa8a4b1676a77c95c3106c320aae4b0b3ea583a6b85421227425989c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 63160,
+      "source_metadata": {
+        "key": "photo/kanae/4th.webp",
+        "etag": "07d1799dffd7d789feb66a42f86aff6a",
+        "last_modified": "2026-09-18T06:21:31.549Z",
+        "size": 63160,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/4th-single/4th.webp",
+        "etag": "07d1799dffd7d789feb66a42f86aff6a",
+        "last_modified": "2026-11-08T04:49:49.521Z",
+        "size": 63160,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:50.865Z"
+    },
+    {
+      "old_key": "photo/kanae/5th.webp",
+      "new_key": "members/kanae/official-photos/singles/5th-single/5th.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:50.462Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3ee4750ed29ace7cfb5663382aa8655207792661c52e331456d8969cad368405",
+      "target_sha256": "3ee4750ed29ace7cfb5663382aa8655207792661c52e331456d8969cad368405",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 105326,
+      "source_metadata": {
+        "key": "photo/kanae/5th.webp",
+        "etag": "1b88804c301ada868ab04d42527e86b8",
+        "last_modified": "2026-09-18T06:21:31.443Z",
+        "size": 105326,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/5th-single/5th.webp",
+        "etag": "1b88804c301ada868ab04d42527e86b8",
+        "last_modified": "2026-11-08T04:49:52.860Z",
+        "size": 105326,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:54.095Z"
+    },
+    {
+      "old_key": "photo/kanae/6th.webp",
+      "new_key": "members/kanae/official-photos/singles/6th-single/6th.webp",
+      "bucket": "227wiki",
+      "batch": "B06",
+      "started_at": "2026-11-08T04:49:50.499Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "b947ae6f391ee8280c5b84862bf2a857512fd09fd2f9ecf66c499c405d49aba0",
+      "target_sha256": "b947ae6f391ee8280c5b84862bf2a857512fd09fd2f9ecf66c499c405d49aba0",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 66764,
+      "source_metadata": {
+        "key": "photo/kanae/6th.webp",
+        "etag": "fb2282d9ddf36a9b0fdaf348897bb813",
+        "last_modified": "2026-09-18T06:21:31.481Z",
+        "size": 66764,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/6th-single/6th.webp",
+        "etag": "fb2282d9ddf36a9b0fdaf348897bb813",
+        "last_modified": "2026-11-08T04:49:52.992Z",
+        "size": 66764,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:54.289Z"
+    }
+  ]
+}

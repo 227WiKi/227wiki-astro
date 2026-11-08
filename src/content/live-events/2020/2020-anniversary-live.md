@@ -2,7 +2,7 @@
 titleJa: "22/7 Anniversary Live 2020"
 kind: "live"
 officialUrl: "https://www.sonymusic.co.jp/artist/nanabunnonijyuuni/info/520327"
-poster: "photo/live/a2020/1.png"
+poster: "events/2020/2020-anniversary-live/key-visuals/poster.png"
 shows:
   - id: show-2020-09-20-1
     date: "2020-09-20"

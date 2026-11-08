@@ -1,0 +1,365 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "audio/voicesample/uta/1.mp4",
+      "new_key": "members/uta/audio/voice-samples/dialogue/1.mp4",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:37.630Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "fdbc55ca7f80485df859c89759d4ba14184aa88c4de6082f3606cfed1e943a5d",
+      "target_sha256": "fdbc55ca7f80485df859c89759d4ba14184aa88c4de6082f3606cfed1e943a5d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 386817,
+      "source_metadata": {
+        "key": "audio/voicesample/uta/1.mp4",
+        "etag": "1502762343f6dfcdf085732641bcf6a0",
+        "last_modified": "2026-08-11T14:57:09.786Z",
+        "size": 386817,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/audio/voice-samples/dialogue/1.mp4",
+        "etag": "1502762343f6dfcdf085732641bcf6a0",
+        "last_modified": "2026-11-08T04:46:40.499Z",
+        "size": 386817,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:41.985Z"
+    },
+    {
+      "old_key": "audio/voicesample/moe/moe-1.mp4",
+      "new_key": "members/moe/audio/voice-samples/general/moe-1.mp4",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:37.630Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8bdf0ffb902552f029385640fe13fbd9fa61e9ac327597d77c401dcf414b98b1",
+      "target_sha256": "8bdf0ffb902552f029385640fe13fbd9fa61e9ac327597d77c401dcf414b98b1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 392371,
+      "source_metadata": {
+        "key": "audio/voicesample/moe/moe-1.mp4",
+        "etag": "6d22911e9f7915f0132a40920534e271",
+        "last_modified": "2026-08-11T14:57:11.451Z",
+        "size": 392371,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/moe/audio/voice-samples/general/moe-1.mp4",
+        "etag": "6d22911e9f7915f0132a40920534e271",
+        "last_modified": "2026-11-08T04:46:41.046Z",
+        "size": 392371,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:42.376Z"
+    },
+    {
+      "old_key": "audio/voicesample/uta/2.mp4",
+      "new_key": "members/uta/audio/voice-samples/dialogue/2.mp4",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:41.985Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8a7f6f6976b9c057f070a153c52d6fca7210f1d3e44de456f8b66afea2f2b243",
+      "target_sha256": "8a7f6f6976b9c057f070a153c52d6fca7210f1d3e44de456f8b66afea2f2b243",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 575449,
+      "source_metadata": {
+        "key": "audio/voicesample/uta/2.mp4",
+        "etag": "f9fec22867015c67ec708c5f1093e09e",
+        "last_modified": "2026-08-11T14:57:11.719Z",
+        "size": 575449,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/audio/voice-samples/dialogue/2.mp4",
+        "etag": "f9fec22867015c67ec708c5f1093e09e",
+        "last_modified": "2026-11-08T04:46:45.053Z",
+        "size": 575449,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:46.189Z"
+    },
+    {
+      "old_key": "audio/voicesample/uta/3.mp4",
+      "new_key": "members/uta/audio/voice-samples/dialogue/3.mp4",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:42.376Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c7e39f04fa0fb144e4cd0f1181a3169f9d44243f879af07ae9d213e67380f379",
+      "target_sha256": "c7e39f04fa0fb144e4cd0f1181a3169f9d44243f879af07ae9d213e67380f379",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 402042,
+      "source_metadata": {
+        "key": "audio/voicesample/uta/3.mp4",
+        "etag": "f14cd1c45d87829651dac21a9f7680df",
+        "last_modified": "2026-08-11T14:57:09.548Z",
+        "size": 402042,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/audio/voice-samples/dialogue/3.mp4",
+        "etag": "f14cd1c45d87829651dac21a9f7680df",
+        "last_modified": "2026-11-08T04:46:45.692Z",
+        "size": 402042,
+        "http_metadata": {
+          "contentType": "video/mp4"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:47.172Z"
+    },
+    {
+      "old_key": "photo/aina/1st-album.jpeg",
+      "new_key": "members/aina/official-photos/albums/1st-album/1st-album.jpeg",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:46.189Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2561b1c670ff92e88b49bbe861f642318ca09fde99364b19856f6da798adf2b2",
+      "target_sha256": "2561b1c670ff92e88b49bbe861f642318ca09fde99364b19856f6da798adf2b2",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 394381,
+      "source_metadata": {
+        "key": "photo/aina/1st-album.jpeg",
+        "etag": "cec2873715c981f26fa9e632705bd46c",
+        "last_modified": "2026-08-11T14:57:12.609Z",
+        "size": 394381,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/aina/official-photos/albums/1st-album/1st-album.jpeg",
+        "etag": "cec2873715c981f26fa9e632705bd46c",
+        "last_modified": "2026-11-08T04:46:48.566Z",
+        "size": 394381,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:49.815Z"
+    },
+    {
+      "old_key": "photo/aina/1st.jpg",
+      "new_key": "members/aina/official-photos/singles/1st-single/1st.jpg",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:47.172Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4d25f33786e43e446bfbcfc10a7c4ad0550e5a1b38f7e664190b56c8b4dc9941",
+      "target_sha256": "4d25f33786e43e446bfbcfc10a7c4ad0550e5a1b38f7e664190b56c8b4dc9941",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 232270,
+      "source_metadata": {
+        "key": "photo/aina/1st.jpg",
+        "etag": "a3733b92d308806aa5e041763c05edfa",
+        "last_modified": "2026-08-11T14:57:09.730Z",
+        "size": 232270,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/aina/official-photos/singles/1st-single/1st.jpg",
+        "etag": "a3733b92d308806aa5e041763c05edfa",
+        "last_modified": "2026-11-08T04:46:49.423Z",
+        "size": 232270,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:50.763Z"
+    },
+    {
+      "old_key": "photo/aina/2nd.webp",
+      "new_key": "members/aina/official-photos/singles/2nd-single/2nd.webp",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:49.815Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "a818241f0ad44699ab1d505cf34c190a0890ee5e1c476d7bee274ee6942e6e68",
+      "target_sha256": "a818241f0ad44699ab1d505cf34c190a0890ee5e1c476d7bee274ee6942e6e68",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 59132,
+      "source_metadata": {
+        "key": "photo/aina/2nd.webp",
+        "etag": "a38b8a41efb4af45b538d0494724ce8f",
+        "last_modified": "2026-08-11T14:57:11.207Z",
+        "size": 59132,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/aina/official-photos/singles/2nd-single/2nd.webp",
+        "etag": "a38b8a41efb4af45b538d0494724ce8f",
+        "last_modified": "2026-11-08T04:46:52.304Z",
+        "size": 59132,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:53.435Z"
+    },
+    {
+      "old_key": "photo/aina/3rd.jpeg",
+      "new_key": "members/aina/official-photos/singles/3rd-single/3rd.jpeg",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:50.763Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "daadae2779d19831aca7dd299179d95497beec9404906cca21a9df820e22f84c",
+      "target_sha256": "daadae2779d19831aca7dd299179d95497beec9404906cca21a9df820e22f84c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 84237,
+      "source_metadata": {
+        "key": "photo/aina/3rd.jpeg",
+        "etag": "851dfe4d8c7ac8f5578ee99fcc484d39",
+        "last_modified": "2026-08-11T14:57:09.404Z",
+        "size": 84237,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/aina/official-photos/singles/3rd-single/3rd.jpeg",
+        "etag": "851dfe4d8c7ac8f5578ee99fcc484d39",
+        "last_modified": "2026-11-08T04:46:53.096Z",
+        "size": 84237,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:54.269Z"
+    },
+    {
+      "old_key": "photo/aina/4th.jpeg",
+      "new_key": "members/aina/official-photos/singles/4th-single/4th.jpeg",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:53.435Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "1be8feb54d7e2f094fb4210a85c13a8a3c58ee3c6a1ac1d4fd643208603e662d",
+      "target_sha256": "1be8feb54d7e2f094fb4210a85c13a8a3c58ee3c6a1ac1d4fd643208603e662d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 55482,
+      "source_metadata": {
+        "key": "photo/aina/4th.jpeg",
+        "etag": "c6ad77229f576a06d86f5d47abca7ed4",
+        "last_modified": "2026-08-11T14:57:11.026Z",
+        "size": 55482,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/aina/official-photos/singles/4th-single/4th.jpeg",
+        "etag": "c6ad77229f576a06d86f5d47abca7ed4",
+        "last_modified": "2026-11-08T04:46:55.570Z",
+        "size": 55482,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:56.853Z"
+    }
+  ]
+}

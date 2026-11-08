@@ -1,0 +1,363 @@
+bucket,old_key,proposed_new_key,category,status,reference_count,reference_locations,dynamic_reference_count,duplicate_group,confidence,reason,notes
+227wiki,assets/,,Unknown,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/contributor.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/home/,,Site,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,assets/keisanchu.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/kensanchu.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/logo.svg,,Unknown,REVIEW,0,[],0,D0055,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_01.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_02.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_03.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_04.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_05.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_06.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_07.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_08.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/obj_09.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,assets/uta-sig2.svg,,Unknown,REVIEW,0,[],0,,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,用途未确认；须结合其他站点/历史配置人工核实
+227wiki,audio/voicesample/chiharu/chiharu.mp3,,Audio,REVIEW,1,"[""src/content/members/chiharu.md:86:15""]",0,D0057,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/moe/moe-1.mp4,,Audio,REVIEW,1,"[""src/content/members/moe.md:98:15""]",0,D0061,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/1.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:111:15""]",0,D0064,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/10.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:129:15""]",0,D0065,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/2.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:113:15""]",0,D0066,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/3.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:115:15""]",0,D0067,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/4.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:117:15""]",0,D0068,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/5.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:119:15""]",0,D0069,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/6.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:121:15""]",0,D0070,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/7.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:123:15""]",0,D0071,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/8.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:125:15""]",0,D0072,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/9.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:127:15""]",0,D0073,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/ENG1.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:131:15""]",0,D0074,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/ENG2.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:133:15""]",0,D0075,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/sally/new/ENG3.m4a,,Audio,REVIEW,1,"[""src/content/members/sally.md:135:15""]",0,D0076,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/uta/1.mp4,,Audio,REVIEW,1,"[""src/content/members/uta.md:88:15""]",0,D0083,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/uta/2.mp4,,Audio,REVIEW,1,"[""src/content/members/uta.md:90:15""]",0,D0084,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,audio/voicesample/uta/3.mp4,,Audio,REVIEW,1,"[""src/content/members/uta.md:92:15""]",0,D0085,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,box4.jpg,,Unknown,REVIEW,0,[],0,D0086,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,members/mina/official-photos/albums/2nd-album.jpg,,Unknown,REVIEW,0,[],0,D0087,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,members/mina/official-photos/singles/10th.webp,,Unknown,REVIEW,0,[],0,D0088,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,members/mina/official-photos/singles/11th.jpg,,Unknown,REVIEW,0,[],0,D0089,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,members/mina/official-photos/singles/9th-v2.jpg,,Unknown,REVIEW,0,[],0,D0090,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,members/mina/official-photos/singles/9th.jpg,,Unknown,REVIEW,0,[],0,D0091,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,photo/aina/1st-album.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:52:12""]",0,D0092,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/1st.jpg,,Member,REVIEW,1,"[""src/content/members/aina.md:73:12""]",0,D0093,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/2nd.webp,,Member,REVIEW,1,"[""src/content/members/aina.md:70:12""]",0,D0094,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/3rd.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:67:12""]",0,D0095,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/4th.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:64:12""]",0,D0096,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/5th.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:61:12""]",0,D0097,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/6th.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:58:12""]",0,D0098,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/7th.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:55:12""]",0,D0099,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/aina/8th.jpeg,,Member,REVIEW,1,"[""src/content/members/aina.md:49:12""]",0,D0100,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/alice/16th.webp,,Member,REVIEW,1,"[""src/content/members/alice.md:28:12""]",0,D0101,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/alice/debut.webp,,Member,REVIEW,1,"[""src/content/members/alice.md:31:12""]",0,D0102,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/alice.jpg,,Avatar,REVIEW,1,"[""src/content/members/alice.md:23:9""]",1,D0103,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/emma.jpg,,Avatar,REVIEW,1,"[""src/content/members/emma.md:31:9""]",1,D0104,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/haruka.jpg,,Avatar,REVIEW,1,"[""src/content/members/haruka.md:23:9""]",1,D0105,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/iko.jpg,,Avatar,REVIEW,1,"[""src/content/members/iko.md:23:9""]",1,D0106,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/julie.jpg,,Avatar,REVIEW,1,"[""src/content/members/julie.md:23:9""]",1,D0107,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/mana.jpg,,Avatar,REVIEW,1,"[""src/content/members/mana.md:23:9""]",1,D0108,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/mao.jpg,,Avatar,REVIEW,1,"[""src/content/members/mao.md:35:9""]",1,D0109,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/minami.jpg,,Avatar,REVIEW,1,"[""src/content/members/minami.md:23:9""]",1,D0110,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/mirei.jpg,,Avatar,REVIEW,1,"[""src/content/members/mirei.md:23:9""]",1,D0111,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/misaki.jpg,,Avatar,REVIEW,1,"[""src/content/members/misaki.md:23:9""]",1,D0112,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/nao.jpg,,Avatar,REVIEW,1,"[""src/content/members/nao.md:31:9""]",1,D0113,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/rino.jpg,,Avatar,REVIEW,1,"[""src/content/members/rino.md:35:9""]",1,D0114,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/sally.jpg,,Avatar,REVIEW,1,"[""src/content/members/sally.md:37:9""]",1,D0115,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/satsuki.jpg,,Avatar,REVIEW,1,"[""src/content/members/satsuki.md:31:9""]",1,D0116,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/16th/uta.jpg,,Avatar,REVIEW,1,"[""src/content/members/uta.md:34:9""]",1,D0117,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/,,Avatar,REVIEW,0,[],1,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/alice.jpg,,Avatar,REVIEW,0,[],1,D0118,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/haruka.jpg,,Avatar,REVIEW,0,[],1,D0119,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/iko.jpg,,Avatar,REVIEW,0,[],1,D0120,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/julie.jpg,,Avatar,REVIEW,0,[],1,D0121,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/mana.jpg,,Avatar,REVIEW,0,[],1,D0122,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/minami.jpg,,Avatar,REVIEW,0,[],1,D0123,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/mirei.jpg,,Avatar,REVIEW,0,[],1,D0124,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/3rd/misaki.jpg,,Avatar,REVIEW,0,[],1,D0125,LOW,匹配动态引用前缀，无法确认具体运行时 Key,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/,,Avatar,REVIEW,0,[],1,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/aina.jpg,,Avatar,REVIEW,1,"[""src/content/members/aina.md:15:9""]",1,D0126,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/chiharu.jpg,,Avatar,REVIEW,1,"[""src/content/members/chiharu.md:15:9""]",1,D0127,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/kanae.jpg,,Avatar,REVIEW,1,"[""src/content/members/kanae.md:15:9""]",1,D0128,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/luna.jpg,,Avatar,REVIEW,1,"[""src/content/members/luna.md:15:9""]",1,D0129,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/mei.jpg,,Avatar,REVIEW,1,"[""src/content/members/mei.md:48:9""]",1,D0130,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/mina.jpg,,Avatar,REVIEW,1,"[""src/content/members/mina.md:33:9""]",1,D0131,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/mizuha.jpg,,Avatar,REVIEW,1,"[""src/content/members/mizuha.md:15:9""]",1,D0132,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/moe.jpg,,Avatar,REVIEW,1,"[""src/content/members/moe.md:41:9""]",1,D0133,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/nagomi.jpg,,Avatar,REVIEW,1,"[""src/content/members/nagomi.md:37:9""]",1,D0134,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/oto.jpg,,Avatar,REVIEW,1,"[""src/content/members/oto.md:15:9""]",1,D0135,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/reina.jpg,,Avatar,REVIEW,1,"[""src/content/members/reina.md:41:9""]",1,D0136,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/ruri.jpg,,Avatar,REVIEW,1,"[""src/content/members/ruri.md:15:9""]",1,D0137,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/avatar/graduated/urara.jpg,,Avatar,REVIEW,1,"[""src/content/members/urara.md:15:9""]",1,D0138,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/1st.jpg,,Member,REVIEW,1,"[""src/content/members/chiharu.md:76:12""]",0,D0139,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/2nd.jpg,,Member,REVIEW,1,"[""src/content/members/chiharu.md:73:12""]",0,D0140,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/3rd.jpg,,Member,REVIEW,1,"[""src/content/members/chiharu.md:70:12""]",0,D0141,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/4th.webp,,Member,REVIEW,1,"[""src/content/members/chiharu.md:67:12""]",0,D0142,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/5th.webp,,Member,REVIEW,1,"[""src/content/members/chiharu.md:64:12""]",0,D0143,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/6th.webp,,Member,REVIEW,1,"[""src/content/members/chiharu.md:61:12""]",0,D0144,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/7th.webp,,Member,REVIEW,1,"[""src/content/members/chiharu.md:58:12""]",0,D0145,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/ChiharuWhiteDress.webp,,Member,REVIEW,1,"[""src/content/members/chiharu.md:79:12""]",0,D0146,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/chiharu/chiharu.jpg,,Member,REVIEW,1,"[""src/content/members/chiharu.md:55:12""]",0,D0147,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/emma/12th.jpg,,Member,REVIEW,1,"[""src/content/members/emma.md:51:12""]",0,D0148,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/emma/13th.jpg,,Member,REVIEW,1,"[""src/content/members/emma.md:48:12""]",0,D0149,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/emma/14th.webp,,Member,REVIEW,1,"[""src/content/members/emma.md:45:12""]",0,D0150,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/emma/15th.webp,,Member,REVIEW,1,"[""src/content/members/emma.md:42:12""]",0,D0151,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/emma/16th.webp,,Member,REVIEW,1,"[""src/content/members/emma.md:36:12""]",0,D0152,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/emma/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/emma.md:39:12""]",0,D0153,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/haruka/16th.webp,,Member,REVIEW,1,"[""src/content/members/haruka.md:28:12""]",0,D0154,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/haruka/debut.webp,,Member,REVIEW,1,"[""src/content/members/haruka.md:31:12""]",0,D0155,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/iko/16th.webp,,Member,REVIEW,1,"[""src/content/members/iko.md:28:12""]",0,D0156,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/iko/debut.webp,,Member,REVIEW,1,"[""src/content/members/iko.md:31:12""]",0,D0157,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/julie/16th.webp,,Member,REVIEW,1,"[""src/content/members/julie.md:28:12""]",0,D0158,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/julie/debut.webp,,Member,REVIEW,1,"[""src/content/members/julie.md:31:12""]",0,D0159,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/10th.jpeg,,Member,REVIEW,1,"[""src/content/members/kanae.md:48:12""]",0,D0160,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/11th.jpeg,,Member,REVIEW,1,"[""src/content/members/kanae.md:45:12""]",0,D0161,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/1st-album.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:60:12""]",0,D0162,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/2nd.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:78:12""]",0,D0163,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/3rd.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:75:12""]",0,D0164,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/4th.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:72:12""]",0,D0165,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/5th.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:69:12""]",0,D0166,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/6th.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:66:12""]",0,D0167,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/7th.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:63:12""]",0,D0168,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/8th.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:57:12""]",0,D0169,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/9th-2.jpg,,Member,REVIEW,1,"[""src/content/members/kanae.md:51:12""]",0,D0170,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/9th.jpg,,Member,REVIEW,1,"[""src/content/members/kanae.md:54:12""]",0,D0171,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/WhiteDress.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:84:12""]",0,D0172,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/kanae/kanae-1st.webp,,Member,REVIEW,1,"[""src/content/members/kanae.md:81:12""]",0,D0173,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/11.jpg,,Event,REVIEW,1,"[""src/content/live-events/2020/2020-live-11.md:5:10""]",0,D0174,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/1st_album_release.jpg,,Event,REVIEW,1,"[""src/content/live-events/2021/2021-1st-album-release-tour.md:5:10""]",0,D0175,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/7th_cover.jpg,,Event,REVIEW,1,"[""src/content/live-events/2021/2021-boku-ga-motteru-mono-nara-release-live.md:4:10""]",0,D0176,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/a2020/1.png,,Event,REVIEW,1,"[""src/content/live-events/2020/2020-anniversary-live.md:5:10""]",0,D0177,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/a2020/2.png,,Event,REVIEW,1,"[""src/content/live-events/2020/2020-anniversary-live.md:163:5""]",0,D0178,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/birthdayevent2019/birthday_event.jpg,,Event,REVIEW,1,"[""src/content/live-events/2019/2019-birthday-event.md:5:10""]",0,D0179,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/missionparadise.jpg,,Event,REVIEW,1,"[""src/content/live-events/2021/2021-mission-paradise.md:4:10""]",0,D0180,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/muzui2020/muzui2020.jpg,,Event,REVIEW,1,"[""src/content/live-events/2020/2020-muzui-release-special-live.md:5:10""]",0,D0181,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/live/warikirenai2018/2018.jpg,,Event,REVIEW,1,"[""src/content/live-events/2018/2018-warikirenai-live-shampoo.md:5:10""]",0,D0182,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/luna/12th.jpg,,Member,REVIEW,1,"[""src/content/members/luna.md:46:12""]",0,D0183,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/luna/13th.jpg,,Member,REVIEW,1,"[""src/content/members/luna.md:43:12""]",0,D0184,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/luna/14th.webp,,Member,REVIEW,1,"[""src/content/members/luna.md:40:12""]",0,D0185,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/luna/15th.webp,,Member,REVIEW,1,"[""src/content/members/luna.md:37:12""]",0,D0186,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mana/16th.webp,,Member,REVIEW,1,"[""src/content/members/mana.md:28:12""]",0,D0187,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mana/debut.webp,,Member,REVIEW,1,"[""src/content/members/mana.md:31:12""]",0,D0188,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mao/12th.jpg,,Member,REVIEW,1,"[""src/content/members/mao.md:55:12""]",0,D0189,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mao/13th.jpg,,Member,REVIEW,1,"[""src/content/members/mao.md:52:12""]",0,D0190,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mao/14th.webp,,Member,REVIEW,1,"[""src/content/members/mao.md:49:12""]",0,D0191,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mao/15th.webp,,Member,REVIEW,1,"[""src/content/members/mao.md:46:12""]",0,D0192,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mao/16th.webp,,Member,REVIEW,1,"[""src/content/members/mao.md:40:12""]",0,D0193,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mao/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/mao.md:43:12""]",0,D0194,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/member/,,Unknown,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实
+227wiki,photo/minami/16th.webp,,Member,REVIEW,1,"[""src/content/members/minami.md:28:12""]",0,D0195,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/minami/debut.webp,,Member,REVIEW,1,"[""src/content/members/minami.md:31:12""]",0,D0196,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mirei/16th.webp,,Member,REVIEW,1,"[""src/content/members/mirei.md:28:12""]",0,D0197,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mirei/debut.webp,,Member,REVIEW,1,"[""src/content/members/mirei.md:31:12""]",0,D0198,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/misaki/16th.webp,,Member,REVIEW,1,"[""src/content/members/misaki.md:28:12""]",0,D0199,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/misaki/debut.webp,,Member,REVIEW,1,"[""src/content/members/misaki.md:31:12""]",0,D0200,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/1st.jpg,,Member,REVIEW,1,"[""src/content/members/mizuha.md:77:12""]",0,D0202,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/2nd.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:74:12""]",0,D0203,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/3rd.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:71:12""]",0,D0204,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/4th.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:68:12""]",0,D0205,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/5th.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:65:12""]",0,D0206,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/6th.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:62:12""]",0,D0207,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/7th.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:59:12""]",0,D0208,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/8th.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:56:12""]",0,D0209,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/MizuhaWhiteDress.webp,,Member,REVIEW,1,"[""src/content/members/mizuha.md:80:12""]",0,D0210,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/mizuha/riko.jpg,,Member,REVIEW,1,"[""src/content/members/mizuha.md:53:12""]",0,D0211,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/moe/12th.jpg,,Member,REVIEW,1,"[""src/content/members/moe.md:49:12""]",0,D0212,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/moe/13th.jpg,,Member,REVIEW,1,"[""src/content/members/moe.md:46:12""]",0,D0213,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nagomi/10th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:60:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/11th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:57:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/12th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:51:12""]",0,D0214,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nagomi/13th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:48:12""]",0,D0215,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nagomi/14th.webp,,Member,REVIEW,1,"[""src/content/members/nagomi.md:45:12""]",0,D0216,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nagomi/15th.webp,,Member,REVIEW,1,"[""src/content/members/nagomi.md:42:12""]",0,D0217,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nagomi/1st-album.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/2nd-album.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:54:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/2nd.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:90:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/3rd.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:87:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/4th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:84:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/5th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:81:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/6th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:78:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/7th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:75:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/8th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:69:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/9th-2.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:63:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/9th.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:66:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/WhiteDress.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:96:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nagomi/nagomi-1st.jpg,,Member,REVIEW,1,"[""src/content/members/nagomi.md:93:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/nao/12th.jpg,,Member,REVIEW,1,"[""src/content/members/nao.md:51:12""]",0,D0218,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nao/13th.jpg,,Member,REVIEW,1,"[""src/content/members/nao.md:48:12""]",0,D0219,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nao/14th.webp,,Member,REVIEW,1,"[""src/content/members/nao.md:45:12""]",0,D0220,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nao/15th.webp,,Member,REVIEW,1,"[""src/content/members/nao.md:42:12""]",0,D0221,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nao/16th.webp,,Member,REVIEW,1,"[""src/content/members/nao.md:36:12""]",0,D0222,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/nao/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/nao.md:39:12""]",0,D0223,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/oto/10th.webp,,Member,REVIEW,1,"[""src/content/members/oto.md:47:12""]",0,D0224,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/oto/11th.jpg,,Member,REVIEW,1,"[""src/content/members/oto.md:44:12""]",0,D0225,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/oto/9th-2.jpg,,Member,REVIEW,1,"[""src/content/members/oto.md:50:12""]",0,D0226,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/oto/9th.jpg,,Member,REVIEW,1,"[""src/content/members/oto.md:53:12""]",0,D0227,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/oto/oto_leap.webp,,Member,REVIEW,1,"[""src/content/members/oto.md:41:12""]",0,D0228,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/10th.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:52:12""]",0,D0229,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/11th.png,,Member,REVIEW,1,"[""src/content/members/reina.md:49:12""]",0,D0230,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/1st-album.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:64:12""]",0,D0231,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/1st.jpg,,Member,REVIEW,1,"[""src/content/members/reina.md:85:12""]",0,D0232,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/2nd.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:82:12""]",0,D0233,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/3rd.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:79:12""]",0,D0234,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/4th.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:76:12""]",0,D0235,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/5th.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:73:12""]",0,D0236,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/6th.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:70:12""]",0,D0237,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/7th.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:67:12""]",0,D0238,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/8th.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:61:12""]",0,D0239,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/9th-1.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:58:12""]",0,D0240,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/9th-2.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:55:12""]",0,D0241,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/ReinaWhiteDress.webp,,Member,REVIEW,1,"[""src/content/members/reina.md:88:12""]",0,D0242,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/reina/ui.jpeg,,Member,REVIEW,1,"[""src/content/members/reina.md:46:12""]",0,D0243,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/rino/12th.jpg,,Member,REVIEW,1,"[""src/content/members/rino.md:55:12""]",0,D0244,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/rino/13th.jpg,,Member,REVIEW,1,"[""src/content/members/rino.md:52:12""]",0,D0245,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/rino/14th.webp,,Member,REVIEW,1,"[""src/content/members/rino.md:49:12""]",0,D0246,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/rino/15th.webp,,Member,REVIEW,1,"[""src/content/members/rino.md:46:12""]",0,D0247,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/rino/16th.webp,,Member,REVIEW,1,"[""src/content/members/rino.md:40:12""]",0,D0248,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/rino/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/rino.md:43:12""]",0,D0249,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/2nd.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:70:12""]",0,D0251,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/3rd.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:67:12""]",0,D0252,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/4th.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:64:12""]",0,D0253,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/5th.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:61:12""]",0,D0254,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/6th.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:58:12""]",0,D0255,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/7th.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:55:12""]",0,D0256,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/8th.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:52:12""]",0,D0257,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/WhiteDress.webp,,Member,REVIEW,1,"[""src/content/members/ruri.md:76:12""]",0,D0258,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/ruri/ruri.jpeg,,Member,REVIEW,1,"[""src/content/members/ruri.md:49:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/sally/10th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:66:12""]",0,D0260,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/11th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:63:12""]",0,D0261,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/12th.jpg,,Member,REVIEW,1,"[""src/content/members/sally.md:57:12""]",0,D0262,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/13th.jpg,,Member,REVIEW,1,"[""src/content/members/sally.md:54:12""]",0,D0263,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/14th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:51:12""]",0,D0264,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/15th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:48:12""]",0,D0265,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/16th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:42:12""]",0,D0266,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/1st-album.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:78:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/sally/1st.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:99:12""]",0,D0267,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/2nd-album.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:60:12""]",0,D0268,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/2nd.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:96:12""]",0,D0269,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/3rd.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:93:12""]",0,D0270,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:45:12""]",0,D0271,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/4th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:90:12""]",0,D0272,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/5th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:87:12""]",0,D0273,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/6th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:84:12""]",0,D0274,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/7th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:81:12""]",0,D0275,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/8th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:75:12""]",0,D0276,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/9th-2.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:69:12""]",0,D0277,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/9th.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:72:12""]",0,D0278,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/sally/WhiteDress.webp,,Member,REVIEW,1,"[""src/content/members/sally.md:102:12""]",0,D0279,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/satsuki/12th.jpg,,Member,REVIEW,1,"[""src/content/members/satsuki.md:51:12""]",0,D0280,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/satsuki/13th.jpg,,Member,REVIEW,1,"[""src/content/members/satsuki.md:48:12""]",0,D0281,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/satsuki/14th.webp,,Member,REVIEW,1,"[""src/content/members/satsuki.md:45:12""]",0,D0282,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/satsuki/15th.webp,,Member,REVIEW,1,"[""src/content/members/satsuki.md:42:12""]",0,D0283,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/satsuki/16th.webp,,Member,REVIEW,1,"[""src/content/members/satsuki.md:36:12""]",0,D0284,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/satsuki/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/satsuki.md:39:12""]",0,D0285,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/songs/album/1st.webp,,Music,REVIEW,1,"[""src/content/releases/1st-album.md:7:9""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/album/2nd.webp,,Music,REVIEW,5,"[""src/content/releases/2nd-album.md:8:8"",""src/content/releases/2nd-album.md:13:12"",""src/content/releases/2nd-album.md:48:12"",""src/content/releases/2nd-album.md:83:12"",""src/content/releases/2nd-album.md:118:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/album/3rd-1.webp,,Music,REVIEW,5,"[""src/content/releases/3rd-album.md:8:8"",""src/content/releases/3rd-album.md:13:12"",""src/content/releases/3rd-album.md:48:12"",""src/content/releases/3rd-album.md:83:12"",""src/content/releases/3rd-album.md:118:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/10th-1.webp,,Music,REVIEW,1,"[""src/content/releases/10th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/10th-2.webp,,Music,REVIEW,1,"[""src/content/releases/10th-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/10th-3.webp,,Music,REVIEW,1,"[""src/content/releases/10th-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/10th-4.webp,,Music,REVIEW,2,"[""src/content/releases/10th-single.md:9:8"",""src/content/releases/10th-single.md:100:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/11th-1.webp,,Music,REVIEW,1,"[""src/content/releases/11th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/11th-2.webp,,Music,REVIEW,1,"[""src/content/releases/11th-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/11th-3.webp,,Music,REVIEW,2,"[""src/content/releases/11th-single.md:9:8"",""src/content/releases/11th-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/12th-1.jpg,,Music,REVIEW,5,"[""src/content/releases/12th-single.md:9:8"",""src/content/releases/12th-single.md:14:12"",""src/content/releases/12th-single.md:43:12"",""src/content/releases/12th-single.md:72:12"",""src/content/releases/12th-single.md:101:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/13th-1.jpg,,Music,REVIEW,3,"[""src/content/releases/13th-single.md:9:8"",""src/content/releases/13th-single.md:14:12"",""src/content/releases/13th-single.md:126:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/13th-2.jpg,,Music,REVIEW,1,"[""src/content/releases/13th-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/13th-3.jpg,,Music,REVIEW,1,"[""src/content/releases/13th-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/13th-4.jpg,,Music,REVIEW,1,"[""src/content/releases/13th-single.md:101:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/14th-1.jpg,,Music,REVIEW,5,"[""src/content/releases/14th-single.md:9:8"",""src/content/releases/14th-single.md:14:12"",""src/content/releases/14th-single.md:42:12"",""src/content/releases/14th-single.md:70:12"",""src/content/releases/14th-single.md:94:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/15th-1.jpg,,Music,REVIEW,6,"[""src/content/releases/15th-single.md:9:8"",""src/content/releases/15th-single.md:14:12"",""src/content/releases/15th-single.md:42:12"",""src/content/releases/15th-single.md:70:12"",""src/content/releases/15th-single.md:94:12"",""src/content/releases/15th-single.md:119:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/16th-1.jpg,,Music,REVIEW,2,"[""src/content/releases/16th-single.md:9:8"",""src/content/releases/16th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/16th-2.jpg,,Music,REVIEW,1,"[""src/content/releases/16th-single.md:47:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/16th-3.jpg,,Music,REVIEW,1,"[""src/content/releases/16th-single.md:91:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/16th-4.jpg,,Music,REVIEW,1,"[""src/content/releases/16th-single.md:124:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/1st-1.jpg,,Music,REVIEW,2,"[""src/content/releases/1st-single.md:9:9"",""src/content/releases/1st-single.md:15:13""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/1st-2.jpg,,Music,REVIEW,1,"[""src/content/releases/1st-single.md:65:13""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/2nd-1.jpg,,Music,REVIEW,1,"[""src/content/releases/2nd-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/2nd-2.jpg,,Music,REVIEW,2,"[""src/content/releases/2nd-single.md:9:8"",""src/content/releases/2nd-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/2nd-3.jpg,,Music,REVIEW,1,"[""src/content/releases/2nd-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/3rd-1.jpg,,Music,REVIEW,1,"[""src/content/releases/3rd-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/3rd-2.jpg,,Music,REVIEW,2,"[""src/content/releases/3rd-single.md:9:8"",""src/content/releases/3rd-single.md:46:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/3rd-3.jpg,,Music,REVIEW,1,"[""src/content/releases/3rd-single.md:78:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/4th-1.jpg,,Music,REVIEW,2,"[""src/content/releases/4th-single.md:9:8"",""src/content/releases/4th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/4th-2.jpg,,Music,REVIEW,1,"[""src/content/releases/4th-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/4th-3.jpg,,Music,REVIEW,1,"[""src/content/releases/4th-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/5th-1.jpg,,Music,REVIEW,2,"[""src/content/releases/5th-single.md:9:8"",""src/content/releases/5th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/5th-2.jpg,,Music,REVIEW,1,"[""src/content/releases/5th-single.md:45:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/5th-3.jpg,,Music,REVIEW,1,"[""src/content/releases/5th-single.md:75:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/6th-1.jpg,,Music,REVIEW,2,"[""src/content/releases/6th-single.md:9:8"",""src/content/releases/6th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/6th-2.jpg,,Music,REVIEW,1,"[""src/content/releases/6th-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/6th-3.jpg,,Music,REVIEW,1,"[""src/content/releases/6th-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/7th-1.jpg,,Music,REVIEW,1,"[""src/content/releases/7th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/7th-2.jpg,,Music,REVIEW,2,"[""src/content/releases/7th-single.md:9:8"",""src/content/releases/7th-single.md:43:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/7th-3.jpg,,Music,REVIEW,1,"[""src/content/releases/7th-single.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/7th-4.jpg,,Music,REVIEW,1,"[""src/content/releases/7th-single.md:101:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/8th-1.webp,,Music,REVIEW,2,"[""src/content/releases/8th-single.md:9:8"",""src/content/releases/8th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/8th-2.webp,,Music,REVIEW,1,"[""src/content/releases/8th-single.md:42:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/8th-3.webp,,Music,REVIEW,1,"[""src/content/releases/8th-single.md:70:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/8th-4.webp,,Music,REVIEW,1,"[""src/content/releases/8th-single.md:97:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/9th-1.webp,,Music,REVIEW,1,"[""src/content/releases/9th-single.md:14:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/9th-2.webp,,Music,REVIEW,1,"[""src/content/releases/9th-single.md:41:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/9th-3.webp,,Music,REVIEW,1,"[""src/content/releases/9th-single.md:68:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/songs/single/9th-4.webp,,Music,REVIEW,2,"[""src/content/releases/9th-single.md:9:8"",""src/content/releases/9th-single.md:95:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/tv/,,Program,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/tv/keisanchu/,,Program,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/tv/keisanchu/logo.svg,,Program,REVIEW,1,"[""src/content/tv/programs/keisanchu.md:10:7""]",0,D0286,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/10th.webp,,Member,REVIEW,1,"[""src/content/members/uta.md:60:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/11th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:57:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/12th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:54:12""]",0,D0287,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/13th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:51:12""]",0,D0288,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/14th.webp,,Member,REVIEW,1,"[""src/content/members/uta.md:48:12""]",0,D0289,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/15th.webp,,Member,REVIEW,1,"[""src/content/members/uta.md:45:12""]",0,D0290,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/16th.webp,,Member,REVIEW,1,"[""src/content/members/uta.md:39:12""]",0,D0291,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/1st-album.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:72:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/3rd_album.webp,,Member,REVIEW,1,"[""src/content/members/uta.md:42:12""]",0,D0292,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,photo/uta/5th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:81:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/6th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:78:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/7th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:75:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/8th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:69:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/9th-2.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:63:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,photo/uta/9th.jpg,,Member,REVIEW,1,"[""src/content/members/uta.md:66:12""]",0,,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,
+227wiki,video/freetalk/kanae.mp4,,Program,REVIEW,1,"[""src/content/members/kanae.md:104:41""]",0,D0294,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,video/freetalk/mina.mp4,,Program,REVIEW,1,"[""src/content/members/mina.md:70:41""]",0,D0296,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,video/freetalk/moe.mp4,,Program,REVIEW,1,"[""src/content/members/moe.md:123:41""]",0,D0297,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,video/freetalk/nagomi.mp4,,Program,REVIEW,1,"[""src/content/members/nagomi.md:155:41""]",0,D0298,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,video/freetalk/sally.mp4,,Program,REVIEW,1,"[""src/content/members/sally.md:180:41""]",0,D0299,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki,video/freetalk/uta.mp4,,Program,REVIEW,1,"[""src/content/members/uta.md:125:41""]",0,D0300,HIGH,已确认静态引用；用途证据见全部引用位置，目标目录结构尚未批准,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象
+227wiki-res,audio/,,Unknown,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/kanae/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/moe/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/nagomi/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/sally/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/sally/new/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,audio/voicesample/uta/,,Audio,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,box4.jpg,,Unknown,REVIEW,0,[],0,D0086,LOW,未匹配已知用途类别；即使未发现静态引用也需要人工确认,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/alice/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/avatar/16th/,,Avatar,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/avatar/,,Avatar,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/emma/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/haruka/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/iko/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/julie/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/live/birthdayevent2019/,,Event,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/live/muzui2020/,,Event,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/live/warikirenai2018/,,Event,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/luna/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/mana/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/mao/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/minami/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/mirei/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/misaki/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/mizuha/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/moe/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/nagomi/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/nao/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/oto/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/reina/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/rino/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/sally/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/satsuki/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,photo/uta/,,Member,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,signature/,,Branding,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶
+227wiki-res,video/,,Unknown,REVIEW,0,[],0,D0001,HIGH,零字节目录标记；保留，待确认目录用途,DUPLICATE_CANDIDATE / UNVERIFIED；不改变 KEEP 规则，不自动合并跨桶对象；用途未确认；须结合其他站点/历史配置人工核实；Legacy 桶当前没有已启用的自定义域名；同 Key 的主桶引用不归入此桶

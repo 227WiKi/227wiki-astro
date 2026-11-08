@@ -7,7 +7,7 @@ const active = { id: "alice", data: { status: "active" } };
 const graduated = { id: "aina", data: { status: "graduated" } };
 
 test("active avatar versions change centrally while graduated avatars stay fixed", () => {
-  assert.equal(memberAvatarPath(active), `photo/avatar/${memberAvatars.activeSet}/alice.jpg`);
+  assert.equal(memberAvatarPath(active), memberAvatars.pathsBySet[memberAvatars.activeSet].alice);
   assert.equal(memberAvatarPath(graduated), "photo/avatar/graduated/aina.jpg");
   const next = { activeSet: "17th", overrides: {} };
   assert.equal(memberAvatarPath(active, next), "photo/avatar/17th/alice.jpg");
@@ -17,5 +17,6 @@ test("active avatar versions change centrally while graduated avatars stay fixed
 test("explicit per-member resource paths take precedence over the version rule", () => {
   assert.equal(memberAvatarPath(active, {
     activeSet: "16th", overrides: { alice: "photo/avatar/special/alice.webp" },
+    pathsBySet: { "16th": { alice: "members/alice/profile/avatars/sets/16th/avatar.jpg" } },
   }), "photo/avatar/special/alice.webp");
 });

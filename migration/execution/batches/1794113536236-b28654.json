@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/kanae/8th.webp",
+      "new_key": "members/kanae/official-photos/singles/8th-single/8th.webp",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:03.600Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f05c2bc83b27e5e0aee199e19a60b8c38ed2bcf150039073170a0b67dd42a9d0",
+      "target_sha256": "f05c2bc83b27e5e0aee199e19a60b8c38ed2bcf150039073170a0b67dd42a9d0",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 74256,
+      "source_metadata": {
+        "key": "photo/kanae/8th.webp",
+        "etag": "e8c6feb39640c60ac0f952ad7d8b41aa",
+        "last_modified": "2026-09-18T06:21:31.474Z",
+        "size": 74256,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/8th-single/8th.webp",
+        "etag": "e8c6feb39640c60ac0f952ad7d8b41aa",
+        "last_modified": "2026-11-08T04:52:06.310Z",
+        "size": 74256,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:07.724Z"
+    },
+    {
+      "old_key": "photo/kanae/9th-2.jpg",
+      "new_key": "members/kanae/official-photos/singles/9th-single/9th-v2.jpg",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:03.600Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "eb13a71997d5765cfcb225479a380063df453194c8bf598efe7ab280ebf101b3",
+      "target_sha256": "eb13a71997d5765cfcb225479a380063df453194c8bf598efe7ab280ebf101b3",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 646671,
+      "source_metadata": {
+        "key": "photo/kanae/9th-2.jpg",
+        "etag": "0e5c756dae3a346e8cfa432b38b540ac",
+        "last_modified": "2026-09-18T06:21:32.399Z",
+        "size": 646671,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/9th-single/9th-v2.jpg",
+        "etag": "0e5c756dae3a346e8cfa432b38b540ac",
+        "last_modified": "2026-11-08T04:52:06.451Z",
+        "size": 646671,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:07.853Z"
+    },
+    {
+      "old_key": "photo/kanae/9th.jpg",
+      "new_key": "members/kanae/official-photos/singles/9th-single/9th-v1.jpg",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:03.600Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4955763a16378ec1f3c55967b1403879a2b0996be55f4c55af8c95f8709d77c8",
+      "target_sha256": "4955763a16378ec1f3c55967b1403879a2b0996be55f4c55af8c95f8709d77c8",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 640843,
+      "source_metadata": {
+        "key": "photo/kanae/9th.jpg",
+        "etag": "657d05c231624771ceb02c1ba9ff4e9a",
+        "last_modified": "2026-09-18T06:21:32.291Z",
+        "size": 640843,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/9th-single/9th-v1.jpg",
+        "etag": "657d05c231624771ceb02c1ba9ff4e9a",
+        "last_modified": "2026-11-08T04:52:06.523Z",
+        "size": 640843,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:07.894Z"
+    },
+    {
+      "old_key": "photo/kanae/7th.webp",
+      "new_key": "members/kanae/official-photos/singles/7th-single/7th.webp",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:03.600Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "492574c1356ebc8dbe01856c49cb2c2cc7de391a2b0966db0e80486f4dafd58c",
+      "target_sha256": "492574c1356ebc8dbe01856c49cb2c2cc7de391a2b0966db0e80486f4dafd58c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 109588,
+      "source_metadata": {
+        "key": "photo/kanae/7th.webp",
+        "etag": "f95bce5de4808ee4955ccb638c36b301",
+        "last_modified": "2026-09-18T06:21:31.579Z",
+        "size": 109588,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/7th-single/7th.webp",
+        "etag": "f95bce5de4808ee4955ccb638c36b301",
+        "last_modified": "2026-11-08T04:52:06.540Z",
+        "size": 109588,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:07.981Z"
+    },
+    {
+      "old_key": "photo/kanae/kanae-1st.webp",
+      "new_key": "members/kanae/official-photos/singles/1st-single/1st.webp",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:07.853Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "1673c8b2be1fbe08bd3e94ade0a5398aaf2e5d044e4d16961cdbb8463e47e153",
+      "target_sha256": "1673c8b2be1fbe08bd3e94ade0a5398aaf2e5d044e4d16961cdbb8463e47e153",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 7404,
+      "source_metadata": {
+        "key": "photo/kanae/kanae-1st.webp",
+        "etag": "eca9ddca6f690342c4f56558a9f5dff8",
+        "last_modified": "2026-09-18T06:21:32.297Z",
+        "size": 7404,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/singles/1st-single/1st.webp",
+        "etag": "eca9ddca6f690342c4f56558a9f5dff8",
+        "last_modified": "2026-11-08T04:52:10.157Z",
+        "size": 7404,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:11.335Z"
+    },
+    {
+      "old_key": "photo/live/11.jpg",
+      "new_key": "events/2020/2020-live-11/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:07.894Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "e9dcbffc7fdcd79053f6909e39ede8b7ebdaa2ae27b67c6a2e3b350b2db761c8",
+      "target_sha256": "e9dcbffc7fdcd79053f6909e39ede8b7ebdaa2ae27b67c6a2e3b350b2db761c8",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 194725,
+      "source_metadata": {
+        "key": "photo/live/11.jpg",
+        "etag": "31b342c98f027c3162210006768ad140",
+        "last_modified": "2026-08-11T14:57:14.137Z",
+        "size": 194725,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2020/2020-live-11/key-visuals/poster.jpg",
+        "etag": "31b342c98f027c3162210006768ad140",
+        "last_modified": "2026-11-08T04:52:10.470Z",
+        "size": 194725,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:11.820Z"
+    },
+    {
+      "old_key": "photo/kanae/WhiteDress.webp",
+      "new_key": "members/kanae/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:07.724Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "a63c6a79427e94c42b4f3d7683c69c7c0a406a4afbdff6d5d4a1b26d45f94d27",
+      "target_sha256": "a63c6a79427e94c42b4f3d7683c69c7c0a406a4afbdff6d5d4a1b26d45f94d27",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 108534,
+      "source_metadata": {
+        "key": "photo/kanae/WhiteDress.webp",
+        "etag": "83ff1299fa9f53f0dd1744a9f473d358",
+        "last_modified": "2026-09-18T06:21:32.372Z",
+        "size": 108534,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/kanae/official-photos/other/debut.webp",
+        "etag": "83ff1299fa9f53f0dd1744a9f473d358",
+        "last_modified": "2026-11-08T04:52:10.686Z",
+        "size": 108534,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:11.970Z"
+    },
+    {
+      "old_key": "photo/live/1st_album_release.jpg",
+      "new_key": "events/2021/2021-1st-album-release-tour/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:07.981Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "e71451853c4a2d85496781450d5bb24c83ef7708a81981f5386007786006ac0f",
+      "target_sha256": "e71451853c4a2d85496781450d5bb24c83ef7708a81981f5386007786006ac0f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 328520,
+      "source_metadata": {
+        "key": "photo/live/1st_album_release.jpg",
+        "etag": "60dcc7ad340bbb1ccf0db2689d29a06c",
+        "last_modified": "2026-08-11T14:57:10.389Z",
+        "size": 328520,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2021/2021-1st-album-release-tour/key-visuals/poster.jpg",
+        "etag": "60dcc7ad340bbb1ccf0db2689d29a06c",
+        "last_modified": "2026-11-08T04:52:10.804Z",
+        "size": 328520,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:12.294Z"
+    },
+    {
+      "old_key": "photo/live/7th_cover.jpg",
+      "new_key": "events/2021/2021-boku-ga-motteru-mono-nara-release-live/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:11.335Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c982963eed2e4d004689224b445a7b6a93289c3ec669584d377778769c87fcc1",
+      "target_sha256": "c982963eed2e4d004689224b445a7b6a93289c3ec669584d377778769c87fcc1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 378528,
+      "source_metadata": {
+        "key": "photo/live/7th_cover.jpg",
+        "etag": "ab96815cef5fdf8ef9fe9853c4c04053",
+        "last_modified": "2026-08-11T14:57:13.066Z",
+        "size": 378528,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2021/2021-boku-ga-motteru-mono-nara-release-live/key-visuals/poster.jpg",
+        "etag": "ab96815cef5fdf8ef9fe9853c4c04053",
+        "last_modified": "2026-11-08T04:52:13.595Z",
+        "size": 378528,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:14.845Z"
+    },
+    {
+      "old_key": "photo/live/a2020/1.png",
+      "new_key": "events/2020/2020-anniversary-live/key-visuals/poster.png",
+      "bucket": "227wiki",
+      "batch": "B07",
+      "started_at": "2026-11-08T04:52:11.820Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "78ead2b7dfe139e76fe75ba1fb272e3fd03ac01dd23dfe5c5d1ca107cd735404",
+      "target_sha256": "78ead2b7dfe139e76fe75ba1fb272e3fd03ac01dd23dfe5c5d1ca107cd735404",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 2256368,
+      "source_metadata": {
+        "key": "photo/live/a2020/1.png",
+        "etag": "6b79c2c197d762ee8cba0b668d2456cb",
+        "last_modified": "2026-08-11T14:57:10.236Z",
+        "size": 2256368,
+        "http_metadata": {
+          "contentType": "image/png"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2020/2020-anniversary-live/key-visuals/poster.png",
+        "etag": "6b79c2c197d762ee8cba0b668d2456cb",
+        "last_modified": "2026-11-08T04:52:14.480Z",
+        "size": 2256368,
+        "http_metadata": {
+          "contentType": "image/png"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:15.901Z"
+    }
+  ]
+}

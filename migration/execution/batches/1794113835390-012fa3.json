@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/uta/10th.webp",
+      "new_key": "members/uta/official-photos/singles/10th-single/10th.webp",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:03.206Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3c8512cfae3a86f12e333a78bacbdcf19ebf2c827bb6b3bfa29177fd11fb190e",
+      "target_sha256": "3c8512cfae3a86f12e333a78bacbdcf19ebf2c827bb6b3bfa29177fd11fb190e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 64714,
+      "source_metadata": {
+        "key": "photo/uta/10th.webp",
+        "etag": "b9aeb431e5e42d5eab4a033f202bf2ae",
+        "last_modified": "2026-09-18T06:23:11.627Z",
+        "size": 64714,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/10th-single/10th.webp",
+        "etag": "b9aeb431e5e42d5eab4a033f202bf2ae",
+        "last_modified": "2026-11-08T04:57:05.579Z",
+        "size": 64714,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:06.903Z"
+    },
+    {
+      "old_key": "photo/uta/11th.jpg",
+      "new_key": "members/uta/official-photos/singles/11th-single/11th.jpg",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:03.206Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2fc244ba78270cedb5833c10a4bae6d7a256e717c307137401e205cbf804d99a",
+      "target_sha256": "2fc244ba78270cedb5833c10a4bae6d7a256e717c307137401e205cbf804d99a",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 77875,
+      "source_metadata": {
+        "key": "photo/uta/11th.jpg",
+        "etag": "8188ca688a42a1d03dc265527e8f23d1",
+        "last_modified": "2026-09-18T06:23:11.503Z",
+        "size": 77875,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/11th-single/11th.jpg",
+        "etag": "8188ca688a42a1d03dc265527e8f23d1",
+        "last_modified": "2026-11-08T04:57:06.098Z",
+        "size": 77875,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:07.356Z"
+    },
+    {
+      "old_key": "photo/uta/12th.jpg",
+      "new_key": "members/uta/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:03.206Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "ece2cfc58a4790b90306d38c9b75b991982eedd857cdfc9b58f83ef45402b438",
+      "target_sha256": "ece2cfc58a4790b90306d38c9b75b991982eedd857cdfc9b58f83ef45402b438",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 198459,
+      "source_metadata": {
+        "key": "photo/uta/12th.jpg",
+        "etag": "c3338ea4bca7104aaa83138277265ee8",
+        "last_modified": "2026-08-11T14:57:10.940Z",
+        "size": 198459,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/12th-single/12th.jpg",
+        "etag": "c3338ea4bca7104aaa83138277265ee8",
+        "last_modified": "2026-11-08T04:57:06.123Z",
+        "size": 198459,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:07.793Z"
+    },
+    {
+      "old_key": "photo/songs/single/9th-4.webp",
+      "new_key": "music/singles/9th-single/artwork/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:03.206Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "447cb36db9415366a684f52875eadca152dea11ae9dce9353a8ba737e4bc1d2f",
+      "target_sha256": "447cb36db9415366a684f52875eadca152dea11ae9dce9353a8ba737e4bc1d2f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 639962,
+      "source_metadata": {
+        "key": "photo/songs/single/9th-4.webp",
+        "etag": "1e7ac72b6e3000f84764974b76a9ab2d",
+        "last_modified": "2026-09-16T02:50:40.038Z",
+        "size": 639962,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/9th-single/artwork/cover.webp",
+        "etag": "1e7ac72b6e3000f84764974b76a9ab2d",
+        "last_modified": "2026-11-08T04:57:06.566Z",
+        "size": 639962,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:07.823Z"
+    },
+    {
+      "old_key": "photo/uta/13th.jpg",
+      "new_key": "members/uta/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:06.903Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "cbd837d70b47190e27cc4e4d97d063b7898fd758d924107923f91951da65fde1",
+      "target_sha256": "cbd837d70b47190e27cc4e4d97d063b7898fd758d924107923f91951da65fde1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 243984,
+      "source_metadata": {
+        "key": "photo/uta/13th.jpg",
+        "etag": "1b7bd46c7591fad862ddc87510f34b67",
+        "last_modified": "2026-08-11T14:57:10.622Z",
+        "size": 243984,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/13th-single/13th.jpg",
+        "etag": "1b7bd46c7591fad862ddc87510f34b67",
+        "last_modified": "2026-11-08T04:57:09.510Z",
+        "size": 243984,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:10.710Z"
+    },
+    {
+      "old_key": "photo/uta/14th.webp",
+      "new_key": "members/uta/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:07.356Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4f8230b1ff97cd9cf1446d1f5ff8bbd766e1667318ee4a6e500414898ef885b1",
+      "target_sha256": "4f8230b1ff97cd9cf1446d1f5ff8bbd766e1667318ee4a6e500414898ef885b1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 98678,
+      "source_metadata": {
+        "key": "photo/uta/14th.webp",
+        "etag": "6b546c5f78cb94363120894da6d3a680",
+        "last_modified": "2026-08-11T14:57:12.355Z",
+        "size": 98678,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/14th-single/14th.webp",
+        "etag": "6b546c5f78cb94363120894da6d3a680",
+        "last_modified": "2026-11-08T04:57:09.707Z",
+        "size": 98678,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:10.892Z"
+    },
+    {
+      "old_key": "photo/uta/15th.webp",
+      "new_key": "members/uta/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:07.793Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "858c7978499724937ad9b54dc13b8d5ecd0f84b6721f42b759f3784cb79a3e16",
+      "target_sha256": "858c7978499724937ad9b54dc13b8d5ecd0f84b6721f42b759f3784cb79a3e16",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 84872,
+      "source_metadata": {
+        "key": "photo/uta/15th.webp",
+        "etag": "030739c3eeba450493f7ef771282803d",
+        "last_modified": "2026-08-11T14:57:10.382Z",
+        "size": 84872,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/15th-single/15th.webp",
+        "etag": "030739c3eeba450493f7ef771282803d",
+        "last_modified": "2026-11-08T04:57:10.051Z",
+        "size": 84872,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:11.411Z"
+    },
+    {
+      "old_key": "photo/uta/16th.webp",
+      "new_key": "members/uta/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:07.823Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "40a7a5069680b06e645d031fa3fd92b6942e3dc9f42b8621bdded5c800ca7775",
+      "target_sha256": "40a7a5069680b06e645d031fa3fd92b6942e3dc9f42b8621bdded5c800ca7775",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 87934,
+      "source_metadata": {
+        "key": "photo/uta/16th.webp",
+        "etag": "9e7e77e94a820a02c759972a980873fb",
+        "last_modified": "2026-08-11T14:57:12.659Z",
+        "size": 87934,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/singles/16th-single/16th.webp",
+        "etag": "9e7e77e94a820a02c759972a980873fb",
+        "last_modified": "2026-11-08T04:57:10.412Z",
+        "size": 87934,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:11.650Z"
+    },
+    {
+      "old_key": "photo/uta/1st-album.jpg",
+      "new_key": "members/uta/official-photos/albums/1st-album/1st-album.jpg",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:10.710Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3fc4858b681dc5e4cc61fbc2b1a2e6259c65eae54fbbf9ba27fc62547c76f4ba",
+      "target_sha256": "3fc4858b681dc5e4cc61fbc2b1a2e6259c65eae54fbbf9ba27fc62547c76f4ba",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 369216,
+      "source_metadata": {
+        "key": "photo/uta/1st-album.jpg",
+        "etag": "c110cc185ae2e0508f812015119b7dd5",
+        "last_modified": "2026-09-18T06:23:11.507Z",
+        "size": 369216,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/albums/1st-album/1st-album.jpg",
+        "etag": "c110cc185ae2e0508f812015119b7dd5",
+        "last_modified": "2026-11-08T04:57:13.474Z",
+        "size": 369216,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:14.924Z"
+    },
+    {
+      "old_key": "photo/uta/3rd_album.webp",
+      "new_key": "members/uta/official-photos/albums/3rd-album/3rd-album.webp",
+      "bucket": "227wiki",
+      "batch": "B25",
+      "started_at": "2026-11-08T04:57:10.892Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7cf8ec6635690fa9a335f1cfe4a32ecd90fbb4644e0bc63da67b1b77dcd8f289",
+      "target_sha256": "7cf8ec6635690fa9a335f1cfe4a32ecd90fbb4644e0bc63da67b1b77dcd8f289",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 148568,
+      "source_metadata": {
+        "key": "photo/uta/3rd_album.webp",
+        "etag": "a76aaefe00c8cc60aae26a912bb6c3e1",
+        "last_modified": "2026-08-11T14:57:10.972Z",
+        "size": 148568,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/official-photos/albums/3rd-album/3rd-album.webp",
+        "etag": "a76aaefe00c8cc60aae26a912bb6c3e1",
+        "last_modified": "2026-11-08T04:57:13.767Z",
+        "size": 148568,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:57:14.997Z"
+    }
+  ]
+}

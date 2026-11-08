@@ -2,7 +2,7 @@
 titleJa: "22/7 Birthday Event 2019"
 kind: "live"
 officialUrl: "https://www.sonymusic.co.jp/artist/nanabunnonijyuuni/info/514632"
-poster: "photo/live/birthdayevent2019/birthday_event.jpg"
+poster: "events/2019/2019-birthday-event/key-visuals/poster.jpg"
 shows:
   - id: show-2019-12-24-1
     date: "2019-12-24"

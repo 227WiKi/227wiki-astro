@@ -6,12 +6,12 @@ releaseNumber: 9
 releaseDate: "2022-07-27"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/9th-4.webp
+cover: music/singles/9th-single/artwork/cover.webp
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-12150〜12152
-    cover: photo/songs/single/9th-1.webp
+    cover: music/singles/9th-single/artwork/editions/limited-a/cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -38,7 +38,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-12153〜12155
-    cover: photo/songs/single/9th-2.webp
+    cover: music/singles/9th-single/artwork/editions/limited-b/cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -65,7 +65,7 @@ editions:
   - id: first-press
     name: 初回生産限定盤
     catalogNumber: SRCL-12156〜12157
-    cover: photo/songs/single/9th-3.webp
+    cover: music/singles/9th-single/artwork/editions/first-press/cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -92,7 +92,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-12158
-    cover: photo/songs/single/9th-4.webp
+    cover: music/singles/9th-single/artwork/cover.webp
     audioDiscs:
       - label: CD
         tracks:

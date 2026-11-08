@@ -6,12 +6,12 @@ releaseNumber: 6
 releaseDate: "2020-09-30"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/6th-1.jpg
+cover: music/singles/6th-single/artwork/cover.jpg
 editions:
   - id: limited
     name: 完全生産限定盤
     catalogNumber: SRCL-11547〜11549
-    cover: photo/songs/single/6th-1.jpg
+    cover: music/singles/6th-single/artwork/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: first-press
     name: 初回仕様限定盤
     catalogNumber: SRCL-11536〜11537
-    cover: photo/songs/single/6th-2.jpg
+    cover: music/singles/6th-single/artwork/editions/first-press/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-11538
-    cover: photo/songs/single/6th-3.jpg
+    cover: music/singles/6th-single/artwork/editions/regular/cover.jpg
     audioDiscs:
       - label: CD
         tracks:

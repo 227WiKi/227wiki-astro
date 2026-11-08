@@ -10,5 +10,5 @@ export function memberAvatarPath(member: AvatarMember, config: MemberAvatarConfi
   const override = config.overrides[member.id];
   if (override) return override;
   const folder = member.data.status === "graduated" ? "graduated" : config.activeSet;
-  return `photo/avatar/${folder}/${member.id}.jpg`;
+  return config.pathsBySet?.[folder]?.[member.id] ?? `photo/avatar/${folder}/${member.id}.jpg`;
 }

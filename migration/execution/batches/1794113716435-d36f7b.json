@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/sally/2nd-album.webp",
+      "new_key": "members/sally/official-photos/albums/2nd-album/2nd-album.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:02.766Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "62aadbc5618c404d51223254094f788fee226874c0f987f13791618f59644ee7",
+      "target_sha256": "62aadbc5618c404d51223254094f788fee226874c0f987f13791618f59644ee7",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 45502,
+      "source_metadata": {
+        "key": "photo/sally/2nd-album.webp",
+        "etag": "703f152c37bd50e49023e28a6027e5a8",
+        "last_modified": "2026-09-14T04:13:32.799Z",
+        "size": 45502,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/albums/2nd-album/2nd-album.webp",
+        "etag": "703f152c37bd50e49023e28a6027e5a8",
+        "last_modified": "2026-11-08T04:55:06.354Z",
+        "size": 45502,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:07.659Z"
+    },
+    {
+      "old_key": "photo/sally/1st.webp",
+      "new_key": "members/sally/official-photos/singles/1st-single/1st.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:02.766Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "5198a7b4ea95a33060453fb89a106bfab3a21990950fd0b5ba22642d96be821e",
+      "target_sha256": "5198a7b4ea95a33060453fb89a106bfab3a21990950fd0b5ba22642d96be821e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 17574,
+      "source_metadata": {
+        "key": "photo/sally/1st.webp",
+        "etag": "769818880cb3b5a2bee03fad34f01c51",
+        "last_modified": "2026-09-14T04:13:32.820Z",
+        "size": 17574,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/1st-single/1st.webp",
+        "etag": "769818880cb3b5a2bee03fad34f01c51",
+        "last_modified": "2026-11-08T04:55:06.195Z",
+        "size": 17574,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:07.791Z"
+    },
+    {
+      "old_key": "photo/sally/16th.webp",
+      "new_key": "members/sally/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:02.766Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f80cf1775b3f93850bedd5164af9cb35b68fda157caa74c7a461e7b31e638333",
+      "target_sha256": "f80cf1775b3f93850bedd5164af9cb35b68fda157caa74c7a461e7b31e638333",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 95484,
+      "source_metadata": {
+        "key": "photo/sally/16th.webp",
+        "etag": "718070469098d7eb01776e9f6c2ad605",
+        "last_modified": "2026-08-11T14:57:13.121Z",
+        "size": 95484,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/16th-single/16th.webp",
+        "etag": "718070469098d7eb01776e9f6c2ad605",
+        "last_modified": "2026-11-08T04:55:06.089Z",
+        "size": 95484,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:07.884Z"
+    },
+    {
+      "old_key": "photo/sally/1st-album.webp",
+      "new_key": "members/sally/official-photos/albums/1st-album/1st-album.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:02.766Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3182548082dacfc31e51cd9a09b02352f26f929c0a4902989028bb9785a28cdf",
+      "target_sha256": "3182548082dacfc31e51cd9a09b02352f26f929c0a4902989028bb9785a28cdf",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 24696,
+      "source_metadata": {
+        "key": "photo/sally/1st-album.webp",
+        "etag": "4b8c2196639068c9ad3c588a4ee50aec",
+        "last_modified": "2026-09-14T04:16:34.256Z",
+        "size": 24696,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/albums/1st-album/1st-album.webp",
+        "etag": "4b8c2196639068c9ad3c588a4ee50aec",
+        "last_modified": "2026-11-08T04:55:06.390Z",
+        "size": 24696,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:07.933Z"
+    },
+    {
+      "old_key": "photo/sally/2nd.webp",
+      "new_key": "members/sally/official-photos/singles/2nd-single/2nd.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:07.659Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "edbe6ad5c33efb8e900df2f7509197654d2feeb1cb142b4246add5f01b0e7c0e",
+      "target_sha256": "edbe6ad5c33efb8e900df2f7509197654d2feeb1cb142b4246add5f01b0e7c0e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 37972,
+      "source_metadata": {
+        "key": "photo/sally/2nd.webp",
+        "etag": "fc253815279c5a7f5d643faab7707c77",
+        "last_modified": "2026-09-14T04:13:32.969Z",
+        "size": 37972,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/2nd-single/2nd.webp",
+        "etag": "fc253815279c5a7f5d643faab7707c77",
+        "last_modified": "2026-11-08T04:55:09.855Z",
+        "size": 37972,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:11.314Z"
+    },
+    {
+      "old_key": "photo/sally/4th.webp",
+      "new_key": "members/sally/official-photos/singles/4th-single/4th.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:07.933Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "b13a13270c16e2c90ad6c1cc00b59a4b7c9e94bc7e25cded8342c4e411510836",
+      "target_sha256": "b13a13270c16e2c90ad6c1cc00b59a4b7c9e94bc7e25cded8342c4e411510836",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 31616,
+      "source_metadata": {
+        "key": "photo/sally/4th.webp",
+        "etag": "8cf3503d622ffa3c86b5fbcf2154e973",
+        "last_modified": "2026-09-14T04:13:32.765Z",
+        "size": 31616,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/4th-single/4th.webp",
+        "etag": "8cf3503d622ffa3c86b5fbcf2154e973",
+        "last_modified": "2026-11-08T04:55:10.398Z",
+        "size": 31616,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:11.747Z"
+    },
+    {
+      "old_key": "photo/sally/3rd.webp",
+      "new_key": "members/sally/official-photos/singles/3rd-single/3rd.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:07.791Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7588caf7ec615aa1822f70725fca048e29e66a1a5b5879af3f07293486851fb4",
+      "target_sha256": "7588caf7ec615aa1822f70725fca048e29e66a1a5b5879af3f07293486851fb4",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 42744,
+      "source_metadata": {
+        "key": "photo/sally/3rd.webp",
+        "etag": "ca90760366874988b9c98b533d4bb40d",
+        "last_modified": "2026-09-14T04:13:32.820Z",
+        "size": 42744,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/3rd-single/3rd.webp",
+        "etag": "ca90760366874988b9c98b533d4bb40d",
+        "last_modified": "2026-11-08T04:55:10.816Z",
+        "size": 42744,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:12.242Z"
+    },
+    {
+      "old_key": "photo/sally/3rd_album.webp",
+      "new_key": "members/sally/official-photos/albums/3rd-album/3rd-album.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:07.884Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7923aaccabe7af854953e24e9ced3be240afdd17526ea7ab0cbca58948c9f044",
+      "target_sha256": "7923aaccabe7af854953e24e9ced3be240afdd17526ea7ab0cbca58948c9f044",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 140464,
+      "source_metadata": {
+        "key": "photo/sally/3rd_album.webp",
+        "etag": "4abfbaeb0e189f218c450b73031cc0af",
+        "last_modified": "2026-08-11T14:57:10.367Z",
+        "size": 140464,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/albums/3rd-album/3rd-album.webp",
+        "etag": "4abfbaeb0e189f218c450b73031cc0af",
+        "last_modified": "2026-11-08T04:55:10.448Z",
+        "size": 140464,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:12.484Z"
+    },
+    {
+      "old_key": "photo/sally/5th.webp",
+      "new_key": "members/sally/official-photos/singles/5th-single/5th.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:11.314Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "ec4483bc2ab32afa6f585f8dada512bed21b0e12248ae3880c78ff4fb9320b67",
+      "target_sha256": "ec4483bc2ab32afa6f585f8dada512bed21b0e12248ae3880c78ff4fb9320b67",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 71538,
+      "source_metadata": {
+        "key": "photo/sally/5th.webp",
+        "etag": "17bf6d7bcff876ad4d49a451da10e66e",
+        "last_modified": "2026-09-14T04:13:33.618Z",
+        "size": 71538,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/5th-single/5th.webp",
+        "etag": "17bf6d7bcff876ad4d49a451da10e66e",
+        "last_modified": "2026-11-08T04:55:13.977Z",
+        "size": 71538,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:15.223Z"
+    },
+    {
+      "old_key": "photo/sally/6th.webp",
+      "new_key": "members/sally/official-photos/singles/6th-single/6th.webp",
+      "bucket": "227wiki",
+      "batch": "B18",
+      "started_at": "2026-11-08T04:55:11.747Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "288e27537f4a9949db4978afa2aea53a474ac19bf56922e7162ad070bd5e132d",
+      "target_sha256": "288e27537f4a9949db4978afa2aea53a474ac19bf56922e7162ad070bd5e132d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 39596,
+      "source_metadata": {
+        "key": "photo/sally/6th.webp",
+        "etag": "f6aa8727ccdfc4fcaa303b244904476a",
+        "last_modified": "2026-09-14T04:13:33.616Z",
+        "size": 39596,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/6th-single/6th.webp",
+        "etag": "f6aa8727ccdfc4fcaa303b244904476a",
+        "last_modified": "2026-11-08T04:55:14.960Z",
+        "size": 39596,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:16.106Z"
+    }
+  ]
+}

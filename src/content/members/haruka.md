@@ -20,15 +20,15 @@ birthplace: "埼玉县"
 heightCm: 150
 bloodType: O
 
-avatar: photo/avatar/16th/haruka.jpg
+avatar: members/haruka/profile/avatars/sets/16th/avatar.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "photo/haruka/16th.webp"
+    path: "members/haruka/official-photos/singles/16th-single/16th.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/haruka/debut.webp"
+    path: "members/haruka/official-photos/other/debut.webp"
 
 socials:
   - platform: x

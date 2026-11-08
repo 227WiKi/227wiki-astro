@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/mao/14th.webp",
+      "new_key": "members/mao/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:34.174Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "b75ff18ef483fedc14db19a8418cd8968ed45952932b582cf909f94440bc65b5",
+      "target_sha256": "b75ff18ef483fedc14db19a8418cd8968ed45952932b582cf909f94440bc65b5",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 86708,
+      "source_metadata": {
+        "key": "photo/mao/14th.webp",
+        "etag": "37dfec99a66cc272e37bea57fe342d3a",
+        "last_modified": "2026-08-11T14:57:11.610Z",
+        "size": 86708,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/official-photos/singles/14th-single/14th.webp",
+        "etag": "37dfec99a66cc272e37bea57fe342d3a",
+        "last_modified": "2026-11-08T04:52:36.580Z",
+        "size": 86708,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:37.835Z"
+    },
+    {
+      "old_key": "photo/mao/15th.webp",
+      "new_key": "members/mao/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:34.174Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2cb7e9acbe9eca753d5abaf0d5b266a86e904b8fcdb03b8aa0660b43926d33cf",
+      "target_sha256": "2cb7e9acbe9eca753d5abaf0d5b266a86e904b8fcdb03b8aa0660b43926d33cf",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 86702,
+      "source_metadata": {
+        "key": "photo/mao/15th.webp",
+        "etag": "f9ada504da1e399c4a9ef7abcc80b812",
+        "last_modified": "2026-08-11T14:57:10.224Z",
+        "size": 86702,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/official-photos/singles/15th-single/15th.webp",
+        "etag": "f9ada504da1e399c4a9ef7abcc80b812",
+        "last_modified": "2026-11-08T04:52:36.638Z",
+        "size": 86702,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:37.976Z"
+    },
+    {
+      "old_key": "photo/mao/12th.jpg",
+      "new_key": "members/mao/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:34.174Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "1b06d3f57e6706bac4fbadd63759f56611e328ead768db5763f6c7a121329a6c",
+      "target_sha256": "1b06d3f57e6706bac4fbadd63759f56611e328ead768db5763f6c7a121329a6c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 196134,
+      "source_metadata": {
+        "key": "photo/mao/12th.jpg",
+        "etag": "ae10dcf7e43ab7a402738fa8591c17e5",
+        "last_modified": "2026-08-11T14:57:11.097Z",
+        "size": 196134,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/official-photos/singles/12th-single/12th.jpg",
+        "etag": "ae10dcf7e43ab7a402738fa8591c17e5",
+        "last_modified": "2026-11-08T04:52:36.643Z",
+        "size": 196134,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:38.290Z"
+    },
+    {
+      "old_key": "photo/mao/13th.jpg",
+      "new_key": "members/mao/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:34.174Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4343c163f9207577eb614e4bde463b92456f64bf220cc119991301686b86fdd9",
+      "target_sha256": "4343c163f9207577eb614e4bde463b92456f64bf220cc119991301686b86fdd9",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 260573,
+      "source_metadata": {
+        "key": "photo/mao/13th.jpg",
+        "etag": "ba21ad2cb88ace0b60e8a4d42e249de2",
+        "last_modified": "2026-08-11T14:57:09.772Z",
+        "size": 260573,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/official-photos/singles/13th-single/13th.jpg",
+        "etag": "ba21ad2cb88ace0b60e8a4d42e249de2",
+        "last_modified": "2026-11-08T04:52:37.464Z",
+        "size": 260573,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:38.740Z"
+    },
+    {
+      "old_key": "photo/mao/16th.webp",
+      "new_key": "members/mao/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:37.835Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "55d8191b4cd162bd0b871413e8f4221dca6d2408cefa3465d512ad523fe9a432",
+      "target_sha256": "55d8191b4cd162bd0b871413e8f4221dca6d2408cefa3465d512ad523fe9a432",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 100892,
+      "source_metadata": {
+        "key": "photo/mao/16th.webp",
+        "etag": "a33f3b5f0bf255ecd72638d93f087ac4",
+        "last_modified": "2026-08-11T14:57:11.816Z",
+        "size": 100892,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/official-photos/singles/16th-single/16th.webp",
+        "etag": "a33f3b5f0bf255ecd72638d93f087ac4",
+        "last_modified": "2026-11-08T04:52:40.142Z",
+        "size": 100892,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:41.401Z"
+    },
+    {
+      "old_key": "photo/mao/3rd_album.webp",
+      "new_key": "members/mao/official-photos/albums/3rd-album/3rd-album.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:37.976Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "26b2ad457e03e0e2acc6bc4aba4aa884b801f1c4d1bfcef5cc3388954ebf55a7",
+      "target_sha256": "26b2ad457e03e0e2acc6bc4aba4aa884b801f1c4d1bfcef5cc3388954ebf55a7",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 135474,
+      "source_metadata": {
+        "key": "photo/mao/3rd_album.webp",
+        "etag": "d116bb1bd7c778ef400ed6c5dc575252",
+        "last_modified": "2026-08-11T14:57:09.594Z",
+        "size": 135474,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/official-photos/albums/3rd-album/3rd-album.webp",
+        "etag": "d116bb1bd7c778ef400ed6c5dc575252",
+        "last_modified": "2026-11-08T04:52:40.175Z",
+        "size": 135474,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:41.430Z"
+    },
+    {
+      "old_key": "photo/minami/debut.webp",
+      "new_key": "members/minami/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:38.740Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "0165bb5acfe0bbaaf782bed6f9eb7278847335db6c10b68cc9c722f6ae23da08",
+      "target_sha256": "0165bb5acfe0bbaaf782bed6f9eb7278847335db6c10b68cc9c722f6ae23da08",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 94474,
+      "source_metadata": {
+        "key": "photo/minami/debut.webp",
+        "etag": "0e2a7fa04d2be38a45a7f9b39c3c3a39",
+        "last_modified": "2026-08-11T14:57:09.665Z",
+        "size": 94474,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/minami/official-photos/other/debut.webp",
+        "etag": "0e2a7fa04d2be38a45a7f9b39c3c3a39",
+        "last_modified": "2026-11-08T04:52:40.885Z",
+        "size": 94474,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:42.038Z"
+    },
+    {
+      "old_key": "photo/minami/16th.webp",
+      "new_key": "members/minami/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:38.290Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4b7656c2e6976e6b96738f4f94bded7665cfd55559812870a63b84b9f5814042",
+      "target_sha256": "4b7656c2e6976e6b96738f4f94bded7665cfd55559812870a63b84b9f5814042",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 82204,
+      "source_metadata": {
+        "key": "photo/minami/16th.webp",
+        "etag": "8697732ac9a6cfcbc0dbd5d24e1913d7",
+        "last_modified": "2026-08-11T14:57:09.562Z",
+        "size": 82204,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/minami/official-photos/singles/16th-single/16th.webp",
+        "etag": "8697732ac9a6cfcbc0dbd5d24e1913d7",
+        "last_modified": "2026-11-08T04:52:40.892Z",
+        "size": 82204,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:42.453Z"
+    },
+    {
+      "old_key": "photo/mirei/debut.webp",
+      "new_key": "members/mirei/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:41.430Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "96cf5a2ba2c38f0bb63190a340b6d9ed0b6f4702700aee74abf5da10a5ad3c97",
+      "target_sha256": "96cf5a2ba2c38f0bb63190a340b6d9ed0b6f4702700aee74abf5da10a5ad3c97",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 116650,
+      "source_metadata": {
+        "key": "photo/mirei/debut.webp",
+        "etag": "6c853c1aad5558d6e1b0eec5891682f0",
+        "last_modified": "2026-08-11T14:57:10.228Z",
+        "size": 116650,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mirei/official-photos/other/debut.webp",
+        "etag": "6c853c1aad5558d6e1b0eec5891682f0",
+        "last_modified": "2026-11-08T04:52:43.702Z",
+        "size": 116650,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:45.016Z"
+    },
+    {
+      "old_key": "photo/mirei/16th.webp",
+      "new_key": "members/mirei/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B09",
+      "started_at": "2026-11-08T04:52:41.401Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "186adfb73524520a677ebc0137742ba2dbbfdc28eb88b8b31010404f5fe7c7a4",
+      "target_sha256": "186adfb73524520a677ebc0137742ba2dbbfdc28eb88b8b31010404f5fe7c7a4",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 85612,
+      "source_metadata": {
+        "key": "photo/mirei/16th.webp",
+        "etag": "9de20625d1a3c751636b0927f6883876",
+        "last_modified": "2026-08-11T14:57:11.169Z",
+        "size": 85612,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mirei/official-photos/singles/16th-single/16th.webp",
+        "etag": "9de20625d1a3c751636b0927f6883876",
+        "last_modified": "2026-11-08T04:52:43.740Z",
+        "size": 85612,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:45.019Z"
+    }
+  ]
+}

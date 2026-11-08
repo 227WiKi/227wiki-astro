@@ -1,0 +1,7 @@
+bucket,key,extension,content_type,mime_match,anomalies
+227wiki,archive/blog/kanae/blog.nanabunnonijyuuni.com,com,application/octet-stream,GENERIC_CONTENT_TYPE,UNCOMMON_EXTENSION;MULTIPLE_DOTS_REVIEW
+227wiki,archive/blog/sally/.jpg,,image/jpeg,UNKNOWN_EXTENSION,NO_EXTENSION
+227wiki,archive/blog/sally/blog.nanabunnonijyuuni.com,com,application/octet-stream,GENERIC_CONTENT_TYPE,UNCOMMON_EXTENSION;MULTIPLE_DOTS_REVIEW
+227wiki,archive/instagram/__shiro227/id,,application/octet-stream,GENERIC_CONTENT_TYPE,NO_EXTENSION
+227wiki,archive/instagram/asaoka_mao__/id,,application/octet-stream,GENERIC_CONTENT_TYPE,NO_EXTENSION
+227wiki,archive/instagram/cure_rinochi/id,,application/octet-stream,GENERIC_CONTENT_TYPE,NO_EXTENSION

@@ -43,10 +43,10 @@ avatar: photo/avatar/graduated/moe.jpg
 officialPhotos:
   - id: "13th"
     label: "十三单"
-    path: "photo/moe/13th.jpg"
+    path: "members/moe/official-photos/singles/13th-single/13th.jpg"
   - id: "12th"
     label: "十二单"
-    path: "photo/moe/12th.jpg"
+    path: "members/moe/official-photos/singles/12th-single/12th.jpg"
   - id: "2nd-album"
     label: "二专"
     path: "photo/moe/2nd-album.jpg"
@@ -95,7 +95,7 @@ voiceSampleSets:
     label: "声音样本"
     samples:
       - title: "Sample 1"
-        src: "https://res.227wiki.eu.org/audio/voicesample/moe/moe-1.mp4"
+        src: "https://res.227wiki.eu.org/members/moe/audio/voice-samples/general/moe-1.mp4"
 
 socials:
   - platform: x

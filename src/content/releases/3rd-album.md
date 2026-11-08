@@ -5,12 +5,12 @@ releaseType: album
 releaseNumber: 3
 releaseDate: "2025-12-10"
 label: Sony Music Records
-cover: photo/songs/album/3rd-1.webp
+cover: music/albums/3rd-album/artwork/cover.webp
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-13440〜13443
-    cover: photo/songs/album/3rd-1.webp
+    cover: music/albums/3rd-album/artwork/cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -45,7 +45,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-13444〜13447
-    cover: photo/songs/album/3rd-1.webp
+    cover: music/albums/3rd-album/artwork/cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -80,7 +80,7 @@ editions:
   - id: limited-c
     name: 完全生産限定盤C
     catalogNumber: SRCL-13448〜13451
-    cover: photo/songs/album/3rd-1.webp
+    cover: music/albums/3rd-album/artwork/cover.webp
     audioDiscs:
       - label: Disc 1 — CD
         tracks:
@@ -115,7 +115,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-13452
-    cover: photo/songs/album/3rd-1.webp
+    cover: music/albums/3rd-album/artwork/cover.webp
     audioDiscs:
       - label: CD
         tracks:

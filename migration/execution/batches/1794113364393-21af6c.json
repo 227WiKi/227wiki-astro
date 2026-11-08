@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/chiharu/2nd.jpg",
+      "new_key": "members/chiharu/official-photos/singles/2nd-single/2nd.jpg",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:11.872Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3f158f453c9aabb6e588931a7cb942281f4766f53f00ed4fc074a00543c3de3d",
+      "target_sha256": "3f158f453c9aabb6e588931a7cb942281f4766f53f00ed4fc074a00543c3de3d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 54778,
+      "source_metadata": {
+        "key": "photo/chiharu/2nd.jpg",
+        "etag": "a46e985f6bd91706298f170b84efa98b",
+        "last_modified": "2026-08-11T14:57:12.805Z",
+        "size": 54778,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/2nd-single/2nd.jpg",
+        "etag": "a46e985f6bd91706298f170b84efa98b",
+        "last_modified": "2026-11-08T04:49:14.335Z",
+        "size": 54778,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:15.662Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/uta.jpg",
+      "new_key": "members/uta/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:11.872Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "5e18cebcbaaef04d30d3fcdc401af8773d360e9ea5114089b104f76ffc90ba4b",
+      "target_sha256": "5e18cebcbaaef04d30d3fcdc401af8773d360e9ea5114089b104f76ffc90ba4b",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 164982,
+      "source_metadata": {
+        "key": "photo/avatar/16th/uta.jpg",
+        "etag": "75c45172ff2ab2273e7ccfd42643da91",
+        "last_modified": "2026-08-11T14:57:09.836Z",
+        "size": 164982,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/uta/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "75c45172ff2ab2273e7ccfd42643da91",
+        "last_modified": "2026-11-08T04:49:14.370Z",
+        "size": 164982,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:15.666Z"
+    },
+    {
+      "old_key": "photo/chiharu/1st.jpg",
+      "new_key": "members/chiharu/official-photos/singles/1st-single/1st.jpg",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:11.872Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f4d0a17bca54e96902db626150cd42a7136f792ff6812101ffac35f7fa524d81",
+      "target_sha256": "f4d0a17bca54e96902db626150cd42a7136f792ff6812101ffac35f7fa524d81",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 93217,
+      "source_metadata": {
+        "key": "photo/chiharu/1st.jpg",
+        "etag": "5a44317f2ce9a1fa196422fcaa3990f4",
+        "last_modified": "2026-08-11T14:57:10.982Z",
+        "size": 93217,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/1st-single/1st.jpg",
+        "etag": "5a44317f2ce9a1fa196422fcaa3990f4",
+        "last_modified": "2026-11-08T04:49:14.362Z",
+        "size": 93217,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:16.023Z"
+    },
+    {
+      "old_key": "photo/chiharu/3rd.jpg",
+      "new_key": "members/chiharu/official-photos/singles/3rd-single/3rd.jpg",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:11.872Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "5b02e91a26a32b4862a2d23afa943ea70313ad9cabc5d0f7a7e2a5a7b043ec6e",
+      "target_sha256": "5b02e91a26a32b4862a2d23afa943ea70313ad9cabc5d0f7a7e2a5a7b043ec6e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 105628,
+      "source_metadata": {
+        "key": "photo/chiharu/3rd.jpg",
+        "etag": "ca8a4de968632f3acefdd7dd7316b01b",
+        "last_modified": "2026-08-11T14:57:09.784Z",
+        "size": 105628,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/3rd-single/3rd.jpg",
+        "etag": "ca8a4de968632f3acefdd7dd7316b01b",
+        "last_modified": "2026-11-08T04:49:14.736Z",
+        "size": 105628,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:16.361Z"
+    },
+    {
+      "old_key": "photo/chiharu/4th.webp",
+      "new_key": "members/chiharu/official-photos/singles/4th-single/4th.webp",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:15.662Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "568724df04474b5f293c274be5a36b32584796f1043556ec6fb79a05b3b0bf34",
+      "target_sha256": "568724df04474b5f293c274be5a36b32584796f1043556ec6fb79a05b3b0bf34",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 61130,
+      "source_metadata": {
+        "key": "photo/chiharu/4th.webp",
+        "etag": "83dcd5ce2e4668c9fc38539bd97fd2dd",
+        "last_modified": "2026-08-11T14:57:11.270Z",
+        "size": 61130,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/4th-single/4th.webp",
+        "etag": "83dcd5ce2e4668c9fc38539bd97fd2dd",
+        "last_modified": "2026-11-08T04:49:18.006Z",
+        "size": 61130,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:19.290Z"
+    },
+    {
+      "old_key": "photo/chiharu/5th.webp",
+      "new_key": "members/chiharu/official-photos/singles/5th-single/5th.webp",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:15.666Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "0c0e3c42c2948110c4a8e337cb5fdd7e2e0e7a6a2c7c97e4238db303cc0f5ab0",
+      "target_sha256": "0c0e3c42c2948110c4a8e337cb5fdd7e2e0e7a6a2c7c97e4238db303cc0f5ab0",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 130172,
+      "source_metadata": {
+        "key": "photo/chiharu/5th.webp",
+        "etag": "0de541058775a63080216d8bf7a5d0db",
+        "last_modified": "2026-08-11T14:57:09.674Z",
+        "size": 130172,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/5th-single/5th.webp",
+        "etag": "0de541058775a63080216d8bf7a5d0db",
+        "last_modified": "2026-11-08T04:49:18.194Z",
+        "size": 130172,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:19.799Z"
+    },
+    {
+      "old_key": "photo/chiharu/6th.webp",
+      "new_key": "members/chiharu/official-photos/singles/6th-single/6th.webp",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:16.023Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "49a9f4bd88b9fc23144758c7dc97c56cdc4eba8bd20be0050b5fdbe25813b9a7",
+      "target_sha256": "49a9f4bd88b9fc23144758c7dc97c56cdc4eba8bd20be0050b5fdbe25813b9a7",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 139312,
+      "source_metadata": {
+        "key": "photo/chiharu/6th.webp",
+        "etag": "e26c819d1fa9158736a42945c05ad9b8",
+        "last_modified": "2026-08-11T14:57:11.243Z",
+        "size": 139312,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/6th-single/6th.webp",
+        "etag": "e26c819d1fa9158736a42945c05ad9b8",
+        "last_modified": "2026-11-08T04:49:18.624Z",
+        "size": 139312,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:19.914Z"
+    },
+    {
+      "old_key": "photo/chiharu/7th.webp",
+      "new_key": "members/chiharu/official-photos/singles/7th-single/7th.webp",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:16.361Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d63f03bdbc1976ce81db5f55e305448ae18bf1f9abe87cd94efa52aedb1c983f",
+      "target_sha256": "d63f03bdbc1976ce81db5f55e305448ae18bf1f9abe87cd94efa52aedb1c983f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 104460,
+      "source_metadata": {
+        "key": "photo/chiharu/7th.webp",
+        "etag": "c3a6058cb1aceb85f37335290b70acd6",
+        "last_modified": "2026-08-11T14:57:09.877Z",
+        "size": 104460,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/singles/7th-single/7th.webp",
+        "etag": "c3a6058cb1aceb85f37335290b70acd6",
+        "last_modified": "2026-11-08T04:49:18.782Z",
+        "size": 104460,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:20.051Z"
+    },
+    {
+      "old_key": "photo/chiharu/ChiharuWhiteDress.webp",
+      "new_key": "members/chiharu/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:19.290Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "23839d4e57535c299ad519077a1ca89c8ea3af5f8827b8f51972fb18190dcbd2",
+      "target_sha256": "23839d4e57535c299ad519077a1ca89c8ea3af5f8827b8f51972fb18190dcbd2",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 135156,
+      "source_metadata": {
+        "key": "photo/chiharu/ChiharuWhiteDress.webp",
+        "etag": "1b41df3838debc4ce9da151b0f787169",
+        "last_modified": "2026-08-11T14:57:11.298Z",
+        "size": 135156,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/other/debut.webp",
+        "etag": "1b41df3838debc4ce9da151b0f787169",
+        "last_modified": "2026-11-08T04:49:22.193Z",
+        "size": 135156,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:23.850Z"
+    },
+    {
+      "old_key": "photo/chiharu/chiharu.jpg",
+      "new_key": "members/chiharu/official-photos/other/chiharu-era.jpg",
+      "bucket": "227wiki",
+      "batch": "B04",
+      "started_at": "2026-11-08T04:49:19.799Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d6eb8270542dceebb4c175d184cded2a62c2494def91c172daa1c4084ebe97ac",
+      "target_sha256": "d6eb8270542dceebb4c175d184cded2a62c2494def91c172daa1c4084ebe97ac",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 2231428,
+      "source_metadata": {
+        "key": "photo/chiharu/chiharu.jpg",
+        "etag": "3fa930bb5830333a74f878e6dd3e32cb",
+        "last_modified": "2026-08-11T14:57:10.311Z",
+        "size": 2231428,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/official-photos/other/chiharu-era.jpg",
+        "etag": "3fa930bb5830333a74f878e6dd3e32cb",
+        "last_modified": "2026-11-08T04:49:22.546Z",
+        "size": 2231428,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:24.040Z"
+    }
+  ]
+}

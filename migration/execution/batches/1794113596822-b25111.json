@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/mizuha/MizuhaWhiteDress.webp",
+      "new_key": "members/mizuha/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:03.467Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "1b8c84abbc6deb177e5a30a8677227ff4819d3eb4d28348316dd439dd260403f",
+      "target_sha256": "1b8c84abbc6deb177e5a30a8677227ff4819d3eb4d28348316dd439dd260403f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 121524,
+      "source_metadata": {
+        "key": "photo/mizuha/MizuhaWhiteDress.webp",
+        "etag": "bc7178a4b5ca067a2493229ab125ca38",
+        "last_modified": "2026-08-11T14:57:10.958Z",
+        "size": 121524,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/other/debut.webp",
+        "etag": "bc7178a4b5ca067a2493229ab125ca38",
+        "last_modified": "2026-11-08T04:53:06.036Z",
+        "size": 121524,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:07.370Z"
+    },
+    {
+      "old_key": "photo/moe/12th.jpg",
+      "new_key": "members/moe/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:03.467Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "01cdccc4dd271434d0499c9577aeda34cdb0557b229b850d459b34d606c32e38",
+      "target_sha256": "01cdccc4dd271434d0499c9577aeda34cdb0557b229b850d459b34d606c32e38",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 205275,
+      "source_metadata": {
+        "key": "photo/moe/12th.jpg",
+        "etag": "9e49fe2f5aecfbd342412422678a2fc9",
+        "last_modified": "2026-08-11T14:57:12.067Z",
+        "size": 205275,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/moe/official-photos/singles/12th-single/12th.jpg",
+        "etag": "9e49fe2f5aecfbd342412422678a2fc9",
+        "last_modified": "2026-11-08T04:53:06.044Z",
+        "size": 205275,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:07.629Z"
+    },
+    {
+      "old_key": "photo/mizuha/riko.jpg",
+      "new_key": "members/mizuha/official-photos/other/photo-1.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:03.467Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "32cbddafb604279ab5b3da1c5fd3cbe78cb580afc1b9c46e667837c9b94c8e4c",
+      "target_sha256": "32cbddafb604279ab5b3da1c5fd3cbe78cb580afc1b9c46e667837c9b94c8e4c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 196843,
+      "source_metadata": {
+        "key": "photo/mizuha/riko.jpg",
+        "etag": "371a6d86f8f2cb186947a1b308629a17",
+        "last_modified": "2026-08-11T14:57:10.596Z",
+        "size": 196843,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/other/photo-1.jpg",
+        "etag": "371a6d86f8f2cb186947a1b308629a17",
+        "last_modified": "2026-11-08T04:53:06.841Z",
+        "size": 196843,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:08.188Z"
+    },
+    {
+      "old_key": "photo/moe/13th.jpg",
+      "new_key": "members/moe/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:03.467Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c5f8fe769d746ae7620405f287fa897e0c326e41d545c12a22849febe659dd9d",
+      "target_sha256": "c5f8fe769d746ae7620405f287fa897e0c326e41d545c12a22849febe659dd9d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 225858,
+      "source_metadata": {
+        "key": "photo/moe/13th.jpg",
+        "etag": "8d22574c649be6434b44c51ac0a7a184",
+        "last_modified": "2026-08-11T14:57:09.837Z",
+        "size": 225858,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/moe/official-photos/singles/13th-single/13th.jpg",
+        "etag": "8d22574c649be6434b44c51ac0a7a184",
+        "last_modified": "2026-11-08T04:53:07.284Z",
+        "size": 225858,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:09.065Z"
+    },
+    {
+      "old_key": "photo/nagomi/10th.jpg",
+      "new_key": "members/nagomi/official-photos/singles/10th-single/10th.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:07.370Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c5bf5e415f60d9f00a90e067cc9526da1500668b14bad372edb1b8f7113164aa",
+      "target_sha256": "c5bf5e415f60d9f00a90e067cc9526da1500668b14bad372edb1b8f7113164aa",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 416544,
+      "source_metadata": {
+        "key": "photo/nagomi/10th.jpg",
+        "etag": "9d2fce900d12d9c064c9ddfdb1f42c28",
+        "last_modified": "2026-09-16T04:11:03.511Z",
+        "size": 416544,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/10th-single/10th.jpg",
+        "etag": "9d2fce900d12d9c064c9ddfdb1f42c28",
+        "last_modified": "2026-11-08T04:53:10.083Z",
+        "size": 416544,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:11.432Z"
+    },
+    {
+      "old_key": "photo/nagomi/11th.jpg",
+      "new_key": "members/nagomi/official-photos/singles/11th-single/11th.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:07.629Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3ccd3ebc1897eabd6cda5ea31ed354d90fb679161e1135c19392c90d4122883b",
+      "target_sha256": "3ccd3ebc1897eabd6cda5ea31ed354d90fb679161e1135c19392c90d4122883b",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 72494,
+      "source_metadata": {
+        "key": "photo/nagomi/11th.jpg",
+        "etag": "c899c021ad5c77f3c6eed3f32b58b767",
+        "last_modified": "2026-09-16T04:11:03.178Z",
+        "size": 72494,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/11th-single/11th.jpg",
+        "etag": "c899c021ad5c77f3c6eed3f32b58b767",
+        "last_modified": "2026-11-08T04:53:11.274Z",
+        "size": 72494,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:12.668Z"
+    },
+    {
+      "old_key": "photo/nagomi/13th.jpg",
+      "new_key": "members/nagomi/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:09.065Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f058fba6fd18600b531cd806cd86f05ea046684e584c7b6b14a7b8caf038d31f",
+      "target_sha256": "f058fba6fd18600b531cd806cd86f05ea046684e584c7b6b14a7b8caf038d31f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 299568,
+      "source_metadata": {
+        "key": "photo/nagomi/13th.jpg",
+        "etag": "6476aa0448c29d592779643488ae2910",
+        "last_modified": "2026-08-11T14:57:12.474Z",
+        "size": 299568,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/13th-single/13th.jpg",
+        "etag": "6476aa0448c29d592779643488ae2910",
+        "last_modified": "2026-11-08T04:53:11.546Z",
+        "size": 299568,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:12.899Z"
+    },
+    {
+      "old_key": "photo/nagomi/12th.jpg",
+      "new_key": "members/nagomi/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:08.188Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "9e629760356225941f1dea666fb44cf8499f4e737192675198765a215aa63015",
+      "target_sha256": "9e629760356225941f1dea666fb44cf8499f4e737192675198765a215aa63015",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 198245,
+      "source_metadata": {
+        "key": "photo/nagomi/12th.jpg",
+        "etag": "75b7deb71f1d69ecd6f9b789d88acb3e",
+        "last_modified": "2026-08-11T14:57:10.031Z",
+        "size": 198245,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/12th-single/12th.jpg",
+        "etag": "75b7deb71f1d69ecd6f9b789d88acb3e",
+        "last_modified": "2026-11-08T04:53:11.930Z",
+        "size": 198245,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:13.359Z"
+    },
+    {
+      "old_key": "photo/nagomi/14th.webp",
+      "new_key": "members/nagomi/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:11.432Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3e058ee90823b489bdb42480c1711202ef630c492a03b2b00f45bcdfed383019",
+      "target_sha256": "3e058ee90823b489bdb42480c1711202ef630c492a03b2b00f45bcdfed383019",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 101024,
+      "source_metadata": {
+        "key": "photo/nagomi/14th.webp",
+        "etag": "91848183deae0312ac8c8079e091ddb3",
+        "last_modified": "2026-08-11T14:57:09.777Z",
+        "size": 101024,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/14th-single/14th.webp",
+        "etag": "91848183deae0312ac8c8079e091ddb3",
+        "last_modified": "2026-11-08T04:53:13.974Z",
+        "size": 101024,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:15.306Z"
+    },
+    {
+      "old_key": "photo/nagomi/15th.webp",
+      "new_key": "members/nagomi/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B11",
+      "started_at": "2026-11-08T04:53:12.668Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "5361af2ce51fedce32631c36b253028f2533511d5f39da3ab1c58e55c478c923",
+      "target_sha256": "5361af2ce51fedce32631c36b253028f2533511d5f39da3ab1c58e55c478c923",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 77124,
+      "source_metadata": {
+        "key": "photo/nagomi/15th.webp",
+        "etag": "5630bb12ace80b04920d34a55388f4f6",
+        "last_modified": "2026-08-11T14:57:11.920Z",
+        "size": 77124,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/15th-single/15th.webp",
+        "etag": "5630bb12ace80b04920d34a55388f4f6",
+        "last_modified": "2026-11-08T04:53:15.065Z",
+        "size": 77124,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:16.431Z"
+    }
+  ]
+}

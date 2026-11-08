@@ -6,12 +6,12 @@ releaseNumber: 5
 releaseDate: "2020-02-26"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/5th-1.jpg
+cover: music/singles/5th-single/artwork/cover.jpg
 editions:
   - id: type-a
     name: 初回仕様限定盤 Type-A
     catalogNumber: SRCL-11413〜11414
-    cover: photo/songs/single/5th-1.jpg
+    cover: music/singles/5th-single/artwork/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -42,7 +42,7 @@ editions:
   - id: type-b
     name: 初回仕様限定盤 Type-B
     catalogNumber: SRCL-11415〜11416
-    cover: photo/songs/single/5th-2.jpg
+    cover: music/singles/5th-single/artwork/editions/type-b/cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -72,7 +72,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-11417
-    cover: photo/songs/single/5th-3.jpg
+    cover: music/singles/5th-single/artwork/editions/regular/cover.jpg
     audioDiscs:
       - label: CD
         tracks:

@@ -1,0 +1,45 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "audio/voicesample/chiharu/chiharu.mp3",
+      "new_key": "members/chiharu/audio/voice-samples/hibiki/chiharu.mp3",
+      "bucket": "227wiki",
+      "batch": "B01",
+      "started_at": "2026-11-08T04:46:10.157Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "dc6e1e7fa5508e1a50ea917420251e5b560f73021820f957b92d4b602dbed1fa",
+      "target_sha256": "dc6e1e7fa5508e1a50ea917420251e5b560f73021820f957b92d4b602dbed1fa",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 2811648,
+      "source_metadata": {
+        "key": "audio/voicesample/chiharu/chiharu.mp3",
+        "etag": "96f849c01b02b113798fccf145b18da2",
+        "last_modified": "2026-08-11T14:57:11.017Z",
+        "size": 2811648,
+        "http_metadata": {
+          "contentType": "audio/mpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/chiharu/audio/voice-samples/hibiki/chiharu.mp3",
+        "etag": "96f849c01b02b113798fccf145b18da2",
+        "last_modified": "2026-11-08T04:46:13.277Z",
+        "size": 2811648,
+        "http_metadata": {
+          "contentType": "audio/mpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:46:14.767Z"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "227wiki": {
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result": {
+      "domains": [
+        {
+          "domain": "res.227wiki.eu.org",
+          "status": {
+            "ssl": "active",
+            "ownership": "active"
+          },
+          "zoneId": "220127945cf3f7dcdeae087e5bf3889a",
+          "zoneName": "227wiki.eu.org",
+          "minTLS": "1.0",
+          "enabled": true
+        }
+      ]
+    }
+  },
+  "227wiki-res": {
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result": {
+      "domains": []
+    }
+  }
+}

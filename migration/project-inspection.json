@@ -1,0 +1,62 @@
+{
+  "repository_root": "/Users/astral/Desktop/Projects/227wiki-astro",
+  "branch": "dev",
+  "head": "f922dc48d27ecf982a1a4289df44dffccf1e7617",
+  "node": "v24.15.0",
+  "package_manager": "npm@11.12.1",
+  "lockfiles": [
+    "package-lock.json"
+  ],
+  "astro": {
+    "version_range": "^7.3.2",
+    "directories": [
+      "src/assets",
+      "src/components",
+      "src/config",
+      "src/content",
+      "src/layouts",
+      "src/lib",
+      "src/pages",
+      "src/scripts",
+      "src/styles"
+    ],
+    "output": "static (astro.config.mjs)"
+  },
+  "cloudflare_config_files": [],
+  "r2_related_scripts": [
+    "scripts/r2-inventory.mjs",
+    "scripts/r2-inventory/api.mjs",
+    "scripts/r2-inventory/csv.mjs",
+    "scripts/r2-inventory/objects.mjs",
+    "scripts/r2-inventory/references.mjs",
+    "scripts/r2-inventory/reports.mjs",
+    "scripts/r2-inventory/validate.mjs"
+  ],
+  "worktree_changes_at_run_start": "M .gitignore\n M docs/listening-embeds.md\n M docs/ui-design-audit.md\n M scripts/check-live-output.mjs\n D src/components/prototype/CossDialogProbe.tsx\n D src/components/prototype/LiveMemberCardDemo.tsx\n M src/components/wiki/article/Infobox.astro\n M src/components/wiki/article/WikiArticleLayout.astro\n M src/content.config.ts\n D src/pages/lab/[demo].astro\n D src/pages/lab/listening/[scenario].astro\n D src/pages/lab/song-index/[scenario].astro\n D src/pages/lab/ui/index.astro\n M src/pages/tv/index.astro\n M tests/ui-rules.test.mjs\n?? docs/migration/keisanchu-audit.json\n?? docs/migration/keisanchu-report.md\n?? docs/migration/keisanchu-watch-checks.json\n?? docs/tv-data-model.md\n?? docs/tv-index-ui.md\n?? migration/\n?? scripts/migrate-keisanchu.mjs\n?? scripts/r2-inventory.mjs\n?? scripts/r2-inventory/\n?? src/components/wiki/tv/\n?? src/content/tv/\n?? src/lib/tv-content.ts\n?? src/lib/tv-markdown.ts\n?? src/lib/tv-media.ts\n?? src/lib/tv-schema.ts\n?? src/lib/tv.ts\n?? src/pages/tv/[program]/\n?? tests/r2-inventory.test.mjs\n?? tests/tv.test.mjs",
+  "local_credentials_ignored": [
+    {
+      "file": ".env",
+      "ignored": true
+    },
+    {
+      "file": ".env.local",
+      "ignored": true
+    },
+    {
+      "file": ".env.production",
+      "ignored": true
+    },
+    {
+      "file": ".dev.vars",
+      "ignored": true
+    },
+    {
+      "file": ".dev.vars.local",
+      "ignored": true
+    }
+  ],
+  "credentials_in_environment": {
+    "account_id": false,
+    "api_token": false
+  }
+}

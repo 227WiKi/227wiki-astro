@@ -1,0 +1,54 @@
+{
+  "total_objects": 13414,
+  "total_bytes": 7755164399,
+  "buckets": {
+    "227wiki": {
+      "count": 13127,
+      "bytes": 7470319978
+    },
+    "227wiki-res": {
+      "count": 287,
+      "bytes": 284844421
+    }
+  },
+  "categories": {
+    "Archive": 12749,
+    "Member": 362,
+    "Avatar": 83,
+    "Music": 50,
+    "Event": 21,
+    "Program": 19,
+    "Audio": 65,
+    "Branding": 18,
+    "Site": 22,
+    "Unknown": 25
+  },
+  "statuses": {
+    "KEEP": 12749,
+    "MOVE": 0,
+    "REVIEW": 362,
+    "UNUSED": 303
+  },
+  "duplicate_groups": 300,
+  "duplicate_candidate_objects": 933,
+  "within_bucket_duplicate_groups": 57,
+  "cross_bucket_duplicate_groups": 244,
+  "zero_byte_objects": 328,
+  "folder_markers": 45,
+  "zero_byte_files": 283,
+  "mime_mismatches": 0,
+  "missing_content_type": 21,
+  "generic_content_type": 29,
+  "unknown_extension_mime": 1,
+  "extension_anomalies": 6,
+  "scanned_files": 640,
+  "reference_rows": 437,
+  "confirmed_static_rows": 391,
+  "referenced_objects": 290,
+  "multiple_reference_objects": 18,
+  "no_static_reference_objects": 13124,
+  "dynamic_candidate_objects": 38,
+  "dynamic_expression_rows": 29,
+  "missing_reference_rows": 66,
+  "manual_review_objects": 362
+}

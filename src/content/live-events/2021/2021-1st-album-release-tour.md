@@ -2,7 +2,7 @@
 titleJa: "22/7 1stアルバム『11という名の永遠の素数』リリース Tour 2021"
 kind: "live"
 officialUrl: "https://nanabunnonijyuuni-mobile.com/s/n110/page/release_tour_2021"
-poster: "photo/live/1st_album_release.jpg"
+poster: "events/2021/2021-1st-album-release-tour/key-visuals/poster.jpg"
 shows:
   - id: show-2021-07-11-1
     date: "2021-07-11"
