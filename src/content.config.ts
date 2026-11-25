@@ -1,5 +1,5 @@
 import { defineCollection } from "astro:content";
-import { glob } from "astro/loaders";
+import { file, glob } from "astro/loaders";
 import { z } from "astro/zod";
 import { liveShows, livePerformer, liveReference } from "./lib/live-schema";
 import { checkSongClassification, songCoverOf, songOrigin, songVersions } from "./lib/song-schema";
@@ -8,6 +8,8 @@ import { bonusMedia } from "./lib/bonus-media-schema";
 import { tvProgramSchema, tvSeasonSchema, tvEpisodeSchema, tvPersonSchema } from "./lib/tv-schema";
 import { radioProgramSchema, radioEpisodeSchema } from "./lib/radio-schema";
 import { animeWorkSchema, animeEpisodeSchema } from "./lib/anime-schema";
+
+import { webProgramSchema, webEpisodeSchema, webArchiveSchema } from "./lib/web-schema";
 
 const memberPhotoPath = z.string().min(1).regex(
   /^(?!\/)(?![a-z][a-z0-9+.-]*:)(?!.*(?:^|\/)\.\.(?:\/|$))[^\\?#]+$/i,
@@ -224,4 +226,8 @@ const radioEpisodes = defineCollection({ loader: glob({ base: "./src/content/rad
 const animeWorks = defineCollection({ loader: glob({ base: "./src/content/anime/works", pattern: "*.md" }), schema: animeWorkSchema });
 const animeEpisodes = defineCollection({ loader: glob({ base: "./src/content/anime/episodes", pattern: "*.md" }), schema: animeEpisodeSchema });
 
-export const collections = { members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople, radioPrograms, radioEpisodes, animeWorks, animeEpisodes };
+const webPrograms = defineCollection({ loader: file("./src/content/web/programs.json"), schema: webProgramSchema });
+const webEpisodes = defineCollection({ loader: file("./src/content/web/episodes.json"), schema: webEpisodeSchema });
+const webArchives = defineCollection({ loader: file("./src/content/web/archives.json"), schema: webArchiveSchema });
+
+export const collections = { members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople, radioPrograms, radioEpisodes, animeWorks, animeEpisodes, webPrograms, webEpisodes, webArchives };

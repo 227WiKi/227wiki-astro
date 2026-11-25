@@ -1,0 +1,28 @@
+---
+import EpisodeBrowser from "@/components/wiki/program/EpisodeBrowser.astro";
+import WebEpisodeCards from "./WebEpisodeCards.astro";
+import { episodeYearFilter, type EpisodeFilter } from "@/lib/program-episodes";
+import { webEpisodeIndexHref, webEpisodeKey, webHref, webRunLabel, type WebProgramEntry, type WebEpisodeEntry, type WebMember } from "@/lib/web";
+
+interface Props { program: WebProgramEntry; episodes: WebEpisodeEntry[]; members: WebMember[]; }
+const { program, episodes, members } = Astro.props;
+const { runs } = program.data;
+const filters: EpisodeFilter[] = [];
+if (runs.length) filters.push({
+  name: "run", label: "节目时期", defaultValue: runs[0].id,
+  options: runs.map((run) => ({ value: run.id, label: run.shortTitle ?? webRunLabel(run) })),
+});
+const years = [...new Set(episodes.flatMap(({ data }) => data.date ? [data.date.slice(0, 4)] : []))].sort();
+if (years.length > 1) filters.push(episodeYearFilter(years));
+---
+<EpisodeBrowser
+  base={webEpisodeIndexHref(program.id)}
+  parentHref={webHref(program.id)}
+  keys={episodes.map((episode) => webEpisodeKey(episode, members))}
+  filters={filters}
+  groupFilter={runs.length ? "run" : undefined}
+  placeholder="搜索回数、标题、嘉宾或日期"
+  unit="期"
+>
+  <WebEpisodeCards program={program} episodes={episodes} members={members} headingLevel={2} />
+</EpisodeBrowser>

@@ -1,0 +1,34 @@
+---
+import { Mic, UserRound, Users } from "lucide-react";
+import EpisodeCard from "@/components/wiki/program/EpisodeCard.astro";
+import EpisodeGrid from "@/components/wiki/program/EpisodeGrid.astro";
+import { webEpisodeHref, webEpisodeNumber, webMediaLinks, webPerson, webPeopleRoles, webRunLabel, type WebProgramEntry, type WebEpisodeEntry, type WebMember } from "@/lib/web";
+
+interface Props { program: WebProgramEntry; episodes: WebEpisodeEntry[]; members: WebMember[]; headingLevel?: 2 | 3; }
+const { program, episodes, members, headingLevel = 3 } = Astro.props;
+const { runs } = program.data;
+const groups = runs.length
+  ? runs.map((run) => ({ id: run.id, label: webRunLabel(run), rows: episodes.filter(({ data }) => data.run === run.id) }))
+  : [{ id: "all", label: "剧集", rows: episodes }];
+const showHeadings = groups.filter(({ rows }) => rows.length > 0).length > 1;
+const icons = { guest: UserRound, substitute: Mic, participant: Users };
+---
+<div data-episode-list class="flex min-w-0 flex-col gap-6">
+  {groups.filter(({ rows }) => rows.length > 0).map(({ id, label, rows }) => <EpisodeGrid group={id} label={label} heading={showHeadings} headingLevel={headingLevel}>
+    {rows.map((episode) => {
+      const { data } = episode;
+      const number = webEpisodeNumber(data);
+      const details = (Object.keys(webPeopleRoles) as (keyof typeof webPeopleRoles)[]).map((role) => ({
+        icon: icons[role],
+        label: webPeopleRoles[role],
+        values: data.people.filter((person) => person.role === role).map((person) => {
+          const { name, href } = webPerson(person, members);
+          return { text: name, href };
+        }),
+      }));
+      return <EpisodeCard id={episode.id} number={number} title={data.title} airDate={data.date}
+        permalink={webEpisodeHref(episode)} titleTag={showHeadings && headingLevel === 3 ? "h4" : "h3"} details={details}
+        media={webMediaLinks(data.mediaLinks, data.title ?? number)} />;
+    })}
+  </EpisodeGrid>)}
+</div>

@@ -1,0 +1,8 @@
+---
+import type { WebPerson as Person } from "@/lib/web-schema";
+import { webPerson, type WebMember } from "@/lib/web";
+interface Props { person: Person; members: WebMember[]; }
+const { person, members } = Astro.props;
+const { name, href } = webPerson(person, members);
+---
+{href ? <a href={href}>{name}</a> : <span>{name}</span>}

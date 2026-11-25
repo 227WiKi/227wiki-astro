@@ -172,6 +172,42 @@ for (const file of walkMarkdown(fileURLToPath(new URL('../src/content/radio/epis
   if (fs.existsSync(path.join(root, `radio/${data.program}/episodes/${id}/index.html`))) failures.push(`${id}: unexpected Episode Detail`);
 }
 if (files.some((file) => /(?:qa-radio|qa-empty|qa-single|qa-legacy)/.test(path.relative(root, file)))) failures.push('Temporary Radio QA route remains');
+// Web program pages preview episodes. Full episode indexes keep all episode anchors.
+const webData = (name) => JSON.parse(fs.readFileSync(new URL(`../src/content/web/${name}.json`, import.meta.url), 'utf8'));
+const webPrograms = webData('programs');
+const webEpisodes = webData('episodes');
+const webArchives = webData('archives');
+const webOutput = files.filter((file) => path.relative(root, file).startsWith('web/'));
+const webPaths = new Set(['web/index.html', ...Object.entries(webPrograms).flatMap(([id, data]) => [
+  `web/${id}/index.html`,
+  ...(data.kind === 'program' ? [`web/${id}/episodes/index.html`] : []),
+])]);
+for (const file of webOutput) if (!webPaths.has(path.relative(root, file))) failures.push(`${file}: unexpected Web route`);
+for (const relative of webPaths) {
+  const file = path.join(root, relative);
+  if (!fs.existsSync(file)) {
+    failures.push(`${relative}: missing Web page`);
+    continue;
+  }
+  const html = fs.readFileSync(file, 'utf8');
+  if ([...html.matchAll(/<h1\b/g)].length !== 1 || /<iframe\b/.test(html)) failures.push(`${relative}: expected one H1 and external media links`);
+  const program = relative.split('/')[1];
+  const episodeIds = Object.keys(webEpisodes).filter((id) => webEpisodes[id].program === program);
+  const preview = webPrograms[program]?.kind === 'program' && !relative.endsWith('/episodes/index.html');
+  const expectedEpisodes = preview ? episodeIds.slice(0, 4) : episodeIds;
+  const episodeAnchors = [...html.matchAll(/<article id="episode-([^"]+)"/g)].map(([, id]) => id);
+  if (episodeAnchors.slice().sort().join() !== expectedEpisodes.slice().sort().join()) {
+    failures.push(`${relative}: episode anchors do not match ${preview ? 'the preview' : 'the archive'}`);
+  }
+  if (preview && !html.includes(`href="/web/${program}/episodes/"`)) failures.push(`${relative}: missing full episode link`);
+  for (const [anchor, data] of Object.entries(webArchives).filter(([, data]) => data.program === program)) {
+    if (html.split(` id="${anchor}"`).length !== 2) failures.push(`${relative}: expected one anchor ${anchor}`);
+    if (data.episode && !html.includes(`href="/web/${webEpisodes[data.episode].program}/episodes/#episode-${data.episode}"`)) {
+      failures.push(`${relative}: missing link to the episode associated with ${anchor}`);
+    }
+  }
+}
+if (fs.existsSync(path.join(root, 'qa-web-media'))) failures.push('Temporary Web media fixture remains');
 // The Song Index lists each Song once, links every Song Detail page, and ships no fixtures.
 const songIndexFile = path.join(root, 'discography/songs/index.html');
 const songDetailIds = fs.existsSync(path.join(root, 'discography/songs'))
@@ -188,5 +224,5 @@ else {
 }
 if (fs.existsSync(path.join(root, 'lab'))) failures.push('Development lab routes remain in dist');
 if (fs.existsSync(path.join(root, 'qa-live-detail'))) failures.push('Temporary QA route remains in dist');
-console.log(JSON.stringify({ pages: files.length, liveDetails, songPages, tvPages, songIndexRows, songHistory, songReleases, internalLinks: links, failures }, null, 2));
+console.log(JSON.stringify({ pages: files.length, liveDetails, songPages, tvPages, webPages: webOutput.length, songIndexRows, songHistory, songReleases, internalLinks: links, failures }, null, 2));
 if (failures.length) process.exitCode = 1;

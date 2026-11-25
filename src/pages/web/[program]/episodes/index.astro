@@ -1,0 +1,43 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import WebEpisodeList from "@/components/wiki/web/WebEpisodeList.astro";
+import { loadWebContent } from "@/lib/web-content";
+import { webEpisodeIndexHref, webHref } from "@/lib/web";
+
+interface Props { program: CollectionEntry<"webPrograms">; }
+export async function getStaticPaths() {
+  const { programs } = await loadWebContent();
+  return programs.filter(({ data }) => data.kind === "program").map((program) => ({
+    params: { program: program.id },
+    props: { program },
+  }));
+}
+
+const { program } = Astro.props;
+const { episodes, members } = await loadWebContent();
+const ownEpisodes = episodes.filter(({ data }) => data.program === program.id);
+const title = program.data.title;
+const parentHref = webHref(program.id);
+---
+
+<BaseLayout title={`${title} 剧集`} description={`${title} 的剧集与观看入口。`} wide>
+  <WikiArticleLayout>
+    <ContextNav slot="context" title="网络节目" collapsedLabel={`${title} 剧集`} parent={{ label: title, href: parentHref }}
+      items={[{ label: "剧集", href: webEpisodeIndexHref(program.id), current: true }]} />
+    <div slot="header" class="web-episode-header flex min-w-0 flex-col gap-6">
+      <Breadcrumbs items={[{ label: "Web", href: "/web/" }, { label: title, href: parentHref }, { label: "剧集" }]} />
+      <PageHeader title="剧集" />
+    </div>
+    <WebEpisodeList program={program} episodes={ownEpisodes} members={members} />
+  </WikiArticleLayout>
+</BaseLayout>
+
+<style>
+  .web-episode-header :global(li:has(a[href]:not([aria-label]))) { min-inline-size: 0; flex-shrink: 1; }
+  .web-episode-header :global(a[href]:not([aria-label])) { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+</style>

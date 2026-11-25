@@ -5,6 +5,12 @@ import fs from "node:fs";
 
 /** Files covered by source checks; inherited styles and rendered layout still need review. */
 export const RULED_FILES = [
+  "src/pages/web/index.astro",
+  "src/pages/web/[program]/index.astro",
+  "src/pages/web/[program]/episodes/index.astro",
+  "src/components/wiki/web/WebEpisodeList.astro",
+  "src/components/wiki/web/WebEpisodeCards.astro",
+  "src/components/wiki/web/WebPerson.astro",
   "src/components/wiki/program/ProgramCard.tsx",
   "src/components/wiki/program/ProgramIndex.astro",
   "src/components/wiki/program/EpisodeBrowser.astro",
