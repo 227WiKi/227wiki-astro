@@ -1,0 +1,21 @@
+{
+  "objects": 333,
+  "completed": 333,
+  "failed": 0,
+  "sha256_matches": 334,
+  "metadata_verified": 334,
+  "sources_preserved": 334,
+  "bytes_copied": 281081675,
+  "by_category": {
+    "Members": 274,
+    "Events": 9,
+    "Music": 50
+  },
+  "by_operation": {
+    "COPY_GET_PUT": 333,
+    "COPY_GET_PUT_REFINEMENT": 1
+  },
+  "copy_operations": 334,
+  "final_object_keys": 333,
+  "filename_refinements": 1
+}

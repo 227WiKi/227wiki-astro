@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-08T08:14:27.969012+00:00",
+  "csv_rows": 275,
+  "unique_deleted_keys": 275,
+  "successful_delete_responses": 275,
+  "canonical_objects_verified_unchanged": 275,
+  "deleted_old_key_source_references": 0,
+  "remaining_objects": 0,
+  "remaining_markers": 0,
+  "unresolved_operations": 0,
+  "rate_limited_before_delete": 3,
+  "rate_limit_failures_resolved": 3,
+  "unrelated_baseline_changes": [],
+  "intentional_baseline_changes": [
+    "migration/reorganization/rollback-plan.md",
+    "migration/execution/rollback-plan.md",
+    "migration/reports/r2-photos-prefix-cleanup-report.md"
+  ],
+  "approval_status": "EXPLICITLY_APPROVED_COMPLETED"
+}

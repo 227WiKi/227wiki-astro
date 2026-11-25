@@ -1,0 +1,4 @@
+duplicate_keys,object_count,size_bytes,etag,category,recommendation
+assets/home/logo.svg;assets/logo.svg,2,7237,433836bdac3cdfe1a617ac20fa8519db,UNMAPPED_ASSET_DUPLICATE,Review asset role and legacy consumer before choosing one path
+assets/home/topics_frame (1).svg;assets/home/topics_frame.svg,2,612,24e3c93d8992b2a16c1d4e286a356f5d,UNMAPPED_ASSET_DUPLICATE,Review asset role and legacy consumer before choosing one path
+members/uta/free-talk.ts;video/freetalk/kawase_uta.ts,2,15818320,7b29d38b59f8b7ec5741c85ca2e59bdc,FREETALK_TS_EXCLUDED,Preserve both; TS playback work explicitly deferred

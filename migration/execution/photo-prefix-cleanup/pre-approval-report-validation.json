@@ -1,0 +1,15 @@
+{
+  "csv_rows": 275,
+  "csv_unique_old_keys": 275,
+  "verified": 275,
+  "deleted": 0,
+  "remaining": 275,
+  "unrelated_baseline_changes": [],
+  "intentional_baseline_changes": [
+    "migration/reorganization/rollback-plan.md",
+    "migration/execution/rollback-plan.md",
+    "migration/reports/r2-photos-prefix-cleanup-report.md"
+  ],
+  "source_deleted_key_references": 0,
+  "approval_status": "BLOCKED_PENDING_EXPLICIT_APPROVAL"
+}

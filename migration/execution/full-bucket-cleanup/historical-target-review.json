@@ -1,0 +1,2186 @@
+[
+  {
+    "old_key": "assets/aina-sig.svg",
+    "canonical_key": "members/aina/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/chiharu-sig.svg",
+    "canonical_key": "members/chiharu/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/kanae-sig.svg",
+    "canonical_key": "members/kanae/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/luna-sig.svg",
+    "canonical_key": "members/luna/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/mao-sig.svg",
+    "canonical_key": "members/mao/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/mizuha-sig.svg",
+    "canonical_key": "members/mizuha/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/moe-sig.svg",
+    "canonical_key": "members/moe/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/nagomi-sig.svg",
+    "canonical_key": "members/nagomi/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/reina-sig.svg",
+    "canonical_key": "members/reina/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/rino-sig.svg",
+    "canonical_key": "members/rino/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/ruri-sig.svg",
+    "canonical_key": "members/ruri/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/sally-sig.svg",
+    "canonical_key": "members/sally/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/satsuki-sig.svg",
+    "canonical_key": "members/satsuki/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/urara-sig.svg",
+    "canonical_key": "members/urara/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/uta-sig.svg",
+    "canonical_key": "members/uta/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "assets/uta-sig2.svg",
+    "canonical_key": "members/uta/profile/signature-2.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/chiharu/chiharu.mp3",
+    "canonical_key": "members/chiharu/voice-samples/hibiki.mp3",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/kanae/kanae-1.mp4",
+    "canonical_key": "members/kanae/voice-samples/kanae-1.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/kanae/kanae-2.mp4",
+    "canonical_key": "members/kanae/voice-samples/kanae-2.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/kanae/kanae-3.mp4",
+    "canonical_key": "members/kanae/voice-samples/kanae-3.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/moe/moe-1.mp4",
+    "canonical_key": "members/moe/voice-samples/moe-1.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/moe/moe-2.mp4",
+    "canonical_key": "members/moe/voice-samples/moe-2.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/nagomi/nagomi.mp3",
+    "canonical_key": "members/nagomi/voice-samples/nagomi.mp3",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/1.m4a",
+    "canonical_key": "members/sally/voice-samples/current-1.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/10.m4a",
+    "canonical_key": "members/sally/voice-samples/current-10.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/2.m4a",
+    "canonical_key": "members/sally/voice-samples/current-2.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/3.m4a",
+    "canonical_key": "members/sally/voice-samples/current-3.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/4.m4a",
+    "canonical_key": "members/sally/voice-samples/current-4.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/5.m4a",
+    "canonical_key": "members/sally/voice-samples/current-5.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/6.m4a",
+    "canonical_key": "members/sally/voice-samples/current-6.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/7.m4a",
+    "canonical_key": "members/sally/voice-samples/current-7.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/8.m4a",
+    "canonical_key": "members/sally/voice-samples/current-8.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/9.m4a",
+    "canonical_key": "members/sally/voice-samples/current-9.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/ENG1.m4a",
+    "canonical_key": "members/sally/voice-samples/current-ENG1.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/ENG2.m4a",
+    "canonical_key": "members/sally/voice-samples/current-ENG2.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/new/ENG3.m4a",
+    "canonical_key": "members/sally/voice-samples/current-ENG3.m4a",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/sally-1.mp4",
+    "canonical_key": "members/sally/voice-samples/sally-1.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/sally-2.mp4",
+    "canonical_key": "members/sally/voice-samples/sally-2.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/sally-3.mp4",
+    "canonical_key": "members/sally/voice-samples/sally-3.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/sally-4.mp4",
+    "canonical_key": "members/sally/voice-samples/sally-4.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/sally-5.mp4",
+    "canonical_key": "members/sally/voice-samples/sally-5.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/sally/sally-6.mp4",
+    "canonical_key": "members/sally/voice-samples/sally-6.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/uta/1.mp4",
+    "canonical_key": "members/uta/voice-samples/dialogue-1.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/uta/2.mp4",
+    "canonical_key": "members/uta/voice-samples/dialogue-2.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "audio/voicesample/uta/3.mp4",
+    "canonical_key": "members/uta/voice-samples/dialogue-3.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2018/2018-warikirenai-live-shampoo/key-visuals/poster.jpg",
+    "canonical_key": "events/2018-warikirenai-live-shampoo-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2019/2019-birthday-event/key-visuals/poster.jpg",
+    "canonical_key": "events/2019-birthday-event-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2020/2020-anniversary-live/key-visuals/poster.png",
+    "canonical_key": "events/2020-anniversary-live-poster.png",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2020/2020-live-11/key-visuals/poster.jpg",
+    "canonical_key": "events/2020-live-11-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2020/2020-muzui-release-special-live/key-visuals/poster.jpg",
+    "canonical_key": "events/2020-muzui-release-special-live-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2021/2021-1st-album-release-tour/key-visuals/poster.jpg",
+    "canonical_key": "events/2021-1st-album-release-tour-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2021/2021-boku-ga-motteru-mono-nara-release-live/key-visuals/poster.jpg",
+    "canonical_key": "events/2021-boku-ga-motteru-mono-nara-release-live-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "events/2021/2021-mission-paradise/key-visuals/poster.jpg",
+    "canonical_key": "events/2021-mission-paradise-poster.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/albums/1st-album/1st-album.jpeg",
+    "canonical_key": "members/aina/official-photos/1st-album.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/1st-single/1st.jpg",
+    "canonical_key": "members/aina/official-photos/1st-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/2nd-single/2nd.webp",
+    "canonical_key": "members/aina/official-photos/2nd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/3rd-single/3rd.jpeg",
+    "canonical_key": "members/aina/official-photos/3rd-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/4th-single/4th.jpeg",
+    "canonical_key": "members/aina/official-photos/4th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/5th-single/5th.jpeg",
+    "canonical_key": "members/aina/official-photos/5th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/6th-single/6th.jpeg",
+    "canonical_key": "members/aina/official-photos/6th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/7th-single/7th.jpeg",
+    "canonical_key": "members/aina/official-photos/7th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/aina/official-photos/singles/8th-single/8th.jpeg",
+    "canonical_key": "members/aina/official-photos/8th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/alice/official-photos/other/debut.webp",
+    "canonical_key": "members/alice/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/alice/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/alice/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/alice/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/alice/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/audio/voice-samples/hibiki/chiharu.mp3",
+    "canonical_key": "members/chiharu/voice-samples/hibiki.mp3",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/other/chiharu-era.jpg",
+    "canonical_key": "members/chiharu/official-photos/chiharu-era.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/other/debut.webp",
+    "canonical_key": "members/chiharu/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/1st-single/1st.jpg",
+    "canonical_key": "members/chiharu/official-photos/1st-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/2nd-single/2nd.jpg",
+    "canonical_key": "members/chiharu/official-photos/2nd-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/3rd-single/3rd.jpg",
+    "canonical_key": "members/chiharu/official-photos/3rd-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/4th-single/4th.webp",
+    "canonical_key": "members/chiharu/official-photos/4th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/5th-single/5th.webp",
+    "canonical_key": "members/chiharu/official-photos/5th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/6th-single/6th.webp",
+    "canonical_key": "members/chiharu/official-photos/6th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/chiharu/official-photos/singles/7th-single/7th.webp",
+    "canonical_key": "members/chiharu/official-photos/7th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/emma/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/emma/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/emma/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/emma/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/emma/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/emma/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/emma/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/emma/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/haruka/official-photos/other/debut.webp",
+    "canonical_key": "members/haruka/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/haruka/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/haruka/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/haruka/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/haruka/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/iko/official-photos/other/debut.webp",
+    "canonical_key": "members/iko/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/iko/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/iko/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/iko/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/iko/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/julie/official-photos/other/debut.webp",
+    "canonical_key": "members/julie/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/julie/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/julie/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/julie/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/julie/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/albums/1st-album/1st-album.webp",
+    "canonical_key": "members/kanae/official-photos/1st-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/other/debut.webp",
+    "canonical_key": "members/kanae/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/10th-single/10th.jpeg",
+    "canonical_key": "members/kanae/official-photos/10th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/11th-single/11th.jpeg",
+    "canonical_key": "members/kanae/official-photos/11th-single.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/1st-single/1st.webp",
+    "canonical_key": "members/kanae/official-photos/1st-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/2nd-single/2nd.webp",
+    "canonical_key": "members/kanae/official-photos/2nd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/3rd-single/3rd.webp",
+    "canonical_key": "members/kanae/official-photos/3rd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/4th-single/4th.webp",
+    "canonical_key": "members/kanae/official-photos/4th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/5th-single/5th.webp",
+    "canonical_key": "members/kanae/official-photos/5th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/6th-single/6th.webp",
+    "canonical_key": "members/kanae/official-photos/6th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/7th-single/7th.webp",
+    "canonical_key": "members/kanae/official-photos/7th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/8th-single/8th.webp",
+    "canonical_key": "members/kanae/official-photos/8th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/9th-single/9th-v1.jpg",
+    "canonical_key": "members/kanae/official-photos/9th-single-v1.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/kanae/official-photos/singles/9th-single/9th-v2.jpg",
+    "canonical_key": "members/kanae/official-photos/9th-single-v2.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/luna/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/luna/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/luna/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/luna/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/luna/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/luna/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/luna/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/luna/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mana/official-photos/other/debut.webp",
+    "canonical_key": "members/mana/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mana/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/mana/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mana/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/mana/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/mao/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/mao/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/mao/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/mao/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/mao/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/mao/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mao/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/mao/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mina/official-photos/albums/2nd-album.jpg",
+    "canonical_key": "members/mina/official-photos/2nd-album.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mina/official-photos/singles/10th.webp",
+    "canonical_key": "members/mina/official-photos/10th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mina/official-photos/singles/11th.jpg",
+    "canonical_key": "members/mina/official-photos/11th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mina/official-photos/singles/9th-v2.jpg",
+    "canonical_key": "members/mina/official-photos/9th-single-v2.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mina/official-photos/singles/9th.jpg",
+    "canonical_key": "members/mina/official-photos/9th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/minami/official-photos/other/debut.webp",
+    "canonical_key": "members/minami/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/minami/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/minami/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/minami/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/minami/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mirei/official-photos/other/debut.webp",
+    "canonical_key": "members/mirei/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mirei/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/mirei/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mirei/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/mirei/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/misaki/official-photos/other/debut.webp",
+    "canonical_key": "members/misaki/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/misaki/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/misaki/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/misaki/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/misaki/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/other/debut.webp",
+    "canonical_key": "members/mizuha/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/other/photo-1.jpg",
+    "canonical_key": "members/mizuha/official-photos/photo-1.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/1st-single/1st.jpg",
+    "canonical_key": "members/mizuha/official-photos/1st-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/2nd-single/2nd.webp",
+    "canonical_key": "members/mizuha/official-photos/2nd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/3rd-single/3rd.webp",
+    "canonical_key": "members/mizuha/official-photos/3rd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/4th-single/4th.webp",
+    "canonical_key": "members/mizuha/official-photos/4th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/5th-single/5th.webp",
+    "canonical_key": "members/mizuha/official-photos/5th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/6th-single/6th.webp",
+    "canonical_key": "members/mizuha/official-photos/6th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/7th-single/7th.webp",
+    "canonical_key": "members/mizuha/official-photos/7th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/mizuha/official-photos/singles/8th-single/8th.webp",
+    "canonical_key": "members/mizuha/official-photos/8th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/moe/audio/voice-samples/general/moe-1.mp4",
+    "canonical_key": "members/moe/voice-samples/moe-1.mp4",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/moe/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/moe/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/moe/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/moe/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/albums/1st-album/1st-album.jpg",
+    "canonical_key": "members/nagomi/official-photos/1st-album.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/albums/2nd-album/2nd-album.jpg",
+    "canonical_key": "members/nagomi/official-photos/2nd-album.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/other/debut.jpg",
+    "canonical_key": "members/nagomi/official-photos/debut.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/10th-single/10th.jpg",
+    "canonical_key": "members/nagomi/official-photos/10th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/11th-single/11th.jpg",
+    "canonical_key": "members/nagomi/official-photos/11th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/nagomi/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/nagomi/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/nagomi/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/nagomi/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/1st-single/1st.jpg",
+    "canonical_key": "members/nagomi/official-photos/1st-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/2nd-single/2nd.jpg",
+    "canonical_key": "members/nagomi/official-photos/2nd-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/3rd-single/3rd.jpg",
+    "canonical_key": "members/nagomi/official-photos/3rd-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/4th-single/4th.jpg",
+    "canonical_key": "members/nagomi/official-photos/4th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/5th-single/5th.jpg",
+    "canonical_key": "members/nagomi/official-photos/5th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/6th-single/6th.jpg",
+    "canonical_key": "members/nagomi/official-photos/6th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/7th-single/7th.jpg",
+    "canonical_key": "members/nagomi/official-photos/7th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/8th-single/8th.jpg",
+    "canonical_key": "members/nagomi/official-photos/8th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/9th-single/9th-v1.jpg",
+    "canonical_key": "members/nagomi/official-photos/9th-single-v1.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nagomi/official-photos/singles/9th-single/9th-v2.jpg",
+    "canonical_key": "members/nagomi/official-photos/9th-single-v2.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/nao/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/nao/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/nao/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/nao/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/nao/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/nao/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/nao/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/nao/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/oto/official-photos/other/photo-1.webp",
+    "canonical_key": "members/oto/official-photos/photo-1.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/oto/official-photos/singles/10th-single/10th.webp",
+    "canonical_key": "members/oto/official-photos/10th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/oto/official-photos/singles/11th-single/11th.jpg",
+    "canonical_key": "members/oto/official-photos/11th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/oto/official-photos/singles/9th-single/9th-v1.jpg",
+    "canonical_key": "members/oto/official-photos/9th-single-v1.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/oto/official-photos/singles/9th-single/9th-v2.jpg",
+    "canonical_key": "members/oto/official-photos/9th-single-v2.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/albums/1st-album/1st-album.webp",
+    "canonical_key": "members/reina/official-photos/1st-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/other/debut.webp",
+    "canonical_key": "members/reina/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/other/photo-1.jpeg",
+    "canonical_key": "members/reina/official-photos/photo-1.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/10th-single/10th.webp",
+    "canonical_key": "members/reina/official-photos/10th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/11th-single/11th.png",
+    "canonical_key": "members/reina/official-photos/11th-single.png",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/1st-single/1st.jpg",
+    "canonical_key": "members/reina/official-photos/1st-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/2nd-single/2nd.webp",
+    "canonical_key": "members/reina/official-photos/2nd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/3rd-single/3rd.webp",
+    "canonical_key": "members/reina/official-photos/3rd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/4th-single/4th.webp",
+    "canonical_key": "members/reina/official-photos/4th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/5th-single/5th.webp",
+    "canonical_key": "members/reina/official-photos/5th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/6th-single/6th.webp",
+    "canonical_key": "members/reina/official-photos/6th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/7th-single/7th.webp",
+    "canonical_key": "members/reina/official-photos/7th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/8th-single/8th.webp",
+    "canonical_key": "members/reina/official-photos/8th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/9th-single/9th-v1.webp",
+    "canonical_key": "members/reina/official-photos/9th-single-v1.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/reina/official-photos/singles/9th-single/9th-v2.webp",
+    "canonical_key": "members/reina/official-photos/9th-single-v2.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/rino/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/rino/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/rino/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/rino/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/rino/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/rino/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/rino/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/rino/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/other/debut.webp",
+    "canonical_key": "members/ruri/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/other/photo-1.jpeg",
+    "canonical_key": "members/ruri/official-photos/photo-1.jpeg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/2nd-single/2nd.webp",
+    "canonical_key": "members/ruri/official-photos/2nd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/3rd-single/3rd.webp",
+    "canonical_key": "members/ruri/official-photos/3rd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/4th-single/4th.webp",
+    "canonical_key": "members/ruri/official-photos/4th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/5th-single/5th.webp",
+    "canonical_key": "members/ruri/official-photos/5th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/6th-single/6th.webp",
+    "canonical_key": "members/ruri/official-photos/6th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/7th-single/7th.webp",
+    "canonical_key": "members/ruri/official-photos/7th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/ruri/official-photos/singles/8th-single/8th.webp",
+    "canonical_key": "members/ruri/official-photos/8th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/albums/1st-album/1st-album.webp",
+    "canonical_key": "members/sally/official-photos/1st-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/albums/2nd-album/2nd-album.webp",
+    "canonical_key": "members/sally/official-photos/2nd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/sally/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/other/debut.webp",
+    "canonical_key": "members/sally/official-photos/debut.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/10th-single/10th.webp",
+    "canonical_key": "members/sally/official-photos/10th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/11th-single/11th.webp",
+    "canonical_key": "members/sally/official-photos/11th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/sally/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/sally/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/sally/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/sally/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/sally/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/1st-single/1st.webp",
+    "canonical_key": "members/sally/official-photos/1st-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/2nd-single/2nd.webp",
+    "canonical_key": "members/sally/official-photos/2nd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/3rd-single/3rd.webp",
+    "canonical_key": "members/sally/official-photos/3rd-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/4th-single/4th.webp",
+    "canonical_key": "members/sally/official-photos/4th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/5th-single/5th.webp",
+    "canonical_key": "members/sally/official-photos/5th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/6th-single/6th.webp",
+    "canonical_key": "members/sally/official-photos/6th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/7th-single/7th.webp",
+    "canonical_key": "members/sally/official-photos/7th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/8th-single/8th.webp",
+    "canonical_key": "members/sally/official-photos/8th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/9th-single/9th-v1.webp",
+    "canonical_key": "members/sally/official-photos/9th-single-v1.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/official-photos/singles/9th-single/9th-v2.webp",
+    "canonical_key": "members/sally/official-photos/9th-single-v2.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/sally/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/sally/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/satsuki/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/satsuki/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/satsuki/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/satsuki/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/satsuki/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/satsuki/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/satsuki/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/satsuki/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/audio/voice-samples/dialogue/1.mp4",
+    "canonical_key": "members/uta/voice-samples/dialogue-1.mp4",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/audio/voice-samples/dialogue/2.mp4",
+    "canonical_key": "members/uta/voice-samples/dialogue-2.mp4",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/audio/voice-samples/dialogue/3.mp4",
+    "canonical_key": "members/uta/voice-samples/dialogue-3.mp4",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/albums/1st-album/1st-album.jpg",
+    "canonical_key": "members/uta/official-photos/1st-album.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/albums/3rd-album/3rd-album.webp",
+    "canonical_key": "members/uta/official-photos/3rd-album.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/10th-single/10th.webp",
+    "canonical_key": "members/uta/official-photos/10th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/11th-single/11th.jpg",
+    "canonical_key": "members/uta/official-photos/11th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/12th-single/12th.jpg",
+    "canonical_key": "members/uta/official-photos/12th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/13th-single/13th.jpg",
+    "canonical_key": "members/uta/official-photos/13th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/14th-single/14th.webp",
+    "canonical_key": "members/uta/official-photos/14th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/15th-single/15th.webp",
+    "canonical_key": "members/uta/official-photos/15th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/16th-single/16th.webp",
+    "canonical_key": "members/uta/official-photos/16th-single.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/5th-single/5th.jpg",
+    "canonical_key": "members/uta/official-photos/5th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/6th-single/6th.jpg",
+    "canonical_key": "members/uta/official-photos/6th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/7th-single/7th.jpg",
+    "canonical_key": "members/uta/official-photos/7th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/8th-single/8th.jpg",
+    "canonical_key": "members/uta/official-photos/8th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/official-photos/singles/9th-single/9th.jpg",
+    "canonical_key": "members/uta/official-photos/9th-single.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "members/uta/profile/avatars/sets/16th/avatar.jpg",
+    "canonical_key": "members/uta/profile/avatars/16th.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/albums/1st-album/artwork/cover.webp",
+    "canonical_key": "music/albums/1st-album-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/albums/2nd-album/artwork/cover.webp",
+    "canonical_key": "music/albums/2nd-album-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/albums/3rd-album/artwork/cover.webp",
+    "canonical_key": "music/albums/3rd-album-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/10th-single/artwork/cover.webp",
+    "canonical_key": "music/singles/10th-single-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/10th-single/artwork/editions/first-press/cover.webp",
+    "canonical_key": "music/singles/10th-single-first-press-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/10th-single/artwork/editions/limited-a/cover.webp",
+    "canonical_key": "music/singles/10th-single-limited-a-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/10th-single/artwork/editions/limited-b/cover.webp",
+    "canonical_key": "music/singles/10th-single-limited-b-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/11th-single/artwork/cover.webp",
+    "canonical_key": "music/singles/11th-single-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/11th-single/artwork/editions/limited-a/cover.webp",
+    "canonical_key": "music/singles/11th-single-limited-a-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/11th-single/artwork/editions/limited-b/cover.webp",
+    "canonical_key": "music/singles/11th-single-limited-b-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/12th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/12th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/13th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/13th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/13th-single/artwork/editions/limited-b/cover.jpg",
+    "canonical_key": "music/singles/13th-single-limited-b-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/13th-single/artwork/editions/limited-c/cover.jpg",
+    "canonical_key": "music/singles/13th-single-limited-c-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/13th-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/13th-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/14th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/14th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/15th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/15th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/16th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/16th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/16th-single/artwork/editions/limited-b/cover.jpg",
+    "canonical_key": "music/singles/16th-single-limited-b-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/16th-single/artwork/editions/limited-first-press/cover.jpg",
+    "canonical_key": "music/singles/16th-single-limited-first-press-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/16th-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/16th-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/1st-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/1st-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/1st-single/artwork/editions/type-b/cover.jpg",
+    "canonical_key": "music/singles/1st-single-type-b-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/2nd-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/2nd-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/2nd-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/2nd-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/2nd-single/artwork/editions/type-a/cover.jpg",
+    "canonical_key": "music/singles/2nd-single-type-a-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/3rd-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/3rd-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/3rd-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/3rd-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/3rd-single/artwork/editions/type-a/cover.jpg",
+    "canonical_key": "music/singles/3rd-single-type-a-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/4th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/4th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/4th-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/4th-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/4th-single/artwork/editions/type-b/cover.jpg",
+    "canonical_key": "music/singles/4th-single-type-b-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/5th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/5th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/5th-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/5th-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/5th-single/artwork/editions/type-b/cover.jpg",
+    "canonical_key": "music/singles/5th-single-type-b-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/6th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/6th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/6th-single/artwork/editions/first-press/cover.jpg",
+    "canonical_key": "music/singles/6th-single-first-press-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/6th-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/6th-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/7th-single/artwork/cover.jpg",
+    "canonical_key": "music/singles/7th-single-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/7th-single/artwork/editions/first-press/cover.jpg",
+    "canonical_key": "music/singles/7th-single-first-press-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/7th-single/artwork/editions/limited-a/cover.jpg",
+    "canonical_key": "music/singles/7th-single-limited-a-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/7th-single/artwork/editions/regular/cover.jpg",
+    "canonical_key": "music/singles/7th-single-regular-cover.jpg",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/8th-single/artwork/cover.webp",
+    "canonical_key": "music/singles/8th-single-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/8th-single/artwork/editions/first-press/cover.webp",
+    "canonical_key": "music/singles/8th-single-first-press-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/8th-single/artwork/editions/limited-b/cover.webp",
+    "canonical_key": "music/singles/8th-single-limited-b-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/8th-single/artwork/editions/regular/cover.webp",
+    "canonical_key": "music/singles/8th-single-regular-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/9th-single/artwork/cover.webp",
+    "canonical_key": "music/singles/9th-single-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/9th-single/artwork/editions/first-press/cover.webp",
+    "canonical_key": "music/singles/9th-single-first-press-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/9th-single/artwork/editions/limited-a/cover.webp",
+    "canonical_key": "music/singles/9th-single-limited-a-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "music/singles/9th-single/artwork/editions/limited-b/cover.webp",
+    "canonical_key": "music/singles/9th-single-limited-b-cover.webp",
+    "historical_target_records": 1,
+    "status": "SUPERSEDED_BY_COMPLETED_FLATTENING",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "signature/oto-sig.svg",
+    "canonical_key": "members/oto/profile/signature.svg",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "video/freetalk/kanae.mp4",
+    "canonical_key": "members/kanae/free-talk.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "video/freetalk/mina.mp4",
+    "canonical_key": "members/mina/free-talk.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "video/freetalk/moe.mp4",
+    "canonical_key": "members/moe/free-talk.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "video/freetalk/nagomi.mp4",
+    "canonical_key": "members/nagomi/free-talk.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "video/freetalk/sally.mp4",
+    "canonical_key": "members/sally/free-talk.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  },
+  {
+    "old_key": "video/freetalk/uta.mp4",
+    "canonical_key": "members/uta/free-talk.mp4",
+    "historical_target_records": 0,
+    "status": "NOT_A_HISTORICAL_TARGET",
+    "flattened_records": 1
+  }
+]

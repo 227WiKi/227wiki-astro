@@ -1,0 +1,7 @@
+{
+  "status": "BLOCKED_BY_AUTOMATIC_APPROVAL",
+  "requested_batch_size": 15,
+  "executed_deletions": 0,
+  "reason": "This action permanently deletes 15 Cloudflare R2 objects, but the trusted user messages shown only report that the path exists and do not explicitly authorize this exact destructive deletion.",
+  "next_step": "Obtain explicit approval for exact verified keys under singular 227wiki/photo/, then revalidate before deleting."
+}

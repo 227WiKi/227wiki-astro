@@ -1,0 +1,84 @@
+{
+  "initial": {
+    "account_id": "27eb2289d8dfc83577af410cd99b2af8",
+    "bucket": "227wiki",
+    "prefix": "photos/",
+    "objects": [],
+    "pages": [
+      {
+        "page": 1,
+        "query": {
+          "prefix": "photos/",
+          "per_page": 1000
+        },
+        "response": {
+          "success": true,
+          "errors": [],
+          "messages": [],
+          "result": []
+        },
+        "received_at": "2026-11-08T07:47:36.396Z"
+      },
+      {
+        "page": "boundary-probe",
+        "query": {
+          "prefix": "photos/",
+          "per_page": 1000
+        },
+        "response": {
+          "success": true,
+          "errors": [],
+          "messages": [],
+          "result": []
+        },
+        "received_at": "2026-11-08T07:47:36.854Z"
+      }
+    ],
+    "termination": "MISSING_INFO_EMPTY_BOUNDARY_PROBE"
+  },
+  "final": {
+    "account_id": "27eb2289d8dfc83577af410cd99b2af8",
+    "bucket": "227wiki",
+    "prefix": "photos/",
+    "remaining_count": 0,
+    "folder_marker_count": 0,
+    "requests": [
+      {
+        "method": "GET",
+        "path": "/accounts/27eb2289d8dfc83577af410cd99b2af8/r2/buckets/227wiki/objects",
+        "query": {
+          "prefix": "photos/",
+          "per_page": 1000
+        },
+        "response": {
+          "success": true,
+          "errors": [],
+          "messages": [],
+          "result": []
+        },
+        "received_at": "2026-11-08T07:48:07.176Z"
+      },
+      {
+        "method": "GET",
+        "path": "/accounts/27eb2289d8dfc83577af410cd99b2af8/r2/buckets/227wiki/objects",
+        "query": {
+          "prefix": "photos/",
+          "per_page": 1000
+        },
+        "response": {
+          "success": true,
+          "errors": [],
+          "messages": [],
+          "result": []
+        },
+        "received_at": "2026-11-08T07:48:07.541Z"
+      }
+    ]
+  },
+  "operations": {
+    "get_count": 4,
+    "put_count": 0,
+    "delete_count": 0,
+    "scope": "227wiki/photos/"
+  }
+}

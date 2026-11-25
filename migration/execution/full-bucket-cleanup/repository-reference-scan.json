@@ -1,0 +1,19 @@
+{
+  "scanned_files": 668,
+  "excluded": "migration/**, docs/migration/**, generated/dependency/VCS directories",
+  "matches": [
+    {
+      "file": "tests/r2-migrate.test.mjs",
+      "line": 6,
+      "key": "members/sally/official-photos/singles/13th-single/13th.jpg",
+      "text": "  const row={source_bucket:'227wiki',target_bucket:'227wiki',old_key:'photo/sally/13th.jpg',new_key:'members/sally/official-photos/singles/13th-single/13th.jpg'};"
+    },
+    {
+      "file": "tests/r2-migrate.test.mjs",
+      "line": 20,
+      "key": "members/sally/official-photos/singles/13th-single/13th.jpg",
+      "text": "  const old='photo/sally/13th.jpg',key='members/sally/official-photos/singles/13th-single/13th.jpg';"
+    }
+  ],
+  "classification": "Two offline mock-only fixture references; no real R2 dependency; preserve tests as historical fixture. No active source/config/usage doc references."
+}

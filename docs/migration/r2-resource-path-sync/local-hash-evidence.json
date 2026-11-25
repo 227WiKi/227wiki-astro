@@ -1,0 +1,187 @@
+[
+  {
+    "local_file": "assets/contributor.svg",
+    "sha256": "0d0aef55180c731be631c3754315c48ef73a5516be4ee442ce42cf0018ce047d",
+    "canonical_key": "assets/contributor.svg"
+  },
+  {
+    "local_file": "assets/mizuha-sig.svg",
+    "sha256": "519b00bb23bfa968bec1b21c60e3265705b98b8e07154dae131ef13a01a48507",
+    "canonical_key": "members/mizuha/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/chiharu-sig.svg",
+    "sha256": "a21a2eff192ed80c0cb9a9741ae0b6ab5d4fac28919895da4f41860954dfb776",
+    "canonical_key": "members/chiharu/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/ruri-sig.svg",
+    "sha256": "6013177196ee1afbe6c59d40df5a63e37ae7ab7be121a3502280bc00a4167a06",
+    "canonical_key": "members/ruri/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/aina-sig.svg",
+    "sha256": "7adc385c667cb3afba9689ad12e0f3d04503c65ee553c0ae4440d2ac4ee8c3a9",
+    "canonical_key": "members/aina/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/moe-sig.svg",
+    "sha256": "d07ed568fb4f50ded6d80501a4d32967777f3a60c62b8bc09db2500721a83aca",
+    "canonical_key": "members/moe/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/uta-sig.svg",
+    "sha256": "3259d080ba811882524615a92f7719c0a9c25aa59cec9bdefc9afaf17d99b5af",
+    "canonical_key": "members/uta/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/sally-sig.svg",
+    "sha256": "ab25630796e4b3f4a997ff7a6a52b3a695e775d945df16528e7cd39e4d999c5c",
+    "canonical_key": "members/sally/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/keisanchu.svg",
+    "sha256": "82abb33bc870a9996789cacea49eae0c7a1e8341d60f56fd66cd8b4878b47330",
+    "canonical_key": "programs/keisanchu/logo.svg"
+  },
+  {
+    "local_file": "assets/kanae-sig.svg",
+    "sha256": "3a735b9770bc512e0682fcd13e91130055c1ee0c218d6f5286e64c6585350e9e",
+    "canonical_key": "members/kanae/profile/signature.svg"
+  },
+  {
+    "local_file": "assets/home/topics_frame (1).svg",
+    "sha256": "e872651815b5ccb058f44cfb8dfc9d7d9faf11e233c9fe2645302a6fa2b184eb",
+    "canonical_key": "assets/home/topics_frame (1).svg"
+  },
+  {
+    "local_file": "assets/home/banner2.png",
+    "sha256": "79f1dc883e11c1341322e961c1fdee5ae58d4e067d5889601eb6f03701cae2a5",
+    "canonical_key": "assets/home/banner2.png"
+  },
+  {
+    "local_file": "assets/photo/nagomi/nagomi-1st.jpg",
+    "sha256": "64a75bb8db410c9d3ae5361068e3908164ad2776a80a11d069edee3aa96f5065",
+    "canonical_key": "members/nagomi/official-photos/1st-single.jpg"
+  },
+  {
+    "local_file": "assets/photo/nagomi/4th.jpg",
+    "sha256": "6ecd2481cfaebff686f6b2e7640012426f481adf49ddc0210d31686ce53a2ba1",
+    "canonical_key": "members/nagomi/official-photos/4th-single.jpg"
+  },
+  {
+    "local_file": "assets/photo/aina/171227_227_img_04.jpg",
+    "sha256": "4d25f33786e43e446bfbcfc10a7c4ad0550e5a1b38f7e664190b56c8b4dc9941",
+    "canonical_key": "members/aina/official-photos/1st-single.jpg"
+  },
+  {
+    "local_file": "assets/photo/kanae/WhiteDress.webp",
+    "sha256": "a63c6a79427e94c42b4f3d7683c69c7c0a406a4afbdff6d5d4a1b26d45f94d27",
+    "canonical_key": "members/kanae/official-photos/debut.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/2nd.webp",
+    "sha256": "f6975e6429925a52fc72ceb80be97f1e9c358291aa5818390d6bfb740ab4dda8",
+    "canonical_key": "members/kanae/official-photos/2nd-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/4th.webp",
+    "sha256": "d2f20cb4aa8a4b1676a77c95c3106c320aae4b0b3ea583a6b85421227425989c",
+    "canonical_key": "members/kanae/official-photos/4th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/8th.webp",
+    "sha256": "f05c2bc83b27e5e0aee199e19a60b8c38ed2bcf150039073170a0b67dd42a9d0",
+    "canonical_key": "members/kanae/official-photos/8th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/6th.webp",
+    "sha256": "b947ae6f391ee8280c5b84862bf2a857512fd09fd2f9ecf66c499c405d49aba0",
+    "canonical_key": "members/kanae/official-photos/6th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/kanae-1st.webp",
+    "sha256": "1673c8b2be1fbe08bd3e94ade0a5398aaf2e5d044e4d16961cdbb8463e47e153",
+    "canonical_key": "members/kanae/official-photos/1st-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/5th.webp",
+    "sha256": "3ee4750ed29ace7cfb5663382aa8655207792661c52e331456d8969cad368405",
+    "canonical_key": "members/kanae/official-photos/5th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/7th.webp",
+    "sha256": "492574c1356ebc8dbe01856c49cb2c2cc7de391a2b0966db0e80486f4dafd58c",
+    "canonical_key": "members/kanae/official-photos/7th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/1st-album.webp",
+    "sha256": "6504c6e7df085d675d488ffba800f33fc2c2042c77b4bcc2c8cbbdb8975fed7e",
+    "canonical_key": "members/kanae/official-photos/1st-album.webp"
+  },
+  {
+    "local_file": "assets/photo/kanae/3rd.webp",
+    "sha256": "8cfd0af9c0cc74b75e45dce91d5722ae226c5f91a069860362099f7039027866",
+    "canonical_key": "members/kanae/official-photos/3rd-single.webp"
+  },
+  {
+    "local_file": "assets/photo/avatar/mei.jpg",
+    "sha256": "bdef2743189c7ec2840460d6ad9f9278b07fff413567d105a830a74d1c483fe6",
+    "canonical_key": "members/mei/profile/avatars/graduated.jpg"
+  },
+  {
+    "local_file": "assets/photo/ruri/WhiteDress.webp",
+    "sha256": "1a276387836614e5758878e93ea1ec15def0a23590c52530e0faece465a7ac59",
+    "canonical_key": "members/ruri/official-photos/debut.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/2nd.webp",
+    "sha256": "d0a329007f5d69651d06d8c168c6bdb5fb23c5aee97116ea4c1ab77004af3217",
+    "canonical_key": "members/ruri/official-photos/2nd-single.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/4th.webp",
+    "sha256": "806c0fc7185e716391d8c18d86fc25eb017a4bc0dbf538755ad4f20517a70ed1",
+    "canonical_key": "members/ruri/official-photos/4th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/8th.webp",
+    "sha256": "23d3a43d74b72ae45fb07082eda7ab35d71b60de296c4aef0982161af5d82d4e",
+    "canonical_key": "members/ruri/official-photos/8th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/ruri-1st.jpg",
+    "sha256": "453f0f53351c9a2d9efa8241049b2303f17066db1e0d008b7607274ba1b6ace6",
+    "canonical_key": "members/ruri/official-photos/ruri-1st.jpg"
+  },
+  {
+    "local_file": "assets/photo/ruri/6th.webp",
+    "sha256": "b33a2d7a746f360df58c0e8302f639132434720e9992890f8f5c5115de33cfba",
+    "canonical_key": "members/ruri/official-photos/6th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/5th.webp",
+    "sha256": "3a99d9007510f407f36a9e82432bd93109a98ccf4a8849493d468fc2bef8f674",
+    "canonical_key": "members/ruri/official-photos/5th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/7th.webp",
+    "sha256": "dcb79f6bccf8b9171761f019ab684f2dd48ac2942cef51a910e9d54bb9e79827",
+    "canonical_key": "members/ruri/official-photos/7th-single.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/1st-album.webp",
+    "sha256": "119b2a3854760bc5665d8c30aa65af247c84023a67b9fae35eb31401b2efa4a4",
+    "canonical_key": "members/ruri/official-photos/1st-album.webp"
+  },
+  {
+    "local_file": "assets/photo/ruri/3rd.webp",
+    "sha256": "4e2f3f7976f7c90483b4f1882b4c08977bf24206a04831914e26315243d61307",
+    "canonical_key": "members/ruri/official-photos/3rd-single.webp"
+  },
+  {
+    "local_file": "assets/photo/songs/single/5th-2.jpg",
+    "sha256": "e785b27997df447df43c2d210de3bcd1e22fffb1b37da586747e20885b1ad590",
+    "canonical_key": "music/singles/5th-single-type-b-cover.jpg"
+  }
+]

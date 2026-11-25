@@ -1,0 +1,337 @@
+{
+  "checked_at": "2026-11-08T08:00:20.942178+00:00",
+  "scanned_files": 625,
+  "inventoried_old_key_references": [],
+  "other_photo_key_references": [
+    {
+      "file": "src/content/members/urara.md",
+      "line": 45,
+      "key": "photo/urara/urara.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 48,
+      "key": "photo/urara/8th.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 51,
+      "key": "photo/urara/7th.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 54,
+      "key": "photo/urara/6th.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 57,
+      "key": "photo/urara/5th.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 60,
+      "key": "photo/urara/4th.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 63,
+      "key": "photo/urara/3rd.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 66,
+      "key": "photo/urara/2nd.jpg"
+    },
+    {
+      "file": "src/content/members/urara.md",
+      "line": 69,
+      "key": "photo/urara/1st.jpg"
+    },
+    {
+      "file": "src/content/members/nao.md",
+      "line": 54,
+      "key": "photo/nao/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/nao.md",
+      "line": 57,
+      "key": "photo/nao/11th.jpg"
+    },
+    {
+      "file": "src/content/members/nao.md",
+      "line": 60,
+      "key": "photo/nao/10th.webp"
+    },
+    {
+      "file": "src/content/members/nao.md",
+      "line": 63,
+      "key": "photo/nao/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/nao.md",
+      "line": 66,
+      "key": "photo/nao/9th.jpg"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 54,
+      "key": "photo/mei/hikari.jpg"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 57,
+      "key": "photo/mei/yui.jpg"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 60,
+      "key": "photo/mei/4th.webp"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 63,
+      "key": "photo/mei/3rd.webp"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 66,
+      "key": "photo/mei/2nd.webp"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 69,
+      "key": "photo/mei/1st.webp"
+    },
+    {
+      "file": "src/content/members/mei.md",
+      "line": 72,
+      "key": "photo/mei/first.webp"
+    },
+    {
+      "file": "src/content/members/luna.md",
+      "line": 49,
+      "key": "photo/luna/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/luna.md",
+      "line": 52,
+      "key": "photo/luna/11th.jpg"
+    },
+    {
+      "file": "src/content/members/luna.md",
+      "line": 55,
+      "key": "photo/luna/10th.webp"
+    },
+    {
+      "file": "src/content/members/luna.md",
+      "line": 58,
+      "key": "photo/luna/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/luna.md",
+      "line": 61,
+      "key": "photo/luna/9th.jpg"
+    },
+    {
+      "file": "src/content/members/ruri.md",
+      "line": 73,
+      "key": "photo/ruri/ruri-1st.webp"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 52,
+      "key": "photo/moe/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 55,
+      "key": "photo/moe/11th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 58,
+      "key": "photo/moe/10th.webp"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 61,
+      "key": "photo/moe/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 64,
+      "key": "photo/moe/9th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 67,
+      "key": "photo/moe/8th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 70,
+      "key": "photo/moe/1st-album.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 73,
+      "key": "photo/moe/7th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 76,
+      "key": "photo/moe/6th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 79,
+      "key": "photo/moe/5th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 82,
+      "key": "photo/moe/4th.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 85,
+      "key": "photo/moe/3rd.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 88,
+      "key": "photo/moe/2nd.jpg"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "line": 91,
+      "key": "photo/moe/1st.jpg"
+    },
+    {
+      "file": "src/content/members/satsuki.md",
+      "line": 54,
+      "key": "photo/satsuki/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/satsuki.md",
+      "line": 57,
+      "key": "photo/satsuki/11th.jpg"
+    },
+    {
+      "file": "src/content/members/satsuki.md",
+      "line": 60,
+      "key": "photo/satsuki/10th.webp"
+    },
+    {
+      "file": "src/content/members/satsuki.md",
+      "line": 63,
+      "key": "photo/satsuki/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/satsuki.md",
+      "line": 66,
+      "key": "photo/satsuki/9th.jpg"
+    },
+    {
+      "file": "src/content/members/mina.md",
+      "line": 38,
+      "key": "photo/mina/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/mina.md",
+      "line": 41,
+      "key": "photo/mina/11th.jpg"
+    },
+    {
+      "file": "src/content/members/mina.md",
+      "line": 44,
+      "key": "photo/mina/10th.webp"
+    },
+    {
+      "file": "src/content/members/mina.md",
+      "line": 47,
+      "key": "photo/mina/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/mina.md",
+      "line": 50,
+      "key": "photo/mina/9th.jpg"
+    },
+    {
+      "file": "src/content/members/rino.md",
+      "line": 58,
+      "key": "photo/rino/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/rino.md",
+      "line": 61,
+      "key": "photo/rino/11th.jpg"
+    },
+    {
+      "file": "src/content/members/rino.md",
+      "line": 64,
+      "key": "photo/rino/10th.webp"
+    },
+    {
+      "file": "src/content/members/rino.md",
+      "line": 67,
+      "key": "photo/rino/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/rino.md",
+      "line": 70,
+      "key": "photo/rino/9th.jpg"
+    },
+    {
+      "file": "src/content/members/mao.md",
+      "line": 58,
+      "key": "photo/mao/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/mao.md",
+      "line": 61,
+      "key": "photo/mao/11th.jpg"
+    },
+    {
+      "file": "src/content/members/mao.md",
+      "line": 64,
+      "key": "photo/mao/10th.webp"
+    },
+    {
+      "file": "src/content/members/mao.md",
+      "line": 67,
+      "key": "photo/mao/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/mao.md",
+      "line": 70,
+      "key": "photo/mao/9th.jpg"
+    },
+    {
+      "file": "src/content/members/emma.md",
+      "line": 54,
+      "key": "photo/emma/2nd-album.jpg"
+    },
+    {
+      "file": "src/content/members/emma.md",
+      "line": 57,
+      "key": "photo/emma/11th.jpg"
+    },
+    {
+      "file": "src/content/members/emma.md",
+      "line": 60,
+      "key": "photo/emma/10th.webp"
+    },
+    {
+      "file": "src/content/members/emma.md",
+      "line": 63,
+      "key": "photo/emma/9th-2.jpg"
+    },
+    {
+      "file": "src/content/members/emma.md",
+      "line": 66,
+      "key": "photo/emma/9th.jpg"
+    }
+  ]
+}

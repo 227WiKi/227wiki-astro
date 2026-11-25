@@ -1,0 +1,41 @@
+{
+  "completed_at": "2026-11-08T09:19:30.647932+00:00",
+  "live_inventory_at": "2026-11-08T09:04:31.451Z",
+  "live_nonarchive_objects": 372,
+  "repositories": {
+    "227wiki": {
+      "changed_files": 145,
+      "changed_references": 570,
+      "scanned_source_files": 362,
+      "built_html_pages": 313
+    },
+    "227wiki-astro": {
+      "changed_files": 2,
+      "changed_references": 6,
+      "scanned_source_files": 627,
+      "built_html_pages": 476
+    }
+  },
+  "stale_mapped_active_references": 0,
+  "all_changed_r2_targets_exist": true,
+  "unrelated_existing_file_changes": [],
+  "initial_user_changes_preserved": true,
+  "astro_tests_passed": 89,
+  "astro_check_errors": 0,
+  "astro_check_warnings": 0,
+  "astro_check_hints": 4,
+  "astro_production_build_passed": true,
+  "mkdocs_standard_build_passed": false,
+  "mkdocs_standard_build_block": "Existing git-committers plugin cannot resolve api.github.com in this environment",
+  "mkdocs_offline_build_passed": true,
+  "offline_build_difference": "Only git-committers network contributor metadata plugin excluded in temporary in-memory config; repository mkdocs.yml unchanged",
+  "python_js_avatars_live_valid": 28,
+  "remaining_astro_missing_photo_keys": 60,
+  "unique_missing_r2_keys_across_repositories": 61,
+  "r2_writes": 0,
+  "deployed": false,
+  "committed": false,
+  "old_repo_crlf_aware_diff_check_exit": 0,
+  "old_repo_original_line_endings_preserved": true,
+  "single_modified_line_trailing_spaces_trimmed": "docs/member/nao.md:14th-single reference"
+}

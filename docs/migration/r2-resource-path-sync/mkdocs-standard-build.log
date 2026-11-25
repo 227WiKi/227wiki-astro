@@ -1,0 +1,571 @@
+
+[31m │  ⚠  Warning from the Material for MkDocs team[0m
+[31m │[0m
+[31m │[0m  MkDocs 2.0, the underlying framework of Material for MkDocs,
+[31m │[0m  will introduce backward-incompatible changes, including:
+[31m │[0m
+[31m │  × [0mAll plugins will stop working – the plugin system has been removed
+[31m │  × [0mAll theme overrides will break – the theming system has been rewritten
+[31m │  × [0mNo migration path exists – existing projects cannot be upgraded
+[31m │  × [0mClosed contribution model – community members can't report bugs
+[31m │  × [0mCurrently unlicensed – unsuitable for production use
+[31m │[0m
+[31m │[0m  Our full analysis:
+[31m │[0m
+[31m │[0m  [4mhttps://squidfunk.github.io/mkdocs-material/blog/2026/02/18/mkdocs-2.0/[0m
+[0m
+INFO    -  NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/__init__.py", line 43, in <module>
+    import urllib3
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/__init__.py", line 35, in <module>
+    warnings.warn(
+
+INFO    -  [macros] - Found local Python module 'main' in: /Users/astral/Desktop/Projects/227WiKi
+INFO    -  [macros] - Found external Python module 'main' in: /Users/astral/Desktop/Projects/227WiKi
+INFO    -  [macros] - Functions found: define_env,on_pre_page_macros,on_post_page_macros,on_post_build
+INFO    -  git-committers plugin ENABLED
+WARNING -  git-committers plugin may require a GitHub token if you exceed the API rate limit or for private repositories. Set it under 'token' mkdocs.yml config or MKDOCS_GIT_COMMITTERS_APIKEY environment variable.
+INFO    -  [macros] - Config variables: ['extra', 'config', 'environment', 'plugin', 'git', 'consent', 'social', 'analytics', 'macros', 'filters', 'filters_builtin']
+INFO    -  [macros] - Config macros: ['context', 'macros_info', 'now', 'fix_url', 'member', 'disc', 'live']
+INFO    -  [macros] - Config filters: ['pretty', 'relative_url']
+INFO    -  git-committers: found page authors cache file - loading it
+INFO    -  Cleaning site directory
+INFO    -  Building documentation to directory: /private/tmp/227wiki-path-sync-site
+INFO    -  The following pages exist in the docs directory, but are not included in the "nav" configuration:
+  - watch.md
+  - songs/album/1st/index-bd.md
+  - songs/album/1st/index-disc.md
+  - songs/album/1st/index-disc2.md
+INFO    -  Doc file 'game/index.md' contains an unrecognized relative link '../songs/single/6th/index', it was left as is. Did you mean '../songs/single/6th/index.md'?
+INFO    -  Doc file 'live/2019/2019-birthday-event.md' contains an absolute link '/songs/single/5th/', it was left as is. Did you mean '../../songs/single/5th/index.md'?
+INFO    -  Doc file 'live/2020/2020-anniversary-live.md' contains an unrecognized relative link '../../songs/single/7th/', it was left as is. Did you mean '../../songs/single/7th/index.md'?
+INFO    -  Doc file 'live/2020/2020-anniversary-live.md' contains an unrecognized relative link '../../songs/single/7th/', it was left as is. Did you mean '../../songs/single/7th/index.md'?
+INFO    -  Doc file 'live/2020/2020-anniversary-live.md' contains an unrecognized relative link '../../songs/single/7th/', it was left as is. Did you mean '../../songs/single/7th/index.md'?
+INFO    -  Doc file 'live/2020/2020-muzui-release-special-live.md' contains an absolute link '/songs/single/6th/', it was left as is. Did you mean '../../songs/single/6th/index.md'?
+INFO    -  Doc file 'live/2020/2020-muzui-release-special-live.md' contains an absolute link '/songs/single/6th/', it was left as is. Did you mean '../../songs/single/6th/index.md'?
+INFO    -  Doc file 'live/2021/2021-1st-album-release-tour.md' contains an absolute link '/songs/single/8th/', it was left as is. Did you mean '../../songs/single/8th/index.md'?
+INFO    -  Doc file 'live/2021/2021-1st-album-release-tour.md' contains an absolute link '/songs/single/8th/', it was left as is. Did you mean '../../songs/single/8th/index.md'?
+INFO    -  Doc file 'live/2021/2021-boku-ga-motteru-mono-nara-release-live.md' contains an absolute link '/songs/album/1st/', it was left as is. Did you mean '../../songs/album/1st/index.md'?
+INFO    -  Doc file 'live/2022/2022-live-tour-14.md' contains an absolute link '/songs/single/9th/', it was left as is. Did you mean '../../songs/single/9th/index.md'?
+INFO    -  Doc file 'live/2022/2022-live-tour-14.md' contains an absolute link '/songs/single/9th/', it was left as is. Did you mean '../../songs/single/9th/index.md'?
+INFO    -  Doc file 'live/2022/2022-nananiji-natsumatsuri.md' contains an absolute link '/songs/single/10th/', it was left as is. Did you mean '../../songs/single/10th/index.md'?
+INFO    -  Doc file 'live/2022/2022-nananiji-natsumatsuri.md' contains an absolute link '/songs/single/10th/', it was left as is. Did you mean '../../songs/single/10th/index.md'?
+INFO    -  Doc file 'live/2022/2022-year-end-thanksgiving.md' contains an absolute link '/songs/single/11th/', it was left as is. Did you mean '../../songs/single/11th/index.md'?
+INFO    -  Doc file 'live/2022/2022-year-end-thanksgiving.md' contains an absolute link '/songs/single/11th/', it was left as is. Did you mean '../../songs/single/11th/index.md'?
+INFO    -  Doc file 'live/2023/2023-characters-theater.md' contains an absolute link '/songs/single/12th/', it was left as is. Did you mean '../../songs/single/12th/index.md'?
+INFO    -  Doc file 'live/2023/2023-characters-theater.md' contains an absolute link '/songs/single/12th/', it was left as is. Did you mean '../../songs/single/12th/index.md'?
+INFO    -  Doc file 'live/2023/2023-nananiji-natsumatsuri.md' contains an absolute link '/songs/album/2nd/', it was left as is. Did you mean '../../songs/album/2nd/index.md'?
+INFO    -  Doc file 'live/2023/2023-nananiji-natsumatsuri.md' contains an absolute link '/songs/album/2nd/', it was left as is. Did you mean '../../songs/album/2nd/index.md'?
+INFO    -  Doc file 'live/2023/2023-reina-miyase-graduation-concert.md' contains an absolute link '/songs/album/2nd/', it was left as is. Did you mean '../../songs/album/2nd/index.md'?
+INFO    -  Doc file 'live/2023/2023-spring-parade.md' contains an absolute link '/songs/album/2nd/', it was left as is. Did you mean '../../songs/album/2nd/index.md'?
+INFO    -  Doc file 'live/2023/2023-spring-parade.md' contains an absolute link '/songs/album/2nd/', it was left as is. Did you mean '../../songs/album/2nd/index.md'?
+INFO    -  Doc file 'live/2024/2024-character-live-red-or-white.md' contains an absolute link '/songs/single/14th/', it was left as is. Did you mean '../../songs/single/14th/index.md'?
+INFO    -  Doc file 'live/2024/2024-moe-suzuhana-graduation-concert.md' contains an absolute link '/songs/single/13th/', it was left as is. Did you mean '../../songs/single/13th/index.md'?
+INFO    -  Doc file 'live/2024/2024-summer-live-magic-school-days.md' contains an absolute link '/songs/single/13th/', it was left as is. Did you mean '../../songs/single/13th/index.md'?
+INFO    -  Doc file 'live/2024/2024-summer-live-magic-school-days.md' contains an absolute link '/songs/single/13th/', it was left as is. Did you mean '../../songs/single/13th/index.md'?
+INFO    -  Doc file 'live/2025/2025-spring-tour-casino-party.md' contains an absolute link '/songs/single/15th/', it was left as is. Did you mean '../../songs/single/15th/index.md'?
+INFO    -  Doc file 'live/2025/2025-spring-tour-casino-party.md' contains an absolute link '/songs/single/15th/', it was left as is. Did you mean '../../songs/single/15th/index.md'?
+INFO    -  Doc file 'live/2025/2025-summer-live-toybox.md' contains an absolute link '/songs/album/3rd/', it was left as is. Did you mean '../../songs/album/3rd/index.md'?
+INFO    -  Doc file 'live/2025/2025-summer-live-toybox.md' contains an absolute link '/songs/album/3rd/', it was left as is. Did you mean '../../songs/album/3rd/index.md'?
+INFO    -  Doc file 'member/emma.md' contains an absolute link '/assets/photo/emma/9th-2.jpg', it was left as is. Did you mean '../assets/photo/emma/9th-2.jpg'?
+INFO    -  Doc file 'member/emma.md' contains an absolute link '/assets/photo/emma/9th.jpg', it was left as is. Did you mean '../assets/photo/emma/9th.jpg'?
+INFO    -  Doc file 'member/luna.md' contains an absolute link '/assets/photo/luna/9th-2.jpg', it was left as is. Did you mean '../assets/photo/luna/9th-2.jpg'?
+INFO    -  Doc file 'member/luna.md' contains an absolute link '/assets/photo/luna/9th.jpg', it was left as is. Did you mean '../assets/photo/luna/9th.jpg'?
+INFO    -  Doc file 'member/luna.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean '../songs/single/12th/song-1.md'?
+INFO    -  Doc file 'member/mao.md' contains an absolute link '/assets/photo/mao/9th-2.jpg', it was left as is. Did you mean '../assets/photo/mao/9th-2.jpg'?
+INFO    -  Doc file 'member/mao.md' contains an absolute link '/assets/photo/mao/9th.jpg', it was left as is. Did you mean '../assets/photo/mao/9th.jpg'?
+INFO    -  Doc file 'member/mao.md' contains an absolute link '/songs/unit/#蛍光灯再生計画', it was left as is. Did you mean '../songs/unit/index.md#蛍光灯再生計画'?
+INFO    -  Doc file 'member/mao.md' contains an absolute link '/songs/single/2nd/song-3/', it was left as is. Did you mean '../songs/single/2nd/song-3.md'?
+INFO    -  Doc file 'member/mina.md' contains an absolute link '/songs/single/1st/song-2/', it was left as is. Did you mean '../songs/single/1st/song-2.md'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/9th-2.jpg', it was left as is. Did you mean '../assets/photo/moe/9th-2.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/9th.jpg', it was left as is. Did you mean '../assets/photo/moe/9th.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/8th.jpg', it was left as is. Did you mean '../assets/photo/moe/8th.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/1st-album.jpg', it was left as is. Did you mean '../assets/photo/moe/1st-album.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/7th.jpg', it was left as is. Did you mean '../assets/photo/moe/7th.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/6th.jpg', it was left as is. Did you mean '../assets/photo/moe/6th.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/5th.jpg', it was left as is. Did you mean '../assets/photo/moe/5th.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/4th.jpg', it was left as is. Did you mean '../assets/photo/moe/4th.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/3rd.jpg', it was left as is. Did you mean '../assets/photo/moe/3rd.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/2nd.jpg', it was left as is. Did you mean '../assets/photo/moe/2nd.jpg'?
+INFO    -  Doc file 'member/moe.md' contains an absolute link '/assets/photo/moe/1st.jpg', it was left as is. Did you mean '../assets/photo/moe/1st.jpg'?
+INFO    -  Doc file 'member/nao.md' contains an absolute link '/assets/photo/nao/9th-2.jpg', it was left as is. Did you mean '../assets/photo/nao/9th-2.jpg'?
+INFO    -  Doc file 'member/nao.md' contains an absolute link '/assets/photo/nao/9th.jpg', it was left as is. Did you mean '../assets/photo/nao/9th.jpg'?
+INFO    -  Doc file 'member/nao.md' contains an absolute link '/songs/unit/#白组', it was left as is. Did you mean '../songs/unit/index.md#白组'?
+INFO    -  Doc file 'member/oto.md' contains an absolute link '/songs/unit/#晴れた日のベンチ', it was left as is. Did you mean '../songs/unit/index.md#晴れた日のベンチ'?
+INFO    -  Doc file 'member/rino.md' contains an absolute link '/assets/photo/rino/9th-2.jpg', it was left as is. Did you mean '../assets/photo/rino/9th-2.jpg'?
+INFO    -  Doc file 'member/rino.md' contains an absolute link '/assets/photo/rino/9th.jpg', it was left as is. Did you mean '../assets/photo/rino/9th.jpg'?
+INFO    -  Doc file 'member/rino.md' contains an absolute link '/songs/single/4th/song-2/', it was left as is. Did you mean '../songs/single/4th/song-2.md'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/9th-2.jpg', it was left as is. Did you mean '../assets/photo/sally/9th-2.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/9th.jpg', it was left as is. Did you mean '../assets/photo/sally/9th.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/8th.jpg', it was left as is. Did you mean '../assets/photo/sally/8th.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/1st-album.jpg', it was left as is. Did you mean '../assets/photo/sally/1st-album.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/7th.jpg', it was left as is. Did you mean '../assets/photo/sally/7th.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/6th.jpg', it was left as is. Did you mean '../assets/photo/sally/6th.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/5th.jpg', it was left as is. Did you mean '../assets/photo/sally/5th.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/4th.jpg', it was left as is. Did you mean '../assets/photo/sally/4th.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/3rd.jpg', it was left as is. Did you mean '../assets/photo/sally/3rd.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/2nd.jpg', it was left as is. Did you mean '../assets/photo/sally/2nd.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/1st.jpg', it was left as is. Did you mean '../assets/photo/sally/1st.jpg'?
+INFO    -  Doc file 'member/sally.md' contains an absolute link '/assets/photo/sally/WhiteDress.jpg', it was left as is. Did you mean '../assets/photo/sally/WhiteDress.jpg'?
+INFO    -  Doc file 'member/satsuki.md' contains an absolute link '/assets/photo/satsuki/9th-2.jpg', it was left as is. Did you mean '../assets/photo/satsuki/9th-2.jpg'?
+INFO    -  Doc file 'member/satsuki.md' contains an absolute link '/assets/photo/satsuki/9th.jpg', it was left as is. Did you mean '../assets/photo/satsuki/9th.jpg'?
+INFO    -  Doc file 'member/satsuki.md' contains an absolute link '/songs/unit/#蛍光灯再生計画', it was left as is. Did you mean '../songs/unit/index.md#蛍光灯再生計画'?
+INFO    -  Doc file 'member/uta.md' contains an absolute link '/member/mei', it was left as is. Did you mean 'mei.md'?
+INFO    -  Doc file 'personal-bangumi/KawaseUta/sitakke-utakke.md' contains an absolute link '/assets/kawase-uta-utakke.jpg', it was left as is. Did you mean '../../assets/kawase-uta-utakke.jpg'?
+INFO    -  Doc file 'personal-bangumi/KawaseUta/utakata-radio.md' contains an absolute link '/assets/kawase-uta-utakata-radio.png', it was left as is. Did you mean '../../assets/kawase-uta-utakata-radio.png'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-1/', it was left as is. Did you mean '../../single/1st/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean '../../single/2nd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean '../../single/3rd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean '../../single/4th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean '../../single/5th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean '../../single/6th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean '../../single/7th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-3/', it was left as is. Did you mean '../../single/1st/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-1/', it was left as is. Did you mean '../../character/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-2/', it was left as is. Did you mean '../../character/song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-3/', it was left as is. Did you mean '../../character/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-4/', it was left as is. Did you mean '../../character/song-4.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-5/', it was left as is. Did you mean '../../character/song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-6/', it was left as is. Did you mean '../../character/song-6.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-7/', it was left as is. Did you mean '../../character/song-7.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-8/', it was left as is. Did you mean '../../character/song-8.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/character/song-9/', it was left as is. Did you mean '../../character/song-9.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-1/', it was left as is. Did you mean '../../single/1st/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean '../../single/2nd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean '../../single/3rd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean '../../single/4th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean '../../single/5th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean '../../single/6th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean '../../single/7th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-3/', it was left as is. Did you mean '../../single/1st/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-3/', it was left as is. Did you mean '../../single/6th/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-4/', it was left as is. Did you mean '../../single/6th/song-4.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-5/', it was left as is. Did you mean '../../single/6th/song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/7th/song-4/', it was left as is. Did you mean '../../single/7th/song-4.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/7th/song-5/', it was left as is. Did you mean '../../single/7th/song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-1/', it was left as is. Did you mean '../../single/1st/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean '../../single/2nd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean '../../single/3rd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean '../../single/4th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean '../../single/5th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean '../../single/6th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean '../../single/7th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-3/', it was left as is. Did you mean '../../single/1st/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-2/', it was left as is. Did you mean '../../single/3rd/song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/5th/song-3/', it was left as is. Did you mean '../../single/5th/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-3/', it was left as is. Did you mean '../../single/4th/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-2/', it was left as is. Did you mean '../../single/1st/song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-5/', it was left as is. Did you mean '../../single/4th/song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-3/', it was left as is. Did you mean '../../single/3rd/song-3.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-5/', it was left as is. Did you mean '../../single/3rd/song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-2/', it was left as is. Did you mean '../../single/6th/song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/2nd/song-5/', it was left as is. Did you mean '../../single/2nd/song-5.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-2/', it was left as is. Did you mean '../../single/4th/song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/5th/song-2/', it was left as is. Did you mean '../../single/5th/song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-1/', it was left as is. Did you mean '../../single/1st/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean '../../single/2nd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean '../../single/3rd/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean '../../single/4th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean '../../single/5th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean '../../single/6th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean '../../single/7th/song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/album/1st/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/1st/index.md' contains an absolute link '/songs/single/1st/song-3/', it was left as is. Did you mean '../../single/1st/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-3/', it was left as is. Did you mean '../../single/10th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean '../../single/10th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean '../../single/8th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean '../../single/8th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean '../../single/9th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean '../../single/11th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean '../../single/10th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean '../../single/11th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-3/', it was left as is. Did you mean '../../single/8th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean '../../single/9th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-3/', it was left as is. Did you mean '../../single/10th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean '../../single/10th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean '../../single/8th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean '../../single/8th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean '../../single/9th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean '../../single/11th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean '../../single/10th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean '../../single/11th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-3/', it was left as is. Did you mean '../../single/8th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean '../../single/9th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-3/', it was left as is. Did you mean '../../single/10th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean '../../single/10th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean '../../single/8th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean '../../single/8th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean '../../single/9th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean '../../single/11th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean '../../single/10th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean '../../single/11th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-3/', it was left as is. Did you mean '../../single/8th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean '../../single/9th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-3/', it was left as is. Did you mean '../../single/10th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean '../../single/10th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean '../../single/8th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean '../../single/8th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean '../../single/9th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean '../../single/11th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean '../../single/10th/song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean '../../single/11th/song-1.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/8th/song-3/', it was left as is. Did you mean '../../single/8th/song-3.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/album/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/2nd/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean '../../single/9th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-4/', it was left as is. Did you mean '../../single/15th/song-4.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean '../../single/14th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean '../../single/15th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean '../../single/13th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean '../../single/13th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean '../../single/14th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean '../../single/15th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean '../../single/12th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean '../../single/12th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-4/', it was left as is. Did you mean '../../single/15th/song-4.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean '../../single/14th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean '../../single/15th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean '../../single/13th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean '../../single/13th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean '../../single/14th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean '../../single/15th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean '../../single/12th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean '../../single/12th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-4/', it was left as is. Did you mean '../../single/15th/song-4.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean '../../single/14th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean '../../single/15th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean '../../single/13th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean '../../single/13th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean '../../single/14th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean '../../single/15th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean '../../single/12th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean '../../single/12th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-4/', it was left as is. Did you mean '../../single/15th/song-4.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean '../../single/14th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean '../../single/15th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean '../../single/13th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean '../../single/13th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean '../../single/14th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean '../../single/15th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean '../../single/12th/song-2.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean '../../single/12th/song-1.md'?
+INFO    -  Doc file 'songs/album/3rd/index.md' contains an absolute link '/songs/album/3rd/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-6/', it was left as is. Did you mean 'song-6.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-7/', it was left as is. Did you mean 'song-7.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-8/', it was left as is. Did you mean 'song-8.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-9/', it was left as is. Did you mean 'song-9.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-10/', it was left as is. Did you mean 'song-10.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-11/', it was left as is. Did you mean 'song-11.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-12/', it was left as is. Did you mean 'song-12.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-13/', it was left as is. Did you mean 'song-13.md'?
+INFO    -  Doc file 'songs/character/index.md' contains an absolute link '/songs/character/song-14/', it was left as is. Did you mean 'song-14.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/10th/index.md' contains an absolute link '/songs/single/10th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/11th/index.md' contains an absolute link '/songs/single/11th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/12th/index.md' contains an absolute link '/songs/single/12th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/13th/index.md' contains an absolute link '/songs/single/13th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/14th/index.md' contains an absolute link '/songs/single/14th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/15th/index.md' contains an absolute link '/songs/single/15th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/character/song-10/', it was left as is. Did you mean '../../character/song-10.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/character/song-11/', it was left as is. Did you mean '../../character/song-11.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/character/song-12/', it was left as is. Did you mean '../../character/song-12.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/character/song-13/', it was left as is. Did you mean '../../character/song-13.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/character/song-14/', it was left as is. Did you mean '../../character/song-14.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/16th/index.md' contains an absolute link '/songs/single/16th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/1st/index.md' contains an absolute link '/songs/single/1st/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/1st/index.md' contains an absolute link '/songs/single/1st/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/1st/index.md' contains an absolute link '/songs/single/1st/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/2nd/index.md' contains an absolute link '/songs/single/2nd/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/3rd/index.md' contains an absolute link '/songs/single/3rd/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/4th/index.md' contains an absolute link '/songs/single/4th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/5th/index.md' contains an absolute link '/songs/single/5th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/6th/index.md' contains an absolute link '/songs/single/6th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/7th/index.md' contains an absolute link '/songs/single/7th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/8th/index.md' contains an absolute link '/songs/single/8th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-3/', it was left as is. Did you mean 'song-3.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-4/', it was left as is. Did you mean 'song-4.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-1/', it was left as is. Did you mean 'song-1.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-2/', it was left as is. Did you mean 'song-2.md'?
+INFO    -  Doc file 'songs/single/9th/index.md' contains an absolute link '/songs/single/9th/song-5/', it was left as is. Did you mean 'song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/6th/song-3/', it was left as is. Did you mean '../single/6th/song-3.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/album/1st/song-3/', it was left as is. Did you mean '../album/1st/song-3.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/9th/song-3/', it was left as is. Did you mean '../single/9th/song-3.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/11th/song-5/', it was left as is. Did you mean '../single/11th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/13th/song-4/', it was left as is. Did you mean '../single/13th/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/6th/song-4/', it was left as is. Did you mean '../single/6th/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/album/1st/song-4/', it was left as is. Did you mean '../album/1st/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/9th/song-5/', it was left as is. Did you mean '../single/9th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/11th/song-3/', it was left as is. Did you mean '../single/11th/song-3.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/13th/song-3/', it was left as is. Did you mean '../single/13th/song-3.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/6th/song-5/', it was left as is. Did you mean '../single/6th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/album/1st/song-5/', it was left as is. Did you mean '../album/1st/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/9th/song-4/', it was left as is. Did you mean '../single/9th/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/11th/song-4/', it was left as is. Did you mean '../single/11th/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/13th/song-5/', it was left as is. Did you mean '../single/13th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/7th/song-5/', it was left as is. Did you mean '../single/7th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/8th/song-4/', it was left as is. Did you mean '../single/8th/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/10th/song-5/', it was left as is. Did you mean '../single/10th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/7th/song-4/', it was left as is. Did you mean '../single/7th/song-4.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/8th/song-5/', it was left as is. Did you mean '../single/8th/song-5.md'?
+INFO    -  Doc file 'songs/unit/index.md' contains an absolute link '/songs/single/10th/song-4/', it was left as is. Did you mean '../single/10th/song-4.md'?
+INFO    -  git-committers: fetching contributors for docs/keisanchu/index.md
+ERROR   -  Error building page 'keisanchu/index.md': HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/227WiKi/227WiKi/commits?path=docs/keisanchu/index.md&sha=master&per_page=100 (Caused by NameResolutionError("HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)"))
+Traceback (most recent call last):
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/urllib3/util/retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/227WiKi/227WiKi/commits?path=docs/keisanchu/index.md&sha=master&per_page=100 (Caused by NameResolutionError("HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/bin/mkdocs", line 8, in <module>
+    sys.exit(cli())
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/click/core.py", line 1697, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs/__main__.py", line 288, in build_command
+    build.build(cfg, dirty=not clean)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs/commands/build.py", line 337, in build
+    _build_page(
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs/commands/build.py", line 213, in _build_page
+    context = config.plugins.on_page_context(context, page=page, config=config, nav=nav)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs/plugins.py", line 643, in on_page_context
+    return self.run_event('page_context', context, page=page, config=config, nav=nav)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs/plugins.py", line 566, in run_event
+    result = method(item, **kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs_git_committers_plugin_2/plugin.py", line 296, in on_page_context
+    authors, last_commit_date = self.list_contributors(git_path)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs_git_committers_plugin_2/plugin.py", line 270, in list_contributors
+    authors = self.get_contributors_to_file(path)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/mkdocs_git_committers_plugin_2/plugin.py", line 111, in get_contributors_to_file
+    r = requests.get(url=url, headers=self.auth_header)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/astral/Desktop/Projects/227WiKi/.venv/lib/python3.9/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/227WiKi/227WiKi/commits?path=docs/keisanchu/index.md&sha=master&per_page=100 (Caused by NameResolutionError("HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno 8] nodename nor servname provided, or not known)"))

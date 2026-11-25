@@ -1,0 +1,53 @@
+{
+  "completed_at": "2026-11-08T08:55:00.898349+00:00",
+  "initial_inventory_at": "2026-11-08T08:22:34.308Z",
+  "final_inventory_at": "2026-11-08T08:51:36.710Z",
+  "initial_count": 13432,
+  "historical_candidates": 312,
+  "current_candidates": 312,
+  "deleted": 312,
+  "already_absent": 0,
+  "skipped": 0,
+  "delete_failed": 0,
+  "unresolved_operations": 0,
+  "released_bytes": 279896073,
+  "initial_bytes": 7766025193,
+  "final_bytes": 7486129120,
+  "final_count": 13120,
+  "all_deleted_keys_absent": true,
+  "canonical_targets_present": 333,
+  "canonical_sha256_unchanged": 333,
+  "protected_sha256_unchanged": 39,
+  "all_retained_nonarchive_sha256_unchanged": 372,
+  "archive_before_count": 12748,
+  "archive_after_count": 12748,
+  "archive_zero_byte_media_preserved": 283,
+  "archive_marker_count_preserved": 1,
+  "archive_full_metadata_unchanged": true,
+  "archive_inventory_sha256_before": "1e0e147bc465b889d11ae8e6a70deac739dafd570032340cbc37600237fb3fc1",
+  "archive_inventory_sha256_after": "1e0e147bc465b889d11ae8e6a70deac739dafd570032340cbc37600237fb3fc1",
+  "archive_validation_method": "Full exact metadata/key/size/ETag/Last-Modified comparison; no full Archive media GET/SHA256 performed",
+  "unexpected_removed_keys": [],
+  "unexpected_new_keys": [],
+  "retained_metadata_changes": [],
+  "active_old_key_references": 0,
+  "offline_fixture_matches": 2,
+  "source_files_modified": 0,
+  "bucket_settings_unchanged": true,
+  "nonarchive_duplicate_sha256_groups_preserved": [
+    [
+      "assets/home/logo.svg",
+      "assets/logo.svg"
+    ],
+    [
+      "assets/home/topics_frame (1).svg",
+      "assets/home/topics_frame.svg"
+    ],
+    [
+      "members/uta/free-talk.ts",
+      "video/freetalk/kawase_uta.ts"
+    ]
+  ],
+  "archive_signature_duplicate_groups_preserved": 53,
+  "pre_existing_files_changed_before_doc_addendum": []
+}

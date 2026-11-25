@@ -1,0 +1,8 @@
+{
+  "status": "RESOLVED_WITH_EXPLICIT_USER_APPROVAL",
+  "approval_evidence": "explicit-user-approval.json",
+  "prior_block_retained": "approval-block.json",
+  "deleted": 275,
+  "remaining": 0,
+  "completed_at": "2026-11-08T08:13:22.149Z"
+}

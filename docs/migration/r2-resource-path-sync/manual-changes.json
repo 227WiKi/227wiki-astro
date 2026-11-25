@@ -1,0 +1,66 @@
+[
+  {
+    "repository": "227wiki",
+    "file": "main.py",
+    "old_reference": "https://res.227wiki.eu.org/photo/avatar/graduated/{slug}.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/{slug}/profile/avatars/graduated.jpg",
+    "count": 1,
+    "kind": "DYNAMIC_TEMPLATE"
+  },
+  {
+    "repository": "227wiki",
+    "file": "main.py",
+    "old_reference": "https://res.227wiki.eu.org/photo/avatar/16th/{slug}.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/{slug}/profile/avatars/16th.jpg",
+    "count": 1,
+    "kind": "DYNAMIC_TEMPLATE"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/_static/js/avatar-map.js",
+    "old_reference": "\"https://res.227wiki.eu.org/photo/avatar/graduated/\" + slug + \".jpg\"",
+    "new_reference": "\"https://res.227wiki.eu.org/members/\" + slug + \"/profile/avatars/graduated.jpg\"",
+    "count": 1,
+    "kind": "DYNAMIC_TEMPLATE"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/_static/js/avatar-map.js",
+    "old_reference": "\"https://res.227wiki.eu.org/photo/avatar/16th/\" + slug + \".jpg\"",
+    "new_reference": "\"https://res.227wiki.eu.org/members/\" + slug + \"/profile/avatars/16th.jpg\"",
+    "count": 1,
+    "kind": "DYNAMIC_TEMPLATE"
+  },
+  {
+    "repository": "227wiki",
+    "file": "README.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/avatar/graduated/{slug}.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/{slug}/profile/avatars/graduated.jpg",
+    "count": 1,
+    "kind": "DYNAMIC_TEMPLATE"
+  },
+  {
+    "repository": "227wiki",
+    "file": "README.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/avatar/16th/{slug}.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/{slug}/profile/avatars/16th.jpg",
+    "count": 1,
+    "kind": "DYNAMIC_TEMPLATE"
+  },
+  {
+    "repository": "227wiki",
+    "file": "overrides/main.html",
+    "old_reference": "https://res.227wiki.eu.org/css/gis.css",
+    "new_reference": "https://227wiki.eu.org/_static/css/gis.css",
+    "count": 1,
+    "kind": "LOCAL_STYLESHEET"
+  },
+  {
+    "repository": "227wiki",
+    "file": "overrides/comment.html",
+    "old_reference": "https://res.227wiki.eu.org/css/gis.css",
+    "new_reference": "https://227wiki.eu.org/_static/css/gis.css",
+    "count": 1,
+    "kind": "LOCAL_STYLESHEET"
+  }
+]
