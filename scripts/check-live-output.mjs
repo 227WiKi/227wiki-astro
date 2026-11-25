@@ -130,7 +130,7 @@ else {
   if (rows.slice().sort().join() !== songDetailIds.slice().sort().join()) failures.push(`discography/songs/index.html: rows ${rows.join(',')} != Song pages ${songDetailIds.join(',')}`);
   if (/fixture-|テスト/.test(html)) failures.push('discography/songs/index.html: test fixtures leaked');
 }
-if (fs.existsSync(path.join(root, 'lab/song-index'))) failures.push('Song Index lab route remains in dist');
+if (fs.existsSync(path.join(root, 'lab'))) failures.push('Development lab routes remain in dist');
 if (fs.existsSync(path.join(root, 'qa-live-detail'))) failures.push('Temporary QA route remains in dist');
 console.log(JSON.stringify({ pages: files.length, liveDetails, songPages, songIndexRows, songHistory, songReleases, internalLinks: links, failures }, null, 2));
 if (failures.length) process.exitCode = 1;

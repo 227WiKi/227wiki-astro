@@ -18,7 +18,7 @@ Switcher 的选中背景在切换时以 200ms 滑动并适应标签宽度；快�
 
 项目当前未配置 CSP。如果以后添加 CSP，播放器所需 `frame-src` 为 `https://embed.music.apple.com https://open.spotify.com`，无需通配第三方域名。
 
-隔离 fixture 位于 `tests/fixtures/listening.ts`；开发服务的 `/lab/listening/{apple,spotify,both,external,others,empty,invalid,duplicates}/` 可用于真实浏览器检查，生产构建不生成这些页面。正式歌曲数据未添加测试链接。
+隔离 fixture 位于 `tests/fixtures/listening.ts`，仅用于离线自动化测试；开发演示路由已移除。正式歌曲数据未添加测试链接。
 
 ## 验证记录
 

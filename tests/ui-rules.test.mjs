@@ -12,7 +12,6 @@ export const RULED_FILES = [
   "src/components/wiki/song/LyricsSection.astro",
   "src/pages/discography/songs/[slug].astro",
   "src/components/wiki/song/ListeningLinks.astro",
-  "src/pages/lab/listening/[scenario].astro",
   "src/components/wiki/common/SectionCard.astro",
   "src/components/wiki/release/ReleaseInfobox.astro",
   "src/components/wiki/song/SongInfobox.astro",
@@ -28,7 +27,6 @@ export const RULED_FILES = [
   "src/components/wiki/song/SongIndex.astro",
   "src/components/wiki/song/SongIndexItem.astro",
   "src/pages/discography/songs/index.astro",
-  "src/pages/lab/song-index/[scenario].astro",
 ];
 
 const sources = RULED_FILES.map((file) => ({ file, text: fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8") }));
