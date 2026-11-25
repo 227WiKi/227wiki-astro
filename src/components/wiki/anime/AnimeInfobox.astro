@@ -1,0 +1,46 @@
+---
+import Infobox from "@/components/wiki/article/Infobox.astro";
+import MetadataList from "@/components/wiki/common/MetadataList.astro";
+import MetadataRow from "@/components/wiki/common/MetadataRow.astro";
+import { animeInfoboxRows, animePosterUrl, type AnimeWorkEntry } from "@/lib/anime";
+
+interface Props {
+  work: AnimeWorkEntry;
+}
+
+const { work: { data } } = Astro.props;
+const rows = animeInfoboxRows(data);
+---
+
+<Infobox label={`${data.title} 作品资料`} scroll="page">
+  <div id="anime-details" tabindex="-1" class="anime-details flex min-w-0 scroll-mt-24 flex-col gap-5 rounded-lg focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-4">
+    {data.poster && (
+      <div class="wiki-inset-media">
+        <img
+          src={animePosterUrl(data.poster)}
+          alt={`${data.title} 海报`}
+          loading="eager"
+          decoding="async"
+          class="block w-full rounded-[var(--wiki-media-radius)] object-contain"
+        />
+      </div>
+    )}
+    <MetadataList>
+      {rows.map(({ label, value, lang }) => (
+        <MetadataRow label={label}>
+          <span lang={lang}>{value}</span>
+        </MetadataRow>
+      ))}
+    </MetadataList>
+  </div>
+</Infobox>
+
+<style>
+  .anime-details :global(dl) {
+    border-block-start: 0;
+    padding-block-start: 0;
+  }
+  .anime-details :global(dl > div) {
+    grid-template-columns: 5rem minmax(0, 1fr);
+  }
+</style>

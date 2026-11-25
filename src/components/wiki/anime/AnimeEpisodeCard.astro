@@ -1,0 +1,33 @@
+---
+import { Disc3, Music } from "lucide-react";
+import EpisodeCard from "@/components/wiki/program/EpisodeCard.astro";
+import { animeEpisodeAnchor, animeSongView, type AnimeEpisodeEntry, type AnimeSongEntry } from "@/lib/anime";
+
+interface Props { episode: AnimeEpisodeEntry; songs: AnimeSongEntry[]; titleTag?: "h3" | "h4"; }
+const { episode, songs, titleTag = "h3" } = Astro.props;
+const { data } = episode;
+const title = data.title ?? data.mainCharacter;
+const number = data.type === "main" ? `第 ${data.numberLabel} 集` : data.numberLabel;
+const song = data.relatedSong ? animeSongView(data.relatedSong, songs) : undefined;
+const details = [
+  ...(data.note ? [{ icon: Disc3, values: [{ text: data.note }] }] : []),
+  ...(song ? [{ icon: Music, values: [{ text: song.titleJa, href: song.href, lang: "ja" }] }] : []),
+];
+const media = data.mediaLinks.map(({ url, provider, label }) => ({
+  url, provider, accessibleName: `在 ${label} 观看 ${number} ${data.mainCharacter ?? title ?? ""}`.trim(),
+}));
+if (data.officialUrl) media.unshift({
+  url: data.officialUrl, provider: "external", accessibleName: `查看 ${number} ${title ?? ""} 官方 STORY 介绍`,
+});
+---
+<EpisodeCard
+  id={episode.id}
+  anchor={animeEpisodeAnchor(episode)}
+  number={number}
+  label={data.type === "special" ? "番外篇" : undefined}
+  title={title}
+  titleTag={titleTag}
+  airDate={data.releaseDate}
+  details={details}
+  media={media}
+/>

@@ -1,0 +1,19 @@
+---
+import type { AnimeEpisodeEntry, AnimeSongEntry } from "@/lib/anime";
+import EpisodeGrid from "@/components/wiki/program/EpisodeGrid.astro";
+import AnimeEpisodeCard from "./AnimeEpisodeCard.astro";
+
+interface Props { episodes: AnimeEpisodeEntry[]; songs: AnimeSongEntry[]; }
+const { episodes, songs } = Astro.props;
+const regularOrShort = episodes.filter(({ data }) => data.type !== "special");
+const special = episodes.filter(({ data }) => data.type === "special");
+---
+
+<div data-episode-list class="flex min-w-0 flex-col gap-6">
+  {regularOrShort.length > 0 && <EpisodeGrid group="regular" label="剧集">
+    {regularOrShort.map((episode) => <AnimeEpisodeCard episode={episode} songs={songs} />)}
+  </EpisodeGrid>}
+  {special.length > 0 && <EpisodeGrid id="special" group="special" label="番外篇" heading>
+    {special.map((episode) => <AnimeEpisodeCard episode={episode} songs={songs} titleTag="h4" />)}
+  </EpisodeGrid>}
+</div>

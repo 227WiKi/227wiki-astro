@@ -1,0 +1,116 @@
+---
+import { Hash, Music } from "lucide-react";
+import { Card, CardPanel } from "@/components/ui/card";
+import { animeSongView, type AnimeSongEntry } from "@/lib/anime";
+import type { AnimeMusic } from "@/lib/anime-schema";
+
+interface Props {
+  music?: AnimeMusic;
+  songs: AnimeSongEntry[];
+}
+
+const { music, songs } = Astro.props;
+const themes = music?.themes ?? [];
+const episodeSongs = music?.episodeSongs ?? [];
+const hasMusic = themes.length > 0 || episodeSongs.length > 0;
+---
+
+{hasMusic && (
+  <section aria-labelledby="music">
+    <h2 id="music">音乐</h2>
+    <div class="flex min-w-0 flex-col gap-6">
+      {themes.length > 0 && (
+        <div class="min-w-0">
+          <h3 class="music-group-title">片头曲与片尾曲</h3>
+          <div class="grid min-w-0 gap-3 sm:grid-cols-2">
+            {themes.map((theme) => {
+              const view = animeSongView(theme, songs);
+              return (
+                <Card className="min-w-0">
+                  <CardPanel className="flex min-w-0 flex-col gap-2 p-3">
+                    <div class="flex min-w-0 items-center gap-2 text-muted-foreground">
+                      <Music className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+                      <span class="music-card-label">{theme.label}</span>
+                    </div>
+                    <div class="music-card-title min-w-0 [overflow-wrap:anywhere]" lang="ja">
+                      {view.href ? (
+                        <a href={view.href} class="anime-music-link">
+                          {view.titleJa}
+                        </a>
+                      ) : (
+                        view.titleJa
+                      )}
+                    </div>
+                  </CardPanel>
+                </Card>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {episodeSongs.length > 0 && (
+        <div class="min-w-0">
+          <h3 class="music-group-title">分集角色歌曲</h3>
+          <p class="music-note text-muted-foreground">部分话数使用了对应角色的角色曲作为片尾曲。</p>
+          <div class="grid min-w-0 gap-3 sm:grid-cols-2">
+            {episodeSongs.map((item) => {
+              const view = animeSongView(item, songs);
+              return (
+                <Card className="min-w-0">
+                  <CardPanel className="flex min-w-0 flex-col gap-2 p-3">
+                    <div class="flex min-w-0 items-center gap-2 text-muted-foreground">
+                      <Hash className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+                      <span class="music-card-label tabular-nums">{`第 ${item.numberLabel} 集`}</span>
+                    </div>
+                    <div class="music-card-title flex min-w-0 items-center gap-2 [overflow-wrap:anywhere]" lang="ja">
+                      <Music className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+                      {view.href ? (
+                        <a href={view.href} class="anime-music-link min-w-0 truncate" title={view.titleJa}>
+                          {view.titleJa}
+                        </a>
+                      ) : (
+                        <span class="min-w-0 truncate" title={view.titleJa}>{view.titleJa}</span>
+                      )}
+                    </div>
+                  </CardPanel>
+                </Card>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+<style>
+  .music-group-title {
+    margin-block: 0 0.75rem;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+  }
+  .music-note {
+    margin-block: 0 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .music-card-label {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+  }
+  .music-card-title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+  }
+  a.anime-music-link {
+    color: var(--wiki-brand);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+</style>
