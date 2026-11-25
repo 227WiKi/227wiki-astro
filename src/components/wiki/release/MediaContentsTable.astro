@@ -30,8 +30,8 @@ const hasDuration = rows.some(({ duration }) => Boolean(duration));
             {row.titleZh && row.titleZh !== row.title && <span class="mt-1 block text-xs text-muted-foreground">{row.titleZh}</span>}
             {row.subtitle && <span class="mt-1 block">{row.subtitle}</span>}
             {row.description && <span class="mt-1 block whitespace-pre-line">{row.description}</span>}
-            {row.date && <span class="mt-1 flex items-start gap-2 text-muted-foreground"><CalendarDays className="mt-1 size-4 shrink-0" aria-hidden="true" /><span><span class="sr-only">演出日期：</span><time datetime={row.date}>{row.date}</time></span></span>}
-            {row.venue && <span class="mt-1 flex items-start gap-2 text-muted-foreground"><MapPin className="mt-1 size-4 shrink-0" aria-hidden="true" /><span><span class="sr-only">会场：</span>{row.venue}</span></span>}
+            {row.date && <span class="mt-1 flex items-start gap-2 text-muted-foreground"><CalendarDays className="mt-1 size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" /><span><span class="sr-only">演出日期：</span><time datetime={row.date}>{row.date}</time></span></span>}
+            {row.venue && <span class="mt-1 flex items-start gap-2 text-muted-foreground"><MapPin className="mt-1 size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" /><span><span class="sr-only">会场：</span>{row.venue}</span></span>}
           </th>
           {hasDuration && <td class="px-3 py-3 text-right tabular-nums text-muted-foreground [overflow-wrap:anywhere]">{row.duration}</td>}
         </tr>

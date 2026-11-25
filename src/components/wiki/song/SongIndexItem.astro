@@ -22,7 +22,7 @@ const categoryText = [
 const [primary] = entry.versions;
 const versions = entry.versions.length > 1 ? entry.versions : [];
 const titleSearch = [entry.titleJa, entry.titleZh].filter((value) => value !== undefined).map(normalizeSearchText).join("\n");
-const iconClass = "size-4 shrink-0 text-muted-foreground";
+const iconClass = "size-3.5 shrink-0 text-muted-foreground";
 const kindText = (version: SongVersionView) => version.name !== versionKindLabels[version.kind] ? versionKindLabels[version.kind] : undefined;
 ---
 

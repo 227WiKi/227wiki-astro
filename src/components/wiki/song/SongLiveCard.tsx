@@ -9,7 +9,7 @@ import type { SongLiveAppearance, SongLiveEventGroup } from "@/lib/songs";
 import { cn } from "@/lib/utils";
 
 const monthDay = (date: string) => date.slice(5).replace("-", ".");
-const iconClass = "size-4 shrink-0 text-muted-foreground";
+const iconClass = "size-3.5 shrink-0 text-muted-foreground";
 
 function ShowText({ show, venue }: { show: SongLiveAppearance; venue: boolean }) {
   return <>

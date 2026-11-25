@@ -8,7 +8,7 @@ import { resourceUrl } from "@/lib/assets";
 import { formatReleaseDate, releaseCoverPath, releaseHref, releaseLabel } from "@/lib/releases";
 import { cn } from "@/lib/utils";
 
-const iconClass = "size-4 shrink-0 text-muted-foreground";
+const iconClass = "size-3.5 shrink-0 text-muted-foreground";
 
 export function SongReleaseCard({ release }: { release: Pick<CollectionEntry<"releases">, "id" | "data"> }) {
   const { data } = release;
