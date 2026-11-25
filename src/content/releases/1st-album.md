@@ -4,7 +4,7 @@ releaseType: "album"
 releaseNumber: 1
 releaseDate: "2021-07-14"
 label: "Sony Music Records"
-cover: "music/albums/1st-album/artwork/cover.webp"
+cover: "music/albums/1st-album-cover.webp"
 editions:
   -
     id: "limited-a"

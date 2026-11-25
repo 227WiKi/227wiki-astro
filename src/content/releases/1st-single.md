@@ -6,13 +6,13 @@ releaseNumber: 1
 releaseDate: "2017-09-20"
 label: "Sony Music Records"
 producer: "秋元康"
-cover: "music/singles/1st-single/artwork/cover.jpg"
+cover: "music/singles/1st-single-cover.jpg"
 editions:
   -
     id: "type-a"
     name: "完全生産限定盤 Type-A"
     catalogNumber: "SRCL-9520〜9521"
-    cover: "music/singles/1st-single/artwork/cover.jpg"
+    cover: "music/singles/1st-single-cover.jpg"
     audioDiscs:
       -
         label: "CD"
@@ -62,7 +62,7 @@ editions:
     id: "type-b"
     name: "完全生産限定盤 Type-B"
     catalogNumber: "SRCL-9522"
-    cover: "music/singles/1st-single/artwork/editions/type-b/cover.jpg"
+    cover: "music/singles/1st-single-type-b-cover.jpg"
     audioDiscs:
       -
         label: "CD"

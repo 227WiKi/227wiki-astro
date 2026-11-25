@@ -6,12 +6,12 @@ releaseNumber: 4
 releaseDate: "2019-08-21"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/4th-single/artwork/cover.jpg
+cover: music/singles/4th-single-cover.jpg
 editions:
   - id: type-a
     name: 初回仕様限定盤 Type-A
     catalogNumber: SRCL-11240〜11241
-    cover: music/singles/4th-single/artwork/cover.jpg
+    cover: music/singles/4th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: type-b
     name: 初回仕様限定盤 Type-B
     catalogNumber: SRCL-11242〜11243
-    cover: music/singles/4th-single/artwork/editions/type-b/cover.jpg
+    cover: music/singles/4th-single-type-b-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-11244
-    cover: music/singles/4th-single/artwork/editions/regular/cover.jpg
+    cover: music/singles/4th-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

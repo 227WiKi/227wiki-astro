@@ -1,7 +1,7 @@
 ---
 titleJa: "TVアニメ「22/7」スペシャルイベント Mission Paradise"
 kind: "event"
-poster: "events/2021/2021-mission-paradise/key-visuals/poster.jpg"
+poster: "events/2021-mission-paradise-poster.jpg"
 shows:
   - id: show-2021-01-11-1
     date: "2021-01-11"

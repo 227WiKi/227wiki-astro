@@ -2,7 +2,7 @@
 titleJa: "22/7 割り切れないライブ ～シャンプーの匂いがした～"
 kind: "live"
 officialUrl: "https://www.sonymusic.co.jp/artist/nanabunnonijyuuni/info/491108"
-poster: "events/2018/2018-warikirenai-live-shampoo/key-visuals/poster.jpg"
+poster: "events/2018-warikirenai-live-shampoo-poster.jpg"
 shows:
   - id: show-2018-02-27-1
     date: "2018-02-27"

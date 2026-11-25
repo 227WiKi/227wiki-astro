@@ -6,12 +6,12 @@ releaseNumber: 2
 releaseDate: "2018-04-11"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/2nd-single/artwork/cover.jpg
+cover: music/singles/2nd-single-cover.jpg
 editions:
   - id: type-a
     name: 初回仕様限定盤 Type-A
     catalogNumber: SRCL-9713〜9714
-    cover: music/singles/2nd-single/artwork/editions/type-a/cover.jpg
+    cover: music/singles/2nd-single-type-a-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: type-b
     name: 初回仕様限定盤 Type-B
     catalogNumber: SRCL-9715〜9716
-    cover: music/singles/2nd-single/artwork/cover.jpg
+    cover: music/singles/2nd-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-9717
-    cover: music/singles/2nd-single/artwork/editions/regular/cover.jpg
+    cover: music/singles/2nd-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

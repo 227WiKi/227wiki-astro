@@ -6,12 +6,12 @@ releaseNumber: 3
 releaseDate: "2018-08-22"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/3rd-single/artwork/cover.jpg
+cover: music/singles/3rd-single-cover.jpg
 editions:
   - id: type-a
     name: 初回仕様限定盤 Type-A
     catalogNumber: SRCL-9891〜9892
-    cover: music/singles/3rd-single/artwork/editions/type-a/cover.jpg
+    cover: music/singles/3rd-single-type-a-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -43,7 +43,7 @@ editions:
   - id: type-b
     name: 初回仕様限定盤 Type-B
     catalogNumber: SRCL-9893〜9894
-    cover: music/singles/3rd-single/artwork/cover.jpg
+    cover: music/singles/3rd-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -75,7 +75,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-9895
-    cover: music/singles/3rd-single/artwork/editions/regular/cover.jpg
+    cover: music/singles/3rd-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

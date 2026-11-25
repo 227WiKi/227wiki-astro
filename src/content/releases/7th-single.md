@@ -6,12 +6,12 @@ releaseNumber: 7
 releaseDate: "2021-02-24"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/7th-single/artwork/cover.jpg
+cover: music/singles/7th-single-cover.jpg
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-11690〜11692
-    cover: music/singles/7th-single/artwork/editions/limited-a/cover.jpg
+    cover: music/singles/7th-single-limited-a-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-11693〜11695
-    cover: music/singles/7th-single/artwork/cover.jpg
+    cover: music/singles/7th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: first-press
     name: 初回生産限定盤
     catalogNumber: SRCL-11696〜11697
-    cover: music/singles/7th-single/artwork/editions/first-press/cover.jpg
+    cover: music/singles/7th-single-first-press-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -98,7 +98,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-11698
-    cover: music/singles/7th-single/artwork/editions/regular/cover.jpg
+    cover: music/singles/7th-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

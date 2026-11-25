@@ -6,12 +6,12 @@ releaseNumber: 15
 releaseDate: "2025-07-16"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/15th-single/artwork/cover.jpg
+cover: music/singles/15th-single-cover.jpg
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-13336〜13339
-    cover: music/singles/15th-single/artwork/cover.jpg
+    cover: music/singles/15th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -39,7 +39,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-13340〜13343
-    cover: music/singles/15th-single/artwork/cover.jpg
+    cover: music/singles/15th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -67,7 +67,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-13344
-    cover: music/singles/15th-single/artwork/cover.jpg
+    cover: music/singles/15th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -91,7 +91,7 @@ editions:
   - id: limited-anime
     name: 期間生産限定盤
     catalogNumber: SRCL-13345〜13346
-    cover: music/singles/15th-single/artwork/cover.jpg
+    cover: music/singles/15th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -116,7 +116,7 @@ editions:
   - id: photobook
     name: 完全生産限定フォトブック盤(西條和盤)
     catalogNumber: SRCL-13347
-    cover: music/singles/15th-single/artwork/cover.jpg
+    cover: music/singles/15th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

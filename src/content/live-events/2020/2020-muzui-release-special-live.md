@@ -2,7 +2,7 @@
 titleJa: "22/7 5thシングルムズイ発売記念スペシャル無観客ライブ"
 kind: "live"
 officialUrl: "https://www.sonymusic.co.jp/artist/nanabunnonijyuuni/info/520421"
-poster: "events/2020/2020-muzui-release-special-live/key-visuals/poster.jpg"
+poster: "events/2020-muzui-release-special-live-poster.jpg"
 shows:
   - id: show-2020-02-27-1
     date: "2020-02-27"

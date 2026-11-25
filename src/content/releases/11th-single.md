@@ -6,12 +6,12 @@ releaseNumber: 11
 releaseDate: "2023-05-24"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/11th-single/artwork/cover.webp
+cover: music/singles/11th-single-cover.webp
 editions:
   - id: limited-a
     name: 初回生産限定盤A
     catalogNumber: SRCL-12460〜12461
-    cover: music/singles/11th-single/artwork/editions/limited-a/cover.webp
+    cover: music/singles/11th-single-limited-a-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: limited-b
     name: 初回生産限定盤B
     catalogNumber: SRCL-12462〜12463
-    cover: music/singles/11th-single/artwork/editions/limited-b/cover.webp
+    cover: music/singles/11th-single-limited-b-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-12464
-    cover: music/singles/11th-single/artwork/cover.webp
+    cover: music/singles/11th-single-cover.webp
     audioDiscs:
       - label: CD
         tracks:

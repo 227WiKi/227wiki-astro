@@ -6,12 +6,12 @@ releaseNumber: 10
 releaseDate: "2023-01-11"
 label: Sony Music Records
 producer: 秋元康
-cover: music/singles/10th-single/artwork/cover.webp
+cover: music/singles/10th-single-cover.webp
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-12290〜12292
-    cover: music/singles/10th-single/artwork/editions/limited-a/cover.webp
+    cover: music/singles/10th-single-limited-a-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-12293〜12295
-    cover: music/singles/10th-single/artwork/editions/limited-b/cover.webp
+    cover: music/singles/10th-single-limited-b-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: first-press
     name: 初回生産限定盤
     catalogNumber: SRCL-12296〜12297
-    cover: music/singles/10th-single/artwork/editions/first-press/cover.webp
+    cover: music/singles/10th-single-first-press-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -97,7 +97,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-12298
-    cover: music/singles/10th-single/artwork/cover.webp
+    cover: music/singles/10th-single-cover.webp
     audioDiscs:
       - label: CD
         tracks:

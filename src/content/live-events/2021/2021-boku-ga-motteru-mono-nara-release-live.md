@@ -1,7 +1,7 @@
 ---
 titleJa: "22/7「僕が持ってるものなら」発売記念LIVE"
 kind: "live"
-poster: "events/2021/2021-boku-ga-motteru-mono-nara-release-live/key-visuals/poster.jpg"
+poster: "events/2021-boku-ga-motteru-mono-nara-release-live-poster.jpg"
 shows:
   - id: show-2021-02-28-1
     date: "2021-02-28"
