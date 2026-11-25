@@ -1,0 +1,15 @@
+---
+import type { RadioParticipant } from "@/lib/radio-schema";
+import { radioPersonView, type RadioMember } from "@/lib/radio";
+interface Props { people: RadioParticipant[]; members: RadioMember[]; }
+const { people, members } = Astro.props;
+---
+<ul class="radio-people flex min-w-0 flex-wrap gap-x-3 gap-y-1 text-sm leading-5">{people.map((person) => {
+  const view = radioPersonView(person, members);
+  return <li>{view.href ? <a href={view.href} lang={person.type === "unresolved" ? undefined : "ja"}>{view.name}</a> : <span>{view.name}</span>}</li>;
+})}</ul>
+<style>
+  ul.radio-people { list-style: none; margin: 0; padding: 0; }
+  .radio-people a { color: var(--wiki-brand); text-decoration: underline; text-underline-offset: 0.2em; border-radius: var(--radius-sm); }
+  .radio-people a:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+</style>

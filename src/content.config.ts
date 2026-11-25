@@ -6,6 +6,7 @@ import { checkSongClassification, songCoverOf, songOrigin, songVersions } from "
 import { songLyricsSchema } from "./lib/song-lyrics";
 import { bonusMedia } from "./lib/bonus-media-schema";
 import { tvProgramSchema, tvSeasonSchema, tvEpisodeSchema, tvPersonSchema } from "./lib/tv-schema";
+import { radioProgramSchema, radioEpisodeSchema } from "./lib/radio-schema";
 
 const memberPhotoPath = z.string().min(1).regex(
   /^(?!\/)(?![a-z][a-z0-9+.-]*:)(?!.*(?:^|\/)\.\.(?:\/|$))[^\\?#]+$/i,
@@ -216,4 +217,7 @@ const tvSeasons = defineCollection({ loader: glob({ base: "./src/content/tv/seas
 const tvEpisodes = defineCollection({ loader: glob({ base: "./src/content/tv/episodes", pattern: "*.md" }), schema: tvEpisodeSchema });
 const tvPeople = defineCollection({ loader: glob({ base: "./src/content/tv/people", pattern: "*.yaml" }), schema: tvPersonSchema });
 
-export const collections = { members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople };
+const radioPrograms = defineCollection({ loader: glob({ base: "./src/content/radio/programs", pattern: "*.md" }), schema: radioProgramSchema });
+const radioEpisodes = defineCollection({ loader: glob({ base: "./src/content/radio/episodes", pattern: "*.md" }), schema: radioEpisodeSchema });
+
+export const collections = { members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople, radioPrograms, radioEpisodes };

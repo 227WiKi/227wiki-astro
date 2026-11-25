@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import RadioEpisodeBrowser from "@/components/wiki/radio/RadioEpisodeBrowser.astro";
+import { loadRadioContent } from "@/lib/radio-content";
+import { radioProgramHref, radioEpisodeIndexHref, radioProgramEpisodes } from "@/lib/radio";
+interface Props { program: CollectionEntry<"radioPrograms">; }
+export async function getStaticPaths() { const { programs } = await loadRadioContent(); return programs.map((program) => ({ params: { program: program.id }, props: { program } })); }
+const { program } = Astro.props;
+const content = await loadRadioContent();
+const episodes = radioProgramEpisodes(content.episodes, program.id);
+---
+<BaseLayout title={`${program.data.titleJa} 分期`} description={`${program.data.titleJa} 的广播分期与音视频入口。`} wide>
+  <WikiArticleLayout>
+    <ContextNav slot="context" title="广播节目" parent={{ label: program.data.titleJa, href: radioProgramHref(program.id) }} collapsedLabel={`${program.data.titleJa} 分期`} items={[{ label: "分期", href: radioEpisodeIndexHref(program.id), current: true }]} />
+    <div slot="header" class="radio-episode-header flex min-w-0 flex-col gap-6"><Breadcrumbs items={[{ label: "Radio", href: "/radio/" }, { label: program.data.titleJa, href: radioProgramHref(program.id) }, { label: "分期" }]} /><PageHeader title="分期" /></div>
+    <RadioEpisodeBrowser program={program.id} episodes={episodes} members={content.members} />
+  </WikiArticleLayout>
+</BaseLayout>
+<style>
+  .radio-episode-header :global(li:has(a[href]:not([aria-label]))) { min-inline-size: 0; flex-shrink: 1; }
+  .radio-episode-header :global(a[href]:not([aria-label])) { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+</style>

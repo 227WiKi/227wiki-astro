@@ -1,0 +1,31 @@
+---
+import { Mic, StickyNote, UserRound, Users } from "lucide-react";
+import EpisodeCard from "@/components/wiki/program/EpisodeCard.astro";
+import { radioEpisodeNumber, radioEpisodeHref, radioPeopleRoles, radioPersonView, type RadioEpisodeEntry, type RadioMember, type RadioPeopleRole } from "@/lib/radio";
+import { radioMediaLinks } from "@/lib/radio-media";
+interface Props { episode: RadioEpisodeEntry; members?: RadioMember[]; }
+const { episode, members = [] } = Astro.props;
+const { data } = episode;
+const number = radioEpisodeNumber(data);
+const title = data.titleJa ?? data.titleZh;
+const icons = { hosts: Mic, substitutes: Mic, guests: UserRound, performers: Users };
+const details = (Object.keys(radioPeopleRoles) as RadioPeopleRole[]).map((role) => ({
+  icon: icons[role],
+  label: radioPeopleRoles[role],
+  values: data.cast[role].map((person) => {
+    const { name, href } = radioPersonView(person, members);
+    return { text: name, href };
+  }),
+}));
+if (data.cast.note) details.find(({ label }) => label === radioPeopleRoles.performers)?.values.push({ text: data.cast.note, href: undefined });
+---
+<EpisodeCard
+  id={episode.id}
+  number={number}
+  title={title}
+  titleLanguage={data.titleJa ? "ja" : "zh"}
+  airDate={data.airDate}
+  permalink={radioEpisodeHref(episode)}
+  details={data.note ? [...details, { icon: StickyNote, values: [{ text: data.note }] }] : details}
+  media={radioMediaLinks(data.media, title ?? number)}
+/>

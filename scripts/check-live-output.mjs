@@ -155,6 +155,23 @@ for (const { id, data } of tvSeasons) {
     }
   }
 }
+// Radio broadcasts have one browser anchor and no per-episode routes.
+const radioPrograms = walkMarkdown(fileURLToPath(new URL('../src/content/radio/programs/', import.meta.url))).map((file) => path.basename(file, '.md'));
+for (const id of radioPrograms) {
+  for (const suffix of ['index.html', 'episodes/index.html']) {
+    const file = path.join(root, `radio/${id}/${suffix}`);
+    if (!fs.existsSync(file)) failures.push(`radio/${id}/${suffix}: missing Radio page`);
+    else if ([...fs.readFileSync(file, 'utf8').matchAll(/<h1\b/g)].length !== 1) failures.push(`radio/${id}/${suffix}: expected one H1`);
+  }
+}
+for (const file of walkMarkdown(fileURLToPath(new URL('../src/content/radio/episodes/', import.meta.url)))) {
+  const id = path.basename(file, '.md');
+  const data = YAML.parse(fs.readFileSync(file, 'utf8').match(/^---\n([\s\S]*?)\n---/)[1]);
+  const browser = fs.readFileSync(path.join(root, `radio/${data.program}/episodes/index.html`), 'utf8');
+  if ([...browser.matchAll(new RegExp(`id="episode-${id}"`, 'g'))].length !== 1) failures.push(`${id}: expected one Radio anchor`);
+  if (fs.existsSync(path.join(root, `radio/${data.program}/episodes/${id}/index.html`))) failures.push(`${id}: unexpected Episode Detail`);
+}
+if (files.some((file) => /(?:qa-radio|qa-empty|qa-single|qa-legacy)/.test(path.relative(root, file)))) failures.push('Temporary Radio QA route remains');
 // The Song Index lists each Song once, links every Song Detail page, and ships no fixtures.
 const songIndexFile = path.join(root, 'discography/songs/index.html');
 const songDetailIds = fs.existsSync(path.join(root, 'discography/songs'))
