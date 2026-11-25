@@ -1,0 +1,30 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import EpisodeBrowser from "@/components/wiki/tv/EpisodeBrowser.astro";
+import { loadTVContent } from "@/lib/tv-content";
+import { programHref, episodeIndexHref } from "@/lib/tv";
+interface Props { program: CollectionEntry<"tvPrograms">; }
+export async function getStaticPaths() {
+  const { programs } = await loadTVContent();
+  return programs.map((program) => ({ params: { program: program.id }, props: { program } }));
+}
+const { program } = Astro.props;
+const content = await loadTVContent();
+---
+<BaseLayout title={`${program.data.titleJa} 剧集`} description={`${program.data.titleJa} 的剧集与观看入口。`} wide>
+  <WikiArticleLayout>
+    <ContextNav slot="context" title="电视节目" collapsedLabel={`${program.data.titleJa} 剧集`} parent={{ label: program.data.titleJa, href: programHref(program.id) }} items={[
+      { label: "剧集", href: episodeIndexHref(program.id), current: true },
+    ]} />
+    <Fragment slot="header">
+      <Breadcrumbs items={[{ label: "TV", href: "/tv/" }, { label: program.data.titleJa, href: programHref(program.id) }, { label: "剧集" }]} />
+      <PageHeader title="剧集" />
+    </Fragment>
+    <EpisodeBrowser program={program.id} content={content} />
+  </WikiArticleLayout>
+</BaseLayout>

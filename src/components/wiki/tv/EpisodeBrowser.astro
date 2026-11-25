@@ -1,0 +1,14 @@
+---
+import SharedEpisodeBrowser from "@/components/wiki/program/EpisodeBrowser.astro";
+import type { loadTVContent } from "@/lib/tv-content";
+import { episodeKey, episodeIndexHref, programEpisodeListing, programHref, programSeasons, tvEpisodeFilters } from "@/lib/tv";
+import EpisodeCards from "./EpisodeCards.astro";
+interface Props { program: string; content: Awaited<ReturnType<typeof loadTVContent>>; }
+const { program, content } = Astro.props;
+const episodes = programEpisodeListing(content.episodes, program, content.seasons);
+const seasons = programSeasons(content.seasons, program);
+const filters = tvEpisodeFilters(seasons, episodes);
+---
+<SharedEpisodeBrowser base={episodeIndexHref(program)} parentHref={programHref(program)} groupFilter="season" keys={episodes.map(episodeKey)} filters={filters} placeholder="搜索集数、标题、日期或企划">
+  <EpisodeCards episodes={episodes} content={content} headingLevel={2} />
+</SharedEpisodeBrowser>

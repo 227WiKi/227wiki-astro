@@ -1,0 +1,12 @@
+---
+interface Props { group: string; label: string; heading?: boolean; headingLevel?: 2 | 3; id?: string; }
+const { group, label, heading = false, headingLevel = 3, id } = Astro.props;
+const Heading = headingLevel === 2 ? "h2" : "h3";
+---
+<section id={id} tabindex={id ? -1 : undefined} data-episode-group={group} class="min-w-0 scroll-mt-24" aria-label={label}>
+  {heading && <Heading data-episode-group-heading class="episode-group-title mb-3 text-base font-medium leading-5">{label}</Heading>}
+  <div class="episode-grid grid min-w-0 items-stretch gap-4 md:grid-cols-2"><slot /></div>
+</section>
+<style>
+  .episode-group-title { margin-block: 0 0.75rem; font-size: 1rem; font-weight: 500; line-height: 1.25rem; }
+</style>

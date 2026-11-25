@@ -1,0 +1,23 @@
+---
+import { seasonLabel, type EpisodeListingEntry } from "@/lib/tv";
+import type { loadTVContent } from "@/lib/tv-content";
+import EpisodeGrid from "@/components/wiki/program/EpisodeGrid.astro";
+import EpisodeCard from "./EpisodeCard.astro";
+interface Props { episodes: EpisodeListingEntry[]; content: Awaited<ReturnType<typeof loadTVContent>>; headingLevel?: 2 | 3; }
+const { episodes, content, headingLevel = 3 } = Astro.props;
+const seasonEntries = new Map(content.seasons.map((season) => [season.id, season]));
+const seasonTitles = new Map(content.seasons.map((season) => [season.id, seasonLabel(season)]));
+const grouped = episodes.some(({ data }) => Boolean(data.season));
+const groups = new Map<string, typeof episodes>();
+for (const episode of episodes) {
+  const key = episode.data.season ?? "unseasoned";
+  const entries = groups.get(key) ?? [];
+  entries.push(episode);
+  groups.set(key, entries);
+}
+---
+<div data-episode-list class="flex min-w-0 flex-col gap-6">
+  {[...groups].map(([season, entries]) => <EpisodeGrid group={season} label={grouped ? seasonTitles.get(season) ?? "其他剧集" : "剧集"} heading={grouped} headingLevel={headingLevel}>
+      {entries.map((episode) => <EpisodeCard episode={episode} season={episode.data.season ? seasonEntries.get(episode.data.season) : undefined} titleTag={grouped && headingLevel === 3 ? "h4" : "h3"} />)}
+  </EpisodeGrid>)}
+</div>

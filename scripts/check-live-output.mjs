@@ -44,7 +44,7 @@ for (const file of files) {
   const html = fs.readFileSync(file, 'utf8');
   const relative = path.relative(root, file);
   const fallbackNavs = [...html.matchAll(/<nav\b[^>]*data-site-nav-fallback(?:="")?[^>]*>([\s\S]*?)<\/nav>/g)];
-  if (fallbackNavs.length !== 2) failures.push(`${relative}: expected desktop and mobile native navigation`);
+  if (!html.includes("data-tv-redirect=") && fallbackNavs.length !== 2) failures.push(`${relative}: expected desktop and mobile native navigation`);
   for (const [, nav] of fallbackNavs) {
     const hrefs = new Set([...nav.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map((match) => match[1]));
     for (const href of navigationPaths) if (!hrefs.has(href)) failures.push(`${relative}: missing native navigation link ${href}`);
@@ -71,7 +71,7 @@ for (const file of files) {
   const pageIds = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
   const duplicateIds = [...new Set(pageIds.filter((id, index) => pageIds.indexOf(id) !== index))];
   // Scoped to pages that own Show anchors; other pages have pre-existing inline-SVG/demo IDs.
-  if (duplicateIds.length && /^(live|discography\/songs)\//.test(relative)) failures.push(`${relative}: duplicate ids ${duplicateIds.join(', ')}`);
+  if (duplicateIds.length && /^(live|tv|discography\/songs)\//.test(relative)) failures.push(`${relative}: duplicate ids ${duplicateIds.join(', ')}`);
   if (/^discography\/songs\/.+\/index\.html$/.test(relative)) {
     songPages++;
     // Only real, marked <a href> elements count. Island props are not navigation.
@@ -116,6 +116,45 @@ for (const file of files) {
     if (/qa-live-detail|临时 QA/.test(html)) failures.push(`${relative}: QA content remains`);
   }
 }
+// TV entities have stable browser anchors; legacy entity URLs only redirect.
+let tvPages = 0;
+const tvContent = (folder) => walkMarkdown(fileURLToPath(new URL(`../src/content/tv/${folder}/`, import.meta.url))).map((file) => ({
+  id: path.basename(file, '.md'),
+  data: YAML.parse(fs.readFileSync(file, 'utf8').match(/^---\n([\s\S]*?)\n---/)[1]),
+}));
+const tvPrograms = tvContent('programs');
+const tvSeasons = tvContent('seasons');
+const tvEpisodes = tvContent('episodes');
+const tvRoutes = ['tv/index.html',
+  ...tvPrograms.flatMap(({ id }) => [`tv/${id}/index.html`, `tv/${id}/episodes/index.html`]),
+  ...tvSeasons.map(({ id, data }) => `tv/${data.program}/seasons/${id}/index.html`),
+  ...tvEpisodes.map(({ id, data }) => `tv/${data.program}/episodes/${id}/index.html`),
+];
+for (const route of tvRoutes) if (!fs.existsSync(path.join(root, route))) failures.push(`${route}: missing TV route`);
+for (const file of files.filter((file) => path.relative(root, file).startsWith('tv/'))) {
+  tvPages++;
+  const html = fs.readFileSync(file, 'utf8');
+  const relative = path.relative(root, file);
+  if (!html.includes("data-tv-redirect=") && [...html.matchAll(/<h1\b/g)].length !== 1) failures.push(`${relative}: expected one H1`);
+  if (/href="\/character\/[^"/]+\//.test(html)) failures.push(`${relative}: unavailable Character Detail link`);
+}
+for (const { id, data } of tvEpisodes) {
+  const target = `/tv/${data.program}/episodes/#episode-${id}`;
+  const legacy = fs.readFileSync(path.join(root, `tv/${data.program}/episodes/${id}/index.html`), 'utf8');
+  if (!legacy.includes(`data-tv-redirect="${target}"`)) failures.push(`${id}: wrong legacy Episode redirect`);
+  const browser = fs.readFileSync(path.join(root, `tv/${data.program}/episodes/index.html`), 'utf8');
+  if ([...browser.matchAll(new RegExp(`id="episode-${id}"`, 'g'))].length !== 1) failures.push(`${id}: expected one stable Episode anchor`);
+}
+for (const { id, data } of tvSeasons) {
+  const legacy = fs.readFileSync(path.join(root, `tv/${data.program}/seasons/${id}/index.html`), 'utf8');
+  if (!legacy.includes(`data-tv-redirect="/tv/${data.program}/episodes/?season=${id}"`)) failures.push(`${id}: wrong legacy Season redirect`);
+  const browser = fs.readFileSync(path.join(root, `tv/${data.program}/episodes/index.html`), 'utf8');
+  for (const extra of data.extras ?? []) {
+    for (const anchor of [`episode-${extra.id}`, `season-${id}-content-${extra.id}`]) {
+      if ([...browser.matchAll(new RegExp(`id="${anchor}"`, 'g'))].length !== 1) failures.push(`${extra.id}: expected one stable bonus anchor ${anchor}`);
+    }
+  }
+}
 // The Song Index lists each Song once, links every Song Detail page, and ships no fixtures.
 const songIndexFile = path.join(root, 'discography/songs/index.html');
 const songDetailIds = fs.existsSync(path.join(root, 'discography/songs'))
@@ -132,5 +171,5 @@ else {
 }
 if (fs.existsSync(path.join(root, 'lab'))) failures.push('Development lab routes remain in dist');
 if (fs.existsSync(path.join(root, 'qa-live-detail'))) failures.push('Temporary QA route remains in dist');
-console.log(JSON.stringify({ pages: files.length, liveDetails, songPages, songIndexRows, songHistory, songReleases, internalLinks: links, failures }, null, 2));
+console.log(JSON.stringify({ pages: files.length, liveDetails, songPages, tvPages, songIndexRows, songHistory, songReleases, internalLinks: links, failures }, null, 2));
 if (failures.length) process.exitCode = 1;

@@ -113,6 +113,9 @@
   --sidebar-primary-foreground: var(--color-neutral-50);
   --sidebar-ring: var(--color-neutral-400);
   --wiki-brand: #008cd2;
+  --media-bilibili: #006f96;
+  --media-youtube: #c90000;
+  --media-niconico: #231815;
 
   /* Unified Motion Tokens */
   --duration-fast: 130ms;
@@ -125,6 +128,9 @@
 }
 
 .dark {
+  --media-bilibili: #55c7ef;
+  --media-youtube: #ff7070;
+  --media-niconico: #e4dedc;
   --accent: --alpha(var(--color-white) / 4%);
   --accent-foreground: var(--color-neutral-100);
   --background: color-mix(in srgb, var(--color-neutral-950) 95%, var(--color-white));

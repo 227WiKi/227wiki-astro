@@ -25,6 +25,7 @@ export default defineConfig({
         '@base-ui/react/popover',
         '@base-ui/react/preview-card',
         '@base-ui/react/scroll-area',
+        '@base-ui/react/select',
         '@base-ui/react/tabs',
         '@base-ui/react/use-render',
         '@vidstack/react',

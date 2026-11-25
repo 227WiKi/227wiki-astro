@@ -1,0 +1,287 @@
+{
+  "checkedOn": "2026-11-07",
+  "method": "ego-browser: actual Bilibili page and selected part, video element, page metadata; no full-episode viewing",
+  "limitations": [
+    "Direct view API returned HTTP 412; unchecked links stay unknown, never unavailable by inference.",
+    "Parts 8–28 preserved from explicit legacy URLs; part 13 is named 131 by the uploader."
+  ],
+  "links": [
+    {
+      "url": "https://www.bilibili.com/video/BV1EZ4y1x724",
+      "availability": "available",
+      "checkedOn": "2026-11-06",
+      "evidence": "Previous browser acceptance: season 2 episode 1, date 2020.04.04, single part 1441s, player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=8",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=8, part title 08, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=9",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=9, part title 09, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=10",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=10, part title 10, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=11",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=11, part title 11, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=12",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=12, part title 12, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=13",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=13, part title 131, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=14",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=14, part title 14, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=15",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=15, part title 15, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=16",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=16, part title 16, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=17",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=17, part title 17, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=18",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=18, part title 18, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=19",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=19, part title 19, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=20",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=20, part title 20, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=21",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=21, part title 21, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=22",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=22, part title 22, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=23",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=23, part title 23, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=24",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=24, part title 24, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=25",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=25, part title 25, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=26",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=26, part title 26, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=27",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=27, part title 27, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rz4y1w7sq/?p=28",
+      "availability": "available",
+      "evidence": "Season 5 episodes 1–28 collection; explicit p=28, part title 28, duration 1441s. Selected p=8 player readyState 4."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV16s411n7Xo",
+      "evidence": "Season 1 ep01; metadata duration 1456s, player readyState 4.",
+      "availability": "available"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rA4m1c71p",
+      "evidence": "Season 5 #53 finale; title agrees with legacy row, metadata and player duration 1441s, player readyState 4.",
+      "availability": "available"
+    }
+  ],
+  "collectionEvidence": {
+    "url": "https://www.bilibili.com/zh-Hans/video/BV1Rz4y1w7sq/?p=8",
+    "title": "08_哔哩哔哩_bilibili",
+    "p": 8,
+    "videoData": {
+      "title": "【合集中字】【22/7计算中】S5 #1~#28",
+      "pages": [
+        {
+          "page": 1,
+          "part": "01",
+          "duration": 1441
+        },
+        {
+          "page": 2,
+          "part": "02",
+          "duration": 1441
+        },
+        {
+          "page": 3,
+          "part": "03",
+          "duration": 1441
+        },
+        {
+          "page": 4,
+          "part": "04",
+          "duration": 1441
+        },
+        {
+          "page": 5,
+          "part": "05",
+          "duration": 1441
+        },
+        {
+          "page": 6,
+          "part": "06",
+          "duration": 1441
+        },
+        {
+          "page": 7,
+          "part": "07",
+          "duration": 1441
+        },
+        {
+          "page": 8,
+          "part": "08",
+          "duration": 1441
+        },
+        {
+          "page": 9,
+          "part": "09",
+          "duration": 1441
+        },
+        {
+          "page": 10,
+          "part": "10",
+          "duration": 1441
+        },
+        {
+          "page": 11,
+          "part": "11",
+          "duration": 1441
+        },
+        {
+          "page": 12,
+          "part": "12",
+          "duration": 1441
+        },
+        {
+          "page": 13,
+          "part": "131",
+          "duration": 1441
+        },
+        {
+          "page": 14,
+          "part": "14",
+          "duration": 1441
+        },
+        {
+          "page": 15,
+          "part": "15",
+          "duration": 1441
+        },
+        {
+          "page": 16,
+          "part": "16",
+          "duration": 1441
+        },
+        {
+          "page": 17,
+          "part": "17",
+          "duration": 1441
+        },
+        {
+          "page": 18,
+          "part": "18",
+          "duration": 1441
+        },
+        {
+          "page": 19,
+          "part": "19",
+          "duration": 1441
+        },
+        {
+          "page": 20,
+          "part": "20",
+          "duration": 1441
+        },
+        {
+          "page": 21,
+          "part": "21",
+          "duration": 1441
+        },
+        {
+          "page": 22,
+          "part": "22",
+          "duration": 1441
+        },
+        {
+          "page": 23,
+          "part": "23",
+          "duration": 1441
+        },
+        {
+          "page": 24,
+          "part": "24",
+          "duration": 1441
+        },
+        {
+          "page": 25,
+          "part": "25",
+          "duration": 1441
+        },
+        {
+          "page": 26,
+          "part": "26",
+          "duration": 1441
+        },
+        {
+          "page": 27,
+          "part": "27",
+          "duration": 1441
+        },
+        {
+          "page": 28,
+          "part": "28",
+          "duration": 1441
+        }
+      ]
+    },
+    "video": [
+      {
+        "readyState": 4,
+        "duration": 1439.8380000000002
+      }
+    ]
+  }
+}

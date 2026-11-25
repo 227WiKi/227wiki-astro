@@ -1,4 +1,21 @@
 ---
-import SectionLanding from "@/components/wiki/common/SectionLanding.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import ProgramIndex from "@/components/wiki/program/ProgramIndex.astro";
+import { TVProgramCard } from "@/components/wiki/tv/TVProgramCard";
+import { sectionPages } from "@/config/site";
+import { loadTVContent } from "@/lib/tv-content";
+const { programs } = await loadTVContent();
+programs.sort((a, b) => a.data.startDate.localeCompare(b.data.startDate) || a.id.localeCompare(b.id));
 ---
-<SectionLanding sectionKey="tv" />
+
+<BaseLayout title="TV" description={sectionPages.tv.description} wide>
+  <div class="flex min-w-0 flex-col gap-8">
+    <Breadcrumbs items={[{ label: "TV", href: "/tv/" }]} />
+    <PageHeader title="TV" />
+    {programs.length ? <ProgramIndex>
+      {programs.map((program) => <TVProgramCard program={program} />)}
+    </ProgramIndex> : <p>暂无节目资料。<a href="/" class="underline">返回首页</a></p>}
+  </div>
+</BaseLayout>

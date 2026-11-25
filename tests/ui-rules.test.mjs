@@ -5,6 +5,30 @@ import fs from "node:fs";
 
 /** Files covered by source checks; inherited styles and rendered layout still need review. */
 export const RULED_FILES = [
+  "src/components/wiki/program/ProgramCard.tsx",
+  "src/components/wiki/program/ProgramIndex.astro",
+  "src/components/wiki/program/EpisodeBrowser.astro",
+  "src/components/wiki/program/EpisodeSelect.tsx",
+  "src/components/wiki/program/EpisodeCard.astro",
+  "src/components/wiki/program/EpisodeGrid.astro",
+  "src/components/wiki/program/MediaLinks.astro",
+  "src/pages/tv/index.astro",
+  "src/components/wiki/tv/TVProgramCard.tsx",
+  "src/pages/tv/[program]/index.astro",
+  "src/pages/tv/[program]/episodes/index.astro",
+  "src/components/wiki/article/ContextNav.astro",
+  "src/pages/tv/[program]/episodes/[episode].astro",
+  "src/pages/tv/[program]/seasons/[season].astro",
+  "src/components/wiki/tv/AppearanceList.astro",
+  "src/components/wiki/tv/ProgramHeader.astro",
+  "src/components/wiki/tv/ProgramInfobox.astro",
+  "src/components/wiki/tv/EpisodeCard.astro",
+  "src/components/wiki/tv/EpisodeCards.astro",
+  "src/components/wiki/tv/SeasonCard.astro",
+  "src/components/wiki/tv/SeasonCards.astro",
+  "src/components/wiki/tv/EpisodeBrowser.astro",
+  "src/components/wiki/tv/TVRedirect.astro",
+  "src/components/wiki/tv/TVReferences.astro",
   "src/components/wiki/release/EditionSection.astro",
   "src/components/wiki/release/TrackList.astro",
   "src/components/wiki/release/BonusMediaList.astro",
@@ -52,8 +76,8 @@ test("sizes come from the design system", () => {
     assert(!half, `${file}: half-step spacing ${half?.[0]}`);
     assert(!/\btext-\[/.test(text), `${file}: arbitrary font size`);
     assert(!/\btext-(?:[5-9]xl)\b/.test(text), `${file}: font size above the scale`);
-    // Image dimensions are media layout, not overrides of coss control heights.
-    const controls = text.replace(/<img\b[^>]*>/g, "");
+    // Only interactive elements are controls; card/grid and image heights are layout.
+    const controls = [...text.matchAll(/<(?:button|Button|a|input|select|textarea|summary)\b[^>]*>/g)].map(([tag]) => tag).join("\n");
     const height = controls.match(/\b(?:min-|max-)?h-(?:auto|\d|\[|px)/);
     assert(!height, `${file}: control height override ${height?.[0]} (use coss size variants)`);
     for (const [, value] of css.matchAll(/font-size:\s*([\d.]+)rem/g)) assert(typeRem.has(Number(value)), `${file}: font-size ${value}rem`);

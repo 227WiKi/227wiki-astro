@@ -1,0 +1,11 @@
+---
+import TVRedirect from "@/components/wiki/tv/TVRedirect.astro";
+import { loadTVContent } from "@/lib/tv-content";
+import { episodeHref } from "@/lib/tv";
+interface Props { target: string; }
+export async function getStaticPaths() {
+  const { episodes } = await loadTVContent();
+  return episodes.map((episode) => ({ params: { program: episode.data.program, episode: episode.id }, props: { target: episodeHref(episode) } }));
+}
+---
+<TVRedirect target={Astro.props.target} />

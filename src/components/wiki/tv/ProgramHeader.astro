@@ -1,0 +1,29 @@
+---
+import { resourceUrl } from "@/lib/assets";
+interface Props { title: string; logo?: string; lang?: "ja" | "zh"; }
+const { title, logo, lang = "ja" } = Astro.props;
+---
+<tv-program-heading class="block min-w-0">
+  <h1 class:list={["m-0 font-heading text-3xl font-semibold tracking-tight sm:text-4xl", { "flex justify-center text-center": Boolean(logo) }]} lang={lang}>
+    <span data-program-title class:list={[{ "sr-only": Boolean(logo) }]}>{title}</span>
+    {logo && <img data-program-logo src={resourceUrl(logo)} alt="" aria-hidden="true" loading="eager" decoding="async" fetchpriority="high" class="program-logo block object-contain" />}
+  </h1>
+</tv-program-heading>
+<script>
+  class TVProgramHeading extends HTMLElement {
+    connectedCallback() {
+      const image = this.querySelector<HTMLImageElement>("[data-program-logo]");
+      const title = this.querySelector<HTMLElement>("[data-program-title]");
+      if (!image || !title) return;
+      const fallback = () => { image.hidden = true; title.classList.remove("sr-only"); };
+      image.addEventListener("error", fallback, { once: true });
+      if (image.complete && image.naturalWidth === 0) fallback();
+    }
+  }
+  if (!customElements.get("tv-program-heading")) customElements.define("tv-program-heading", TVProgramHeading);
+</script>
+<style>
+  .program-logo { inline-size: auto; block-size: auto; max-inline-size: min(100%, 24rem); max-block-size: 10rem; }
+  .program-logo[hidden] { display: none; }
+  :global(.dark) .program-logo { filter: invert(1) hue-rotate(180deg); }
+</style>

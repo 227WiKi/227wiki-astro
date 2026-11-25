@@ -1,0 +1,95 @@
+---
+import type { ComponentProps } from "astro/types";
+import { CalendarDays, Hash, Layers, type LucideIcon } from "lucide-react";
+import { Card, CardPanel } from "@/components/ui/card";
+import { episodeAnchor } from "@/lib/program-episodes";
+import MediaLinks from "./MediaLinks.astro";
+
+interface Detail {
+  icon: LucideIcon;
+  label?: string;
+  values: { text: string; href?: string; lang?: string }[];
+}
+
+type Props = {
+  id: string;
+  anchor?: string;
+  label?: string;
+  airDate?: string;
+  titleLanguage?: string;
+  permalink?: string;
+  legacyAnchor?: string;
+  titleTag?: "h3" | "h4";
+  details?: Detail[];
+  media?: ComponentProps<typeof MediaLinks>["links"];
+} & ({ title: string; number?: string } | { title?: string; number: string });
+
+const {
+  id, anchor = episodeAnchor(id), number, label, title, titleLanguage = "ja", airDate,
+  permalink, legacyAnchor, titleTag: TitleTag = "h3", details = [], media = [],
+} = Astro.props;
+const heading = title ?? number!;
+const showNumber = number && number !== heading && number !== airDate;
+const showDate = airDate && airDate !== heading;
+const presentDetails = details.filter(({ values }) => values.length > 0);
+---
+
+<article id={anchor} data-episode-id={id} tabindex="-1" aria-labelledby={`${anchor}-title`} class="episode-card min-w-0 rounded-2xl scroll-mt-24 focus-visible:outline-2 focus-visible:outline-ring">
+  {legacyAnchor && <span id={legacyAnchor} class="sr-only" aria-hidden="true"></span>}
+  <Card className="h-full min-w-0">
+    <CardPanel className="flex min-w-0 items-start gap-4 p-4">
+      <div class="episode-body flex min-w-0 flex-1 flex-col gap-2 self-stretch">
+        <TitleTag id={`${anchor}-title`} class="episode-title line-clamp-2 min-w-0 [overflow-wrap:anywhere]" title={heading} lang={title ? titleLanguage : undefined}>
+          {permalink ? <a href={permalink} class="episode-permalink rounded-sm">{heading}</a> : heading}
+        </TitleTag>
+        {presentDetails.length > 0 && <div class="episode-details flex min-w-0 flex-col gap-1 text-sm leading-5">
+          {presentDetails.map(({ icon: Icon, label, values }) => <div class="flex min-w-0 items-start gap-2">
+            <span class="inline-flex shrink-0 items-center gap-2 text-muted-foreground">
+              <span class="flex h-5 shrink-0 items-center"><Icon className="size-3.5" aria-hidden="true" /></span>
+              {label}
+            </span>
+            <ul role="list" class="episode-values flex min-w-0 flex-wrap gap-x-2 gap-y-1 [overflow-wrap:anywhere]" aria-label={label}>
+              {values.map(({ text, href, lang }) => <li lang={lang} class="min-w-0">
+                {href ? <a href={href}>{text}</a> : text}
+              </li>)}
+            </ul>
+          </div>)}
+        </div>}
+        {(label || showNumber || showDate) && <div class="episode-meta mt-auto flex min-w-0 flex-wrap items-end gap-x-4 gap-y-1 text-sm leading-5 text-muted-foreground">
+          {label && <span class="inline-flex min-w-0 items-center gap-2">
+            <Layers className="size-3.5 shrink-0" aria-hidden="true" />
+            <span title={label} class="truncate">{label}</span>
+          </span>}
+          {(showDate || showNumber) && <span class="inline-flex min-w-0 max-w-full items-end gap-4">
+            {showDate && <span class="inline-flex min-w-0 items-center gap-2">
+              <CalendarDays className="size-3.5 shrink-0" aria-hidden="true" />
+              <time datetime={airDate} class="min-w-0 tabular-nums">{airDate}</time>
+            </span>}
+            {showNumber && <span class="inline-flex min-w-0 items-center gap-2">
+              <Hash className="size-3.5 shrink-0" aria-hidden="true" />
+              <span class="truncate tabular-nums" title={number}>{number}</span>
+            </span>}
+          </span>}
+        </div>}
+      </div>
+      {media.length > 0 && <div class="episode-actions min-w-0 max-w-[40%] shrink-0 self-center">
+        <MediaLinks links={media} title={heading} />
+      </div>}
+    </CardPanel>
+  </Card>
+</article>
+
+<style>
+  .episode-card .episode-title { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.5rem; }
+  /* Keep card lists independent of prose stylesheet order after history navigation. */
+  .episode-card .episode-values { list-style: none; margin: 0; padding: 0; }
+  .episode-values li { margin: 0; }
+  .episode-values a { color: var(--wiki-brand); text-decoration: underline; text-underline-offset: 0.2em; }
+  .episode-values a:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+  .episode-actions :global([role="group"]) { justify-content: flex-end; }
+  .episode-card a.episode-permalink { color: inherit; text-decoration: none; }
+  .episode-card a.episode-permalink:is(:hover, :focus-visible) { text-decoration: underline; }
+  .episode-card a.episode-permalink:focus-visible { outline: none; }
+  .episode-card .episode-title:has(a:focus-visible) { outline: 2px solid var(--ring); outline-offset: 2px; }
+  .episode-card:target { outline: 2px solid var(--ring); outline-offset: 4px; }
+</style>

@@ -1,0 +1,66 @@
+---
+import Infobox from "@/components/wiki/article/Infobox.astro";
+import MetadataList from "@/components/wiki/common/MetadataList.astro";
+import MetadataRow from "@/components/wiki/common/MetadataRow.astro";
+import AppearanceList from "./AppearanceList.astro";
+import { ChevronRight } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { resourceUrl } from "@/lib/assets";
+import { cn } from "@/lib/utils";
+import { formatLabels, statusLabels, programHref, type ProgramEntry, type MemberEntry, type PersonEntry } from "@/lib/tv";
+interface Props { program: ProgramEntry; related: ProgramEntry[]; members: MemberEntry[]; people: PersonEntry[]; }
+const { program: { data }, related, members, people } = Astro.props;
+const weekdays = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
+const timeZoneName = (zone: string) => zone === "Asia/Tokyo" ? "日本时间" : zone;
+const scheduledBroadcasters = new Set(data.broadcastSchedules.flatMap(({ broadcasters }) => broadcasters));
+const otherBroadcasters = data.broadcasters.filter((broadcaster) => !scheduledBroadcasters.has(broadcaster));
+---
+<Infobox label={`${data.titleJa} 节目资料`} scroll="page">
+  <div id="program-details" tabindex="-1" class="program-details flex min-w-0 scroll-mt-24 flex-col gap-5 rounded-lg focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-4">
+    {data.image && <div class="wiki-inset-media"><img src={resourceUrl(data.image)} alt={`${data.titleJa} 宣传海报`} loading="eager" decoding="async" class="block w-full rounded-[var(--wiki-media-radius)] object-contain" /></div>}
+    <MetadataList>
+      {data.titleZh && <MetadataRow label="中文名">{data.titleZh}</MetadataRow>}
+      <MetadataRow label="节目形式">{formatLabels[data.format]}</MetadataRow>
+      <MetadataRow label="首播"><time datetime={data.startDate}>{data.startDate}</time></MetadataRow>
+      {data.endDate && <MetadataRow label="完结"><time datetime={data.endDate}>{data.endDate}</time></MetadataRow>}
+      <MetadataRow label="播出状态">{statusLabels[data.status]}</MetadataRow>
+      {otherBroadcasters.length > 0 && <MetadataRow label="播出平台">{otherBroadcasters.join("、")}</MetadataRow>}
+    </MetadataList>
+    {data.broadcastSchedules.length > 0 && <section aria-labelledby="broadcast-schedule" class="space-y-3 border-t pt-4">
+      <h2 id="broadcast-schedule" class="text-base font-medium leading-5">{data.status === "ended" ? "历史播出安排" : "播出安排"}</h2>
+      <ul class="space-y-3 text-sm">
+        {data.broadcastSchedules.map((schedule) => <li class="space-y-1">
+          <p class="font-medium">{schedule.broadcasters.join("、")}</p>
+          <p>{weekdays[schedule.weekday - 1]} <time>{schedule.startTime}</time>{schedule.endTime && <>–<time>{schedule.endTime}</time></>}</p>
+          <p class="text-muted-foreground">{timeZoneName(schedule.timeZone)}</p>
+          {schedule.startDate && <p class="text-muted-foreground">首播 <time datetime={schedule.startDate}>{schedule.startDate}</time></p>}
+          {(schedule.endDate || data.status === "airing") && <p class="text-muted-foreground">{schedule.endDate ? "已结束" : "播出中"}</p>}
+        </li>)}
+      </ul>
+    </section>}
+    {data.hosts.length > 0 && <section aria-labelledby="hosts" class="space-y-3 border-t pt-4">
+      <h2 id="hosts" class="text-base font-medium leading-5">主持人</h2>
+      <AppearanceList appearances={data.hosts} members={members} people={people} compact />
+    </section>}
+    {data.regulars.length > 0 && <section aria-labelledby="regulars" class="space-y-3 border-t pt-4">
+      <h2 id="regulars" class="text-base font-medium leading-5">常驻出演</h2>
+      <AppearanceList appearances={data.regulars} members={members} people={people} compact />
+    </section>}
+    {data.staff.length > 0 && <details class="group border-t pt-4">
+      <summary class={cn(buttonVariants({ variant: "ghost", size: "xl" }), "w-full justify-start text-sm sm:text-sm list-none [&::-webkit-details-marker]:hidden")}>
+        <ChevronRight className="size-3.5 shrink-0 text-muted-foreground group-open:rotate-90" aria-hidden="true" />
+        制作人员
+      </summary>
+      <div class="mt-4"><MetadataList>{data.staff.map(({ role, names }) => <MetadataRow label={role}>{names.join("、")}</MetadataRow>)}</MetadataList></div>
+    </details>}
+    {related.length > 0 && <section aria-labelledby="related-programs" class="space-y-3 border-t pt-4">
+      <h2 id="related-programs" class="text-base font-medium leading-5">相关节目</h2>
+      <ul class="space-y-2 text-sm">{related.map(({ id, data }) => <li><a href={programHref(id)} lang="ja">{data.titleJa}</a></li>)}</ul>
+    </section>}
+  </div>
+</Infobox>
+<style>
+  .program-details :global(dl) { border-block-start: 0; padding-block-start: 0; }
+  .program-details :global(a) { color: var(--wiki-brand); text-decoration: underline; text-underline-offset: 0.2em; }
+  .program-details :global(a:focus-visible) { outline: 2px solid var(--ring); outline-offset: 2px; }
+</style>
