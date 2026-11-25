@@ -31,65 +31,65 @@ birthday:
 birthplace: "北海道"
 bloodType: O
 
-avatar: members/uta/profile/avatars/sets/16th/avatar.jpg
+avatar: members/uta/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "members/uta/official-photos/singles/16th-single/16th.webp"
+    path: "members/uta/official-photos/16th-single.webp"
   - id: "3rd-album"
     label: "三专"
-    path: "members/uta/official-photos/albums/3rd-album/3rd-album.webp"
+    path: "members/uta/official-photos/3rd-album.webp"
   - id: "15th"
     label: "十五单"
-    path: "members/uta/official-photos/singles/15th-single/15th.webp"
+    path: "members/uta/official-photos/15th-single.webp"
   - id: "14th"
     label: "十四单"
-    path: "members/uta/official-photos/singles/14th-single/14th.webp"
+    path: "members/uta/official-photos/14th-single.webp"
   - id: "13th"
     label: "十三单"
-    path: "members/uta/official-photos/singles/13th-single/13th.jpg"
+    path: "members/uta/official-photos/13th-single.jpg"
   - id: "12th"
     label: "十二单"
-    path: "members/uta/official-photos/singles/12th-single/12th.jpg"
+    path: "members/uta/official-photos/12th-single.jpg"
   - id: "11th"
     label: "十一单"
-    path: "members/uta/official-photos/singles/11th-single/11th.jpg"
+    path: "members/uta/official-photos/11th-single.jpg"
   - id: "10th"
     label: "十单"
-    path: "members/uta/official-photos/singles/10th-single/10th.webp"
+    path: "members/uta/official-photos/10th-single.webp"
   - id: "photo-9"
     label: "九单v2"
-    path: "members/uta/official-photos/other/photo-9.jpg"
+    path: "members/uta/official-photos/9th-single-v2.jpg"
   - id: "9th"
     label: "九单"
-    path: "members/uta/official-photos/singles/9th-single/9th.jpg"
+    path: "members/uta/official-photos/9th-single.jpg"
   - id: "8th"
     label: "八单"
-    path: "members/uta/official-photos/singles/8th-single/8th.jpg"
+    path: "members/uta/official-photos/8th-single.jpg"
   - id: "1st-album"
     label: "一专"
-    path: "members/uta/official-photos/albums/1st-album/1st-album.jpg"
+    path: "members/uta/official-photos/1st-album.jpg"
   - id: "7th"
     label: "七单"
-    path: "members/uta/official-photos/singles/7th-single/7th.jpg"
+    path: "members/uta/official-photos/7th-single.jpg"
   - id: "6th"
     label: "六单"
-    path: "members/uta/official-photos/singles/6th-single/6th.jpg"
+    path: "members/uta/official-photos/6th-single.jpg"
   - id: "5th"
     label: "五单"
-    path: "members/uta/official-photos/singles/5th-single/5th.jpg"
+    path: "members/uta/official-photos/5th-single.jpg"
 
 voiceSampleSets:
   - id: "dialogue"
     label: "台词"
     samples:
       - title: "台词1"
-        src: "https://res.227wiki.eu.org/members/uta/audio/voice-samples/dialogue/1.mp4"
+        src: "https://res.227wiki.eu.org/members/uta/voice-samples/dialogue-1.mp4"
       - title: "台词2"
-        src: "https://res.227wiki.eu.org/members/uta/audio/voice-samples/dialogue/2.mp4"
+        src: "https://res.227wiki.eu.org/members/uta/voice-samples/dialogue-2.mp4"
       - title: "台词3"
-        src: "https://res.227wiki.eu.org/members/uta/audio/voice-samples/dialogue/3.mp4"
+        src: "https://res.227wiki.eu.org/members/uta/voice-samples/dialogue-3.mp4"
 
 socials:
   - platform: x
@@ -122,7 +122,7 @@ socials:
 
 ## FREETALK
 
-<video controls preload="metadata" src="https://res.227wiki.eu.org/video/freetalk/uta.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
+<video controls preload="metadata" src="https://res.227wiki.eu.org/members/uta/free-talk.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
 
 [^1]: https://www.bilibili.com/video/BV1A94y1v7r8
 [^2]: https://blog.nanabunnonijyuuni.com/s/n227/diary/detail/1964?ima=4057&cd=blog

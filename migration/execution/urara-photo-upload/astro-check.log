@@ -1,0 +1,31 @@
+
+> 227wiki-astro@0.0.1 check
+> astro check
+
+22:36:47 [content] Syncing content
+22:36:47 [content] Synced content
+22:36:47 [types] Generated 760ms
+22:36:47 [check] Getting diagnostics for Astro files in /Users/astral/Desktop/Projects/227wiki-astro...
+[96mdocs/migration/r2-resource-path-sync/source-before/227wiki/docs/_static/js/avatar-map.js[0m:[93m193[0m:[93m14[0m - [93mwarning[0m[90m ts(80006): [0mThis may be converted to an async function.
+
+[7m193[0m     function loadMembers() {
+[7m   [0m [93m             ~~~~~~~~~~~[0m
+[96mdocs/migration/r2-resource-path-sync/source-before/227wiki/docs/_static/js/avatar-map.js[0m:[93m158[0m:[93m14[0m - [93mwarning[0m[90m ts(80006): [0mThis may be converted to an async function.
+
+[7m158[0m     function fetchMembers() {
+[7m   [0m [93m             ~~~~~~~~~~~~[0m
+
+[96mtests/r2-inventory.test.mjs[0m:[93m37[0m:[93m53[0m - [93mwarning[0m[90m ts(6133): [0m'b' is declared but its value is never read.
+
+[7m37[0m   const result = await listBucket('227wiki', async (b, q) => { queries.push(q); return queries.length === 1 ? page([raw('日本語/写真.jpg')], null) : page([], null); }, quiet);
+[7m  [0m [93m                                                    ~[0m
+[96mtests/r2-inventory.test.mjs[0m:[93m21[0m:[93m53[0m - [93mwarning[0m[90m ts(6133): [0m'bucket' is declared but its value is never read.
+
+[7m21[0m   const result = await listBucket('227wiki', async (bucket, query) => { queries.push(query); return pages.shift(); }, quiet);
+[7m  [0m [93m                                                    ~~~~~~[0m
+
+Result (164 files): 
+- 0 errors
+- 0 warnings
+- 4 hints
+

@@ -12,7 +12,7 @@ signature: oto-sign.svg
 characterRole:
   name: 八神叶愛
 
-avatar: photo/avatar/graduated/oto.jpg
+avatar: members/oto/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2021"
@@ -38,19 +38,19 @@ bloodType: O
 officialPhotos:
   - id: "photo-1"
     label: "LEAP!Project时期"
-    path: "members/oto/official-photos/other/photo-1.webp"
+    path: "members/oto/official-photos/photo-1.webp"
   - id: "11th"
     label: "十一单"
-    path: "members/oto/official-photos/singles/11th-single/11th.jpg"
+    path: "members/oto/official-photos/11th-single.jpg"
   - id: "10th"
     label: "十单"
-    path: "members/oto/official-photos/singles/10th-single/10th.webp"
+    path: "members/oto/official-photos/10th-single.webp"
   - id: "9th-v2"
     label: "九单(v2)"
-    path: "members/oto/official-photos/singles/9th-single/9th-v2.jpg"
+    path: "members/oto/official-photos/9th-single-v2.jpg"
   - id: "9th-v1"
     label: "九单(v1)"
-    path: "members/oto/official-photos/singles/9th-single/9th-v1.jpg"
+    path: "members/oto/official-photos/9th-single-v1.jpg"
 
 ---
 

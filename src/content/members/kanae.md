@@ -12,7 +12,7 @@ signature: kanae-sign.svg
 characterRole:
   name: 丸山あかね
 
-avatar: photo/avatar/graduated/kanae.jpg
+avatar: members/kanae/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -42,46 +42,46 @@ bloodType: O
 officialPhotos:
   - id: "11th"
     label: "十一单"
-    path: "members/kanae/official-photos/singles/11th-single/11th.jpeg"
+    path: "members/kanae/official-photos/11th-single.jpeg"
   - id: "10th"
     label: "十单"
-    path: "members/kanae/official-photos/singles/10th-single/10th.jpeg"
+    path: "members/kanae/official-photos/10th-single.jpeg"
   - id: "9th-v2"
     label: "九单(v2)"
-    path: "members/kanae/official-photos/singles/9th-single/9th-v2.jpg"
+    path: "members/kanae/official-photos/9th-single-v2.jpg"
   - id: "9th-v1"
     label: "九单(v1)"
-    path: "members/kanae/official-photos/singles/9th-single/9th-v1.jpg"
+    path: "members/kanae/official-photos/9th-single-v1.jpg"
   - id: "8th"
     label: "八单"
-    path: "members/kanae/official-photos/singles/8th-single/8th.webp"
+    path: "members/kanae/official-photos/8th-single.webp"
   - id: "1st-album"
     label: "一专"
-    path: "members/kanae/official-photos/albums/1st-album/1st-album.webp"
+    path: "members/kanae/official-photos/1st-album.webp"
   - id: "7th"
     label: "七单"
-    path: "members/kanae/official-photos/singles/7th-single/7th.webp"
+    path: "members/kanae/official-photos/7th-single.webp"
   - id: "6th"
     label: "六单"
-    path: "members/kanae/official-photos/singles/6th-single/6th.webp"
+    path: "members/kanae/official-photos/6th-single.webp"
   - id: "5th"
     label: "五单"
-    path: "members/kanae/official-photos/singles/5th-single/5th.webp"
+    path: "members/kanae/official-photos/5th-single.webp"
   - id: "4th"
     label: "四单"
-    path: "members/kanae/official-photos/singles/4th-single/4th.webp"
+    path: "members/kanae/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "members/kanae/official-photos/singles/3rd-single/3rd.webp"
+    path: "members/kanae/official-photos/3rd-single.webp"
   - id: "2nd"
     label: "二单"
-    path: "members/kanae/official-photos/singles/2nd-single/2nd.webp"
+    path: "members/kanae/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "members/kanae/official-photos/singles/1st-single/1st.webp"
+    path: "members/kanae/official-photos/1st-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "members/kanae/official-photos/other/debut.webp"
+    path: "members/kanae/official-photos/debut.webp"
 
 ---
 
@@ -101,7 +101,7 @@ officialPhotos:
 
 ## FREE TALK
 
-<video controls preload="metadata" src="https://res.227wiki.eu.org/video/freetalk/kanae.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
+<video controls preload="metadata" src="https://res.227wiki.eu.org/members/kanae/free-talk.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
 
 ## 毕业歌单
 

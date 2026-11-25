@@ -1,0 +1,173 @@
+{
+  "completed_at": "2026-11-09T05:24:15.472918+00:00",
+  "final_inventory_at": "2026-11-09T05:22:17.739Z",
+  "original_images": 65,
+  "members_processed": 9,
+  "existing_normalized_images_at_start": 35,
+  "uploaded": 30,
+  "skipped_identical": 35,
+  "verified": 65,
+  "new_17th_single_images": 5,
+  "official_17th_original_sha256_matches": 5,
+  "conflicts": 0,
+  "upload_failures": 0,
+  "unidentified": 0,
+  "original_duplicates": 0,
+  "target_key_duplicates": 0,
+  "new_lossy_conversions": 0,
+  "new_objects_preserve_original_bytes": true,
+  "previous_verified_normalized_jpegs_reused": 18,
+  "added_bytes": 5040925,
+  "initial_object_count": 13155,
+  "final_object_count": 13185,
+  "all_existing_objects_metadata_unchanged": true,
+  "originals_unchanged": true,
+  "per_member": {
+    "emma": {
+      "name": "月城咲舞",
+      "processed": 6,
+      "uploaded": 6,
+      "skipped": 0,
+      "seventeenth": 1,
+      "final_directory_count": 12,
+      "new_keys": [
+        "members/emma/official-photos/10th-single.webp",
+        "members/emma/official-photos/11th-single.webp",
+        "members/emma/official-photos/17th-single.jpg",
+        "members/emma/official-photos/2nd-album.webp",
+        "members/emma/official-photos/9th-single.webp",
+        "members/emma/official-photos/9th-single-v2.webp"
+      ]
+    },
+    "luna": {
+      "name": "四条月",
+      "processed": 5,
+      "uploaded": 0,
+      "skipped": 5,
+      "seventeenth": 0,
+      "final_directory_count": 9,
+      "new_keys": []
+    },
+    "mao": {
+      "name": "麻丘真央",
+      "processed": 6,
+      "uploaded": 6,
+      "skipped": 0,
+      "seventeenth": 1,
+      "final_directory_count": 12,
+      "new_keys": [
+        "members/mao/official-photos/10th-single.webp",
+        "members/mao/official-photos/11th-single.webp",
+        "members/mao/official-photos/17th-single.jpg",
+        "members/mao/official-photos/2nd-album.webp",
+        "members/mao/official-photos/9th-single.webp",
+        "members/mao/official-photos/9th-single-v2.webp"
+      ]
+    },
+    "mei": {
+      "name": "花川芽衣",
+      "processed": 7,
+      "uploaded": 0,
+      "skipped": 7,
+      "seventeenth": 0,
+      "final_directory_count": 7,
+      "new_keys": []
+    },
+    "moe": {
+      "name": "涼花萌",
+      "processed": 14,
+      "uploaded": 0,
+      "skipped": 14,
+      "seventeenth": 0,
+      "final_directory_count": 16,
+      "new_keys": []
+    },
+    "nao": {
+      "name": "相川奈央",
+      "processed": 6,
+      "uploaded": 6,
+      "skipped": 0,
+      "seventeenth": 1,
+      "final_directory_count": 12,
+      "new_keys": [
+        "members/nao/official-photos/10th-single.webp",
+        "members/nao/official-photos/11th-single.webp",
+        "members/nao/official-photos/17th-single.jpg",
+        "members/nao/official-photos/2nd-album.webp",
+        "members/nao/official-photos/9th-single.webp",
+        "members/nao/official-photos/9th-single-v2.webp"
+      ]
+    },
+    "rino": {
+      "name": "望月りの",
+      "processed": 6,
+      "uploaded": 6,
+      "skipped": 0,
+      "seventeenth": 1,
+      "final_directory_count": 12,
+      "new_keys": [
+        "members/rino/official-photos/10th-single.webp",
+        "members/rino/official-photos/11th-single.webp",
+        "members/rino/official-photos/17th-single.jpg",
+        "members/rino/official-photos/2nd-album.webp",
+        "members/rino/official-photos/9th-single.webp",
+        "members/rino/official-photos/9th-single-v2.webp"
+      ]
+    },
+    "satsuki": {
+      "name": "椎名桜月",
+      "processed": 6,
+      "uploaded": 6,
+      "skipped": 0,
+      "seventeenth": 1,
+      "final_directory_count": 12,
+      "new_keys": [
+        "members/satsuki/official-photos/10th-single.webp",
+        "members/satsuki/official-photos/11th-single.webp",
+        "members/satsuki/official-photos/17th-single.jpg",
+        "members/satsuki/official-photos/2nd-album.webp",
+        "members/satsuki/official-photos/9th-single.webp",
+        "members/satsuki/official-photos/9th-single-v2.webp"
+      ]
+    },
+    "urara": {
+      "name": "高辻麗",
+      "processed": 9,
+      "uploaded": 0,
+      "skipped": 9,
+      "seventeenth": 0,
+      "final_directory_count": 9,
+      "new_keys": []
+    }
+  },
+  "astro_content_files_changed": 5,
+  "astro_old_path_updates": 25,
+  "astro_new_photo_entries": 5,
+  "all_member_photo_references": 250,
+  "members_validated": 28,
+  "unresolved_rows_marked_in_place": 25,
+  "unresolved_history_rows_deleted": 0,
+  "remaining_missing": [
+    {
+      "member": "urara",
+      "id": "photo-1",
+      "key": "photo/urara/urara.jpg"
+    }
+  ],
+  "schema_types_check": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 4
+  },
+  "production_build": {
+    "status": "PASSED",
+    "pages": 476
+  },
+  "unexpected_workspace_changes": [],
+  "r2_deletions": 0,
+  "r2_overwrites": 0,
+  "other_buckets_touched": false,
+  "production_deployed": false,
+  "committed": false,
+  "pushed": false
+}

@@ -20,15 +20,15 @@ birthplace: "埼玉县"
 heightCm: 158
 bloodType: A
 
-avatar: members/alice/profile/avatars/sets/16th/avatar.jpg
+avatar: members/alice/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "members/alice/official-photos/singles/16th-single/16th.webp"
+    path: "members/alice/official-photos/16th-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "members/alice/official-photos/other/debut.webp"
+    path: "members/alice/official-photos/debut.webp"
 
 socials:
   - platform: x

@@ -38,64 +38,64 @@ birthplace: "京都府"
 heightCm: 160
 bloodType: A
 
-avatar: photo/avatar/graduated/moe.jpg
+avatar: members/moe/profile/avatars/graduated.jpg
 
 officialPhotos:
   - id: "13th"
     label: "十三单"
-    path: "members/moe/official-photos/singles/13th-single/13th.jpg"
+    path: "members/moe/official-photos/13th-single.jpg"
   - id: "12th"
     label: "十二单"
-    path: "members/moe/official-photos/singles/12th-single/12th.jpg"
+    path: "members/moe/official-photos/12th-single.jpg"
   - id: "2nd-album"
     label: "二专"
-    path: "photo/moe/2nd-album.jpg"
+    path: "members/moe/official-photos/2nd-album.jpg"
   - id: "11th"
     label: "十一单"
-    path: "photo/moe/11th.jpg"
+    path: "members/moe/official-photos/11th-single.jpg"
   - id: "10th"
     label: "十单"
-    path: "photo/moe/10th.webp"
+    path: "members/moe/official-photos/10th-single.webp"
   - id: "9th-v2"
     label: "九单(v2)"
-    path: "photo/moe/9th-2.jpg"
+    path: "members/moe/official-photos/9th-single-v2.jpg"
   - id: "9th-v1"
     label: "九单(v1)"
-    path: "photo/moe/9th.jpg"
+    path: "members/moe/official-photos/9th-single.jpg"
   - id: "8th"
     label: "八单"
-    path: "photo/moe/8th.jpg"
+    path: "members/moe/official-photos/8th-single.jpg"
   - id: "1st-album"
     label: "一专"
-    path: "photo/moe/1st-album.jpg"
+    path: "members/moe/official-photos/1st-album.jpg"
   - id: "7th"
     label: "七单"
-    path: "photo/moe/7th.jpg"
+    path: "members/moe/official-photos/7th-single.jpg"
   - id: "6th"
     label: "六单"
-    path: "photo/moe/6th.jpg"
+    path: "members/moe/official-photos/6th-single.jpg"
   - id: "5th"
     label: "五单"
-    path: "photo/moe/5th.jpg"
+    path: "members/moe/official-photos/5th-single.jpg"
   - id: "4th"
     label: "四单"
-    path: "photo/moe/4th.jpg"
+    path: "members/moe/official-photos/4th-single.jpg"
   - id: "3rd"
     label: "三单"
-    path: "photo/moe/3rd.jpg"
+    path: "members/moe/official-photos/3rd-single.jpg"
   - id: "2nd"
     label: "二单"
-    path: "photo/moe/2nd.jpg"
+    path: "members/moe/official-photos/2nd-single.jpg"
   - id: "1st"
     label: "一单"
-    path: "photo/moe/1st.jpg"
+    path: "members/moe/official-photos/1st-single.jpg"
 
 voiceSampleSets:
   - id: "general"
     label: "声音样本"
     samples:
       - title: "Sample 1"
-        src: "https://res.227wiki.eu.org/members/moe/audio/voice-samples/general/moe-1.mp4"
+        src: "https://res.227wiki.eu.org/members/moe/voice-samples/moe-1.mp4"
 
 socials:
   - platform: x
@@ -120,7 +120,7 @@ socials:
 
 ## FREE TALK
 
-<video controls preload="metadata" src="https://res.227wiki.eu.org/video/freetalk/moe.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
+<video controls preload="metadata" src="https://res.227wiki.eu.org/members/moe/free-talk.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
 
 [^1]: https://twitter.com/moepiyo_227/status/1393923302700113925
 [^2]: SHOWROOM 2017.12.02

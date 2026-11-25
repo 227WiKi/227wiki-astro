@@ -12,7 +12,7 @@ signature: urara-sign.svg
 characterRole:
   name: 東条悠希
 
-avatar: photo/avatar/graduated/urara.jpg
+avatar: members/urara/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -45,28 +45,31 @@ officialPhotos:
     path: "photo/urara/urara.jpg"
   - id: "8th"
     label: "八单"
-    path: "photo/urara/8th.jpg"
+    path: "members/urara/official-photos/8th-single.webp"
+  - id: "1st-album"
+    label: "一专"
+    path: "members/urara/official-photos/1st-album.webp"
   - id: "7th"
     label: "七单"
-    path: "photo/urara/7th.jpg"
+    path: "members/urara/official-photos/7th-single.webp"
   - id: "6th"
     label: "六单"
-    path: "photo/urara/6th.jpg"
+    path: "members/urara/official-photos/6th-single.webp"
   - id: "5th"
     label: "五单"
-    path: "photo/urara/5th.jpg"
+    path: "members/urara/official-photos/5th-single.webp"
   - id: "4th"
     label: "四单"
-    path: "photo/urara/4th.jpg"
+    path: "members/urara/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "photo/urara/3rd.jpg"
+    path: "members/urara/official-photos/3rd-single.webp"
   - id: "2nd"
     label: "二单"
-    path: "photo/urara/2nd.jpg"
+    path: "members/urara/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "photo/urara/1st.jpg"
+    path: "members/urara/official-photos/1st-single.webp"
 
 socials:
   - platform: x

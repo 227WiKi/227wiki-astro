@@ -1,0 +1,60 @@
+[
+  {
+    "member_id": "emma",
+    "member_name": "月城咲舞",
+    "official_image_url": "https://nanabunnonijyuuni-mobile.com/images/4/2ed/e0f3f5373fbeb9b87a9aa3d699823.jpg",
+    "official_sha256": "83e6600727d307b5eccab50f0bfa29c4b80e8ef2d3708a89bfb71227738469de",
+    "local_sha256": "83e6600727d307b5eccab50f0bfa29c4b80e8ef2d3708a89bfb71227738469de",
+    "byte_identical": true,
+    "official_download": "/private/tmp/official-17th-emma.jpg",
+    "era_evidence": "https://nanabunnonijyuuni-mobile.com/s/n110/news/detail/11395"
+  },
+  {
+    "member_id": "mao",
+    "member_name": "麻丘真央",
+    "official_image_url": "https://nanabunnonijyuuni-mobile.com/images/4/088/13073edaaec87a3944773c4df5476-03.jpg",
+    "official_sha256": "f0d475c700831ec4ad1c099ea0921fb969128585ea611b55d1b1b0a6829d7b2e",
+    "local_sha256": "22dc87f534e3b28191a5d594cdc3a08582adfa925bad5c18e23b88d716f4baab",
+    "byte_identical": true,
+    "official_download": "/private/tmp/official-17th-mao.jpg",
+    "era_evidence": "https://nanabunnonijyuuni-mobile.com/s/n110/news/detail/11395",
+    "official_original_url": "https://nanabunnonijyuuni-mobile.com/images/4/088/13073edaaec87a3944773c4df5476.jpg",
+    "official_original_sha256": "22dc87f534e3b28191a5d594cdc3a08582adfa925bad5c18e23b88d716f4baab"
+  },
+  {
+    "member_id": "nao",
+    "member_name": "相川奈央",
+    "official_image_url": "https://nanabunnonijyuuni-mobile.com/images/4/bf8/216806f1d564fa253c9e11bc53fa9-03.jpg",
+    "official_sha256": "c7efba117b7efa2cad2123a7d9787e288d8b1e9068686edde255af77e0e30486",
+    "local_sha256": "ca1106625d21d5d37e1517c364b2262cbda02093f4826724296632916fcff03e",
+    "byte_identical": true,
+    "official_download": "/private/tmp/official-17th-nao.jpg",
+    "era_evidence": "https://nanabunnonijyuuni-mobile.com/s/n110/news/detail/11395",
+    "official_original_url": "https://nanabunnonijyuuni-mobile.com/images/4/bf8/216806f1d564fa253c9e11bc53fa9.jpg",
+    "official_original_sha256": "ca1106625d21d5d37e1517c364b2262cbda02093f4826724296632916fcff03e"
+  },
+  {
+    "member_id": "rino",
+    "member_name": "望月りの",
+    "official_image_url": "https://nanabunnonijyuuni-mobile.com/images/4/673/c05c5388bd5d9dc99c71495bf4665-03.jpg",
+    "official_sha256": "7e2e0a9b05dc7e69aa245be03d4551a94769802a50e61a3264e7a9fb686d2996",
+    "local_sha256": "faee5eaede92e171f2ec7e953581625061d90dd77492ddeab050fbb935d66083",
+    "byte_identical": true,
+    "official_download": "/private/tmp/official-17th-rino.jpg",
+    "era_evidence": "https://nanabunnonijyuuni-mobile.com/s/n110/news/detail/11395",
+    "official_original_url": "https://nanabunnonijyuuni-mobile.com/images/4/673/c05c5388bd5d9dc99c71495bf4665.jpg",
+    "official_original_sha256": "faee5eaede92e171f2ec7e953581625061d90dd77492ddeab050fbb935d66083"
+  },
+  {
+    "member_id": "satsuki",
+    "member_name": "椎名桜月",
+    "official_image_url": "https://nanabunnonijyuuni-mobile.com/images/4/a45/2f5b15131f8d0ba361dd4f42946c7-03.jpg",
+    "official_sha256": "019f63a2e0745f4ceb93014eb91ff9988c7fa4cbc365e2877b392627272d0800",
+    "local_sha256": "b3ca15e37156c1524819a8685e56bf710573a509892626efb805af4d9670a50d",
+    "byte_identical": true,
+    "official_download": "/private/tmp/official-17th-satsuki.jpg",
+    "era_evidence": "https://nanabunnonijyuuni-mobile.com/s/n110/news/detail/11395",
+    "official_original_url": "https://nanabunnonijyuuni-mobile.com/images/4/a45/2f5b15131f8d0ba361dd4f42946c7.jpg",
+    "official_original_sha256": "b3ca15e37156c1524819a8685e56bf710573a509892626efb805af4d9670a50d"
+  }
+]

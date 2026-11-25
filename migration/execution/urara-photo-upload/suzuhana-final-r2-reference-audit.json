@@ -1,0 +1,173 @@
+{
+  "scanned_files": 90,
+  "distinct_urls": 2756,
+  "old_nonarchive_paths": [],
+  "missing_actual_media": [
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1048496545547440128_photo_1_20181006.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1062662046527803392_photo_1_20181114.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1064100760927924225_photo_1_20181118.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1068874862632923137_photo_1_20181201.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1078674315766226944_photo_1_20181228.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1118135033464786945_photo_1_20190416.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1123801507634327552_photo_1_20190502.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1123801507634327552_photo_2_20190502.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1130839727244890113_photo_1_20190521.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1156942515922075648_photo_1_20190801.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1167326273321832448_photo_1_20190830.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1180870509983985666_photo_1_20191006.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1307701137219268609_photo_1_20200920.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1307701137219268609_photo_2_20200920.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1504436087716220929_video_1_20220317.mp4",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1513876443151081472_video_1_20220412.mp4",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1515679127952494593_photo_1_20220417.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1518828698031788033_photo_1_20220426.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1521496346674733058_photo_1_20220503.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1522769428165070848_video_1_20220506.mp4",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1530529228252680192_video_1_20220528.mp4",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1530927406907015168_photo_1_20220529.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1542880382856863751_photo_1_20220701.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1553033934031966208_photo_1_20220729.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1666754377397469189_photo_1_20230608.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1666754377397469189_photo_2_20230608.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1684168963725615104_photo_1_20230726.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1825110499559870478_photo_1_20240818.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1825110499559870478_photo_2_20240818.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1825110499559870478_photo_3_20240818.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1829150862327079113_photo_1_20240829.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1829150862327079113_photo_2_20240829.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    },
+    {
+      "key": "archive/x/moepiyo_227/moepiyo_227_1829150862327079113_photo_3_20240829.jpg",
+      "files": "data/moe/twitter/media_map.json",
+      "reason": "NOT_IN_CURRENT_227WIKI_INVENTORY; NO_SAME_FILENAME_TARGET; MEDIA_RESTORATION_REQUIRED"
+    }
+  ],
+  "four_nonobject_directory_examples_excluded": true
+}

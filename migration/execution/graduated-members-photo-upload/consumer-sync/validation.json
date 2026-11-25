@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-11-09T04:31:12.816899+00:00",
+  "old_wiki": {
+    "files": 3,
+    "references": 26,
+    "offline_mkdocs_build": "PASSED",
+    "all_restored_urls_present_in_built_html": true
+  },
+  "suzuhana_moe": {
+    "files": 6,
+    "references": 9,
+    "tsc_noemit": "PASSED",
+    "next_production_build": "PASSED",
+    "stale_old_r2_urls": 0,
+    "archive_urls_unchanged": true
+  },
+  "targets_exist_in_live_r2": true,
+  "resolved_old_wiki_unresolved_rows": 13,
+  "source_scope_verified": true,
+  "unexpected_existing_file_changes": [],
+  "r2_writes": 0,
+  "deployed": false,
+  "committed": false,
+  "pushed": false
+}

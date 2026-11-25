@@ -12,7 +12,7 @@ signature: aina-sign.svg
 characterRole:
   name: 柊つぼみ
 
-avatar: photo/avatar/graduated/aina.jpg
+avatar: members/aina/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -46,31 +46,31 @@ bloodType: A
 officialPhotos:
   - id: "8th"
     label: "八单"
-    path: "members/aina/official-photos/singles/8th-single/8th.jpeg"
+    path: "members/aina/official-photos/8th-single.jpeg"
   - id: "1st-album"
     label: "一专"
-    path: "members/aina/official-photos/albums/1st-album/1st-album.jpeg"
+    path: "members/aina/official-photos/1st-album.jpeg"
   - id: "7th"
     label: "七单"
-    path: "members/aina/official-photos/singles/7th-single/7th.jpeg"
+    path: "members/aina/official-photos/7th-single.jpeg"
   - id: "6th"
     label: "六单"
-    path: "members/aina/official-photos/singles/6th-single/6th.jpeg"
+    path: "members/aina/official-photos/6th-single.jpeg"
   - id: "5th"
     label: "五单"
-    path: "members/aina/official-photos/singles/5th-single/5th.jpeg"
+    path: "members/aina/official-photos/5th-single.jpeg"
   - id: "4th"
     label: "四单"
-    path: "members/aina/official-photos/singles/4th-single/4th.jpeg"
+    path: "members/aina/official-photos/4th-single.jpeg"
   - id: "3rd"
     label: "三单"
-    path: "members/aina/official-photos/singles/3rd-single/3rd.jpeg"
+    path: "members/aina/official-photos/3rd-single.jpeg"
   - id: "2nd"
     label: "二单"
-    path: "members/aina/official-photos/singles/2nd-single/2nd.webp"
+    path: "members/aina/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "members/aina/official-photos/singles/1st-single/1st.jpg"
+    path: "members/aina/official-photos/1st-single.jpg"
 
 socials:
   - platform: x

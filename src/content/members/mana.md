@@ -20,15 +20,15 @@ birthplace: "東京都"
 heightCm: 158
 bloodType: O
 
-avatar: members/mana/profile/avatars/sets/16th/avatar.jpg
+avatar: members/mana/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "members/mana/official-photos/singles/16th-single/16th.webp"
+    path: "members/mana/official-photos/16th-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "members/mana/official-photos/other/debut.webp"
+    path: "members/mana/official-photos/debut.webp"
 
 socials:
   - platform: x
