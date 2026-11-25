@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
 import PageHeader from "@/components/wiki/common/PageHeader.astro";
-import LiveEventCard from "@/components/wiki/live/LiveEventCard.astro";
+import { LiveEventCard } from "@/components/wiki/live/LiveEventCard";
 import { sectionPages } from "@/config/site";
 import { groupLiveEventsByKind, groupLiveEventsByYear } from "@/lib/live";
 
@@ -38,8 +38,8 @@ const kindGroups = groupLiveEventsByKind(liveEvents);
           {yearGroups.map(({ year, events }) => (
             <section aria-labelledby={`live-year-${year}`} class="flex min-w-0 flex-col gap-5">
               <h2 id={`live-year-${year}`} class="font-heading text-xl font-semibold tracking-tight sm:text-2xl">{year}</h2>
-              <div class="grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-5">
-                {events.map((event) => <LiveEventCard event={event} href={`/live/${event.id}/`} />)}
+              <div class="grid min-w-0 gap-4 md:grid-cols-2 xl:grid-cols-3">
+                {events.map((event) => <LiveEventCard event={event} />)}
               </div>
             </section>
           ))}
@@ -52,7 +52,7 @@ const kindGroups = groupLiveEventsByKind(liveEvents);
                 {title}
                 <span class="font-sans text-sm font-normal tabular-nums text-muted-foreground">{events.length}</span>
               </h2>
-              <div data-kind={kind} class="grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-5" />
+              <div data-kind={kind} class="grid min-w-0 gap-4 md:grid-cols-2 xl:grid-cols-3" />
             </section>
           ))}
         </div>

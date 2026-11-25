@@ -64,6 +64,7 @@ export const RULED_FILES = [
   "src/components/wiki/release/ReleaseInfobox.astro",
   "src/components/wiki/song/SongInfobox.astro",
   "src/components/wiki/live/LiveInfobox.astro",
+  "src/components/wiki/live/LiveEventCard.tsx",
   "src/components/wiki/common/PageHeader.astro",
   "src/components/site/StaticHeaderNav.astro",
   "src/components/wiki/member/VoiceSampleReferences.astro",
