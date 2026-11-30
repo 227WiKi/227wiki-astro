@@ -1,0 +1,22 @@
+
+> 227wiki-astro@0.0.1 check
+> astro check
+
+22:57:47 [content] Syncing content
+22:57:47 [content] Synced content
+22:57:47 [types] Generated 378ms
+22:57:47 [check] Getting diagnostics for Astro files in /Users/astral/Desktop/Projects/227wiki-astro...
+[96mtests/r2-inventory.test.mjs[0m:[93m37[0m:[93m53[0m - [93mwarning[0m[90m ts(6133): [0m'b' is declared but its value is never read.
+
+[7m37[0m   const result = await listBucket('227wiki', async (b, q) => { queries.push(q); return queries.length === 1 ? page([raw('日本語/写真.jpg')], null) : page([], null); }, quiet);
+[7m  [0m [93m                                                    ~[0m
+[96mtests/r2-inventory.test.mjs[0m:[93m21[0m:[93m53[0m - [93mwarning[0m[90m ts(6133): [0m'bucket' is declared but its value is never read.
+
+[7m21[0m   const result = await listBucket('227wiki', async (bucket, query) => { queries.push(query); return pages.shift(); }, quiet);
+[7m  [0m [93m                                                    ~~~~~~[0m
+
+Result (162 files): 
+- 0 errors
+- 0 warnings
+- 2 hints
+

@@ -1,0 +1,1107 @@
+[
+  {
+    "key": "assets/contributor.svg",
+    "snapshot": {
+      "key": "assets/contributor.svg",
+      "etag": "46b1adb762adebf095163ef6cf813b40",
+      "last_modified": "2026-10-01T00:22:58.026Z",
+      "size": 739,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/favicon.png",
+    "snapshot": {
+      "key": "assets/favicon.png",
+      "etag": "2aa0f9390377be2d680b5f9963019ebd",
+      "last_modified": "2026-10-01T00:22:57.632Z",
+      "size": 55958,
+      "http_metadata": {
+        "contentType": "image/png"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/banner2.png",
+    "snapshot": {
+      "key": "assets/home/banner2.png",
+      "etag": "d0ac6ec611742e66607dffb86ca43465",
+      "last_modified": "2026-10-01T00:32:20.939Z",
+      "size": 218,
+      "http_metadata": {
+        "contentType": "image/png"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_arrow.svg",
+    "snapshot": {
+      "key": "assets/home/icon_arrow.svg",
+      "etag": "c58df77c031eebe0a805abc4933e4d46",
+      "last_modified": "2026-10-01T00:32:21.018Z",
+      "size": 567,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_mail.svg",
+    "snapshot": {
+      "key": "assets/home/icon_mail.svg",
+      "etag": "b2c8d3ecfd232816238dd5d930391b20",
+      "last_modified": "2026-10-01T00:32:21.056Z",
+      "size": 916,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_more.svg",
+    "snapshot": {
+      "key": "assets/home/icon_more.svg",
+      "etag": "6c1d28fe1ce2c1c73ff62d2078b9829f",
+      "last_modified": "2026-10-01T00:32:21.000Z",
+      "size": 1319,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_next.svg",
+    "snapshot": {
+      "key": "assets/home/icon_next.svg",
+      "etag": "0bc92b2e47f0beb88fca7551b51a3b15",
+      "last_modified": "2026-10-01T00:32:20.968Z",
+      "size": 875,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_topics01.svg",
+    "snapshot": {
+      "key": "assets/home/icon_topics01.svg",
+      "etag": "ed5e7e87ee852337815829cbf58fe2e1",
+      "last_modified": "2026-10-01T00:32:21.797Z",
+      "size": 940,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_topics02.svg",
+    "snapshot": {
+      "key": "assets/home/icon_topics02.svg",
+      "etag": "7757b64b0b384ba10784e59227433d5c",
+      "last_modified": "2026-10-01T00:32:21.847Z",
+      "size": 1415,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_twitter.svg",
+    "snapshot": {
+      "key": "assets/home/icon_twitter.svg",
+      "etag": "0ed744b0155f069adf7d1b1798934060",
+      "last_modified": "2026-10-01T00:32:21.896Z",
+      "size": 1213,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_youtube.svg",
+    "snapshot": {
+      "key": "assets/home/icon_youtube.svg",
+      "etag": "f5c5a21483a176928b448b4fbd4a1798",
+      "last_modified": "2026-10-01T00:32:21.814Z",
+      "size": 1026,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/icon_youtube_movie.svg",
+    "snapshot": {
+      "key": "assets/home/icon_youtube_movie.svg",
+      "etag": "5fc2935afcf81443a32171c6aa666c48",
+      "last_modified": "2026-10-01T00:32:21.772Z",
+      "size": 1217,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/line_blue.png",
+    "snapshot": {
+      "key": "assets/home/line_blue.png",
+      "etag": "12b750d2f90896064a9e150f1c3cda67",
+      "last_modified": "2026-10-01T00:32:22.733Z",
+      "size": 1125,
+      "http_metadata": {
+        "contentType": "image/png"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/line_blue_alpha.png",
+    "snapshot": {
+      "key": "assets/home/line_blue_alpha.png",
+      "etag": "168c021c3b007255cb7f29d8f8d37c92",
+      "last_modified": "2026-10-01T00:32:22.513Z",
+      "size": 1115,
+      "http_metadata": {
+        "contentType": "image/png"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/logo.svg",
+    "snapshot": {
+      "key": "assets/home/logo.svg",
+      "etag": "433836bdac3cdfe1a617ac20fa8519db",
+      "last_modified": "2026-10-01T00:32:22.733Z",
+      "size": 7237,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/nav_mail.svg",
+    "snapshot": {
+      "key": "assets/home/nav_mail.svg",
+      "etag": "3097be9befe248c7eadff0288e98aa55",
+      "last_modified": "2026-10-01T00:32:22.793Z",
+      "size": 758,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/nav_twitter.svg",
+    "snapshot": {
+      "key": "assets/home/nav_twitter.svg",
+      "etag": "9abd94a0dabc8b3e408622750b64e618",
+      "last_modified": "2026-10-01T00:32:22.694Z",
+      "size": 1060,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/nav_youtube.svg",
+    "snapshot": {
+      "key": "assets/home/nav_youtube.svg",
+      "etag": "22fcb79f61fbf8856a4f36dc917be754",
+      "last_modified": "2026-10-01T00:32:23.311Z",
+      "size": 863,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/topics_frame (1).svg",
+    "snapshot": {
+      "key": "assets/home/topics_frame (1).svg",
+      "etag": "24e3c93d8992b2a16c1d4e286a356f5d",
+      "last_modified": "2026-10-01T00:32:23.542Z",
+      "size": 612,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/topics_frame.svg",
+    "snapshot": {
+      "key": "assets/home/topics_frame.svg",
+      "etag": "24e3c93d8992b2a16c1d4e286a356f5d",
+      "last_modified": "2026-10-01T00:32:23.503Z",
+      "size": 612,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/viewmore_back.svg",
+    "snapshot": {
+      "key": "assets/home/viewmore_back.svg",
+      "etag": "d33902e2f9a5f75aae52bccd27795575",
+      "last_modified": "2026-10-01T00:32:23.705Z",
+      "size": 1717,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/home/viewmore_back_hover.svg",
+    "snapshot": {
+      "key": "assets/home/viewmore_back_hover.svg",
+      "etag": "3615e2f652b28685c8d43c074f1ff5cb",
+      "last_modified": "2026-10-01T00:32:23.527Z",
+      "size": 1425,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/keisanchu.svg",
+    "snapshot": {
+      "key": "assets/keisanchu.svg",
+      "etag": "1ca8325b228bd34a743caf7de51bdac5",
+      "last_modified": "2026-10-01T00:22:58.580Z",
+      "size": 9779,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/kensanchu.svg",
+    "snapshot": {
+      "key": "assets/kensanchu.svg",
+      "etag": "781681aba84e39348b977b7cf0818d01",
+      "last_modified": "2026-10-01T00:22:58.516Z",
+      "size": 10078,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/logo.svg",
+    "snapshot": {
+      "key": "assets/logo.svg",
+      "etag": "433836bdac3cdfe1a617ac20fa8519db",
+      "last_modified": "2026-10-01T00:22:58.721Z",
+      "size": 7237,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_01.svg",
+    "snapshot": {
+      "key": "assets/obj_01.svg",
+      "etag": "3f2969a54ce16c89b33bc29e3ead46ac",
+      "last_modified": "2026-10-01T00:22:59.492Z",
+      "size": 517,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_02.svg",
+    "snapshot": {
+      "key": "assets/obj_02.svg",
+      "etag": "3fd38b090f89c45fe3da255cf3d25a12",
+      "last_modified": "2026-10-01T00:22:59.725Z",
+      "size": 569,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_03.svg",
+    "snapshot": {
+      "key": "assets/obj_03.svg",
+      "etag": "1d7960d33d747cae8196d95efc74a3d6",
+      "last_modified": "2026-10-01T00:23:00.055Z",
+      "size": 476,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_04.svg",
+    "snapshot": {
+      "key": "assets/obj_04.svg",
+      "etag": "349e77df82c7bd0885542b77b4bd9ed6",
+      "last_modified": "2026-10-01T00:23:00.150Z",
+      "size": 488,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_05.svg",
+    "snapshot": {
+      "key": "assets/obj_05.svg",
+      "etag": "ea63f280a62d8fd687b587e5393f25e1",
+      "last_modified": "2026-10-01T00:23:00.269Z",
+      "size": 557,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_06.svg",
+    "snapshot": {
+      "key": "assets/obj_06.svg",
+      "etag": "60fe4f355510a91c93675f28b5949b63",
+      "last_modified": "2026-10-01T00:23:00.636Z",
+      "size": 470,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_07.svg",
+    "snapshot": {
+      "key": "assets/obj_07.svg",
+      "etag": "3e767412c375375270caa24c0e92674c",
+      "last_modified": "2026-10-01T00:23:00.537Z",
+      "size": 536,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_08.svg",
+    "snapshot": {
+      "key": "assets/obj_08.svg",
+      "etag": "0ec332866785c5308e80bedf1db733d3",
+      "last_modified": "2026-10-01T00:23:00.839Z",
+      "size": 589,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "assets/obj_09.svg",
+    "snapshot": {
+      "key": "assets/obj_09.svg",
+      "etag": "c4d25cd96c830d2769dd90046bc037e8",
+      "last_modified": "2026-10-01T00:23:01.068Z",
+      "size": 555,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "box4.jpg",
+    "snapshot": {
+      "key": "box4.jpg",
+      "etag": "f7f1bd429439164ebcd75f1bdab03217",
+      "last_modified": "2026-08-11T14:57:10.467Z",
+      "size": 3912289,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "events/2020-anniversary-live-image-2.png",
+    "snapshot": {
+      "key": "events/2020-anniversary-live-image-2.png",
+      "etag": "b3fdca57ffbb07f4790ad1ceefc954f9",
+      "last_modified": "2026-11-08T05:44:34.570Z",
+      "size": 2015263,
+      "http_metadata": {
+        "contentType": "image/png"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "3520885deceab2a3f2842f81f2e7a592a0abd4dcf96ee778583df48df30f7c15",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/aina/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/aina/profile/avatars/graduated.jpg",
+      "etag": "10ec9e8dfb4a5d86ac6ad5120a39ad4b",
+      "last_modified": "2026-11-08T05:43:41.997Z",
+      "size": 151500,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "23708c616c054232e9c12312dcdebc8a58831629678fc1b95279afa98ecac64c",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/alice/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/alice/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "d48741e0df1e544425f9775f60c78a90",
+      "last_modified": "2026-11-08T05:43:12.246Z",
+      "size": 68854,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "58c5ea409a306c87a6f03a63ea8647b6cd4f0f04da4ebe6534a32cef03668ae2",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/chiharu/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/chiharu/profile/avatars/graduated.jpg",
+      "etag": "de6ad52f06c973884e54c0d84d6e5a96",
+      "last_modified": "2026-11-08T05:43:43.455Z",
+      "size": 174646,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "bf7be0511af297ccc869717136cccdfced1321c16e821fc6ee537e1443e7096f",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/haruka/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/haruka/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "ba4a601e24fda66492a575114ce1e35c",
+      "last_modified": "2026-11-08T05:43:12.368Z",
+      "size": 70172,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "9a6bff9af821c6d92fa86029830eaf592759429ff2143fd3e3dcb91b6d9a19b9",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/iko/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/iko/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "6c274860b7797a37467e3d5ebd0b2bcf",
+      "last_modified": "2026-11-08T05:43:13.641Z",
+      "size": 62726,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "25ca5abe7b5064885285860ab633c9aaaffd7e0a1f03f9a4b60666bd010ec30e",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/julie/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/julie/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "3927777f1d53202f0d96aa0b2b1c28d5",
+      "last_modified": "2026-11-08T05:43:13.171Z",
+      "size": 72944,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "171035be3b2213f0bf15d79d212d9cf9b049b917a7cea7d0811220c331b410fd",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/kanae/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/kanae/profile/avatars/graduated.jpg",
+      "etag": "099d2eff2602796bb45c897a93111f58",
+      "last_modified": "2026-11-08T05:43:42.682Z",
+      "size": 49084,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "81f9bbc7d0ec6dbd34de03edbcadfe169e2bb19c66380204f30b2480a72472e1",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/luna/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/luna/profile/avatars/graduated.jpg",
+      "etag": "b6dbe22ff59720d7e36b1f6f397af620",
+      "last_modified": "2026-11-08T05:43:42.612Z",
+      "size": 169323,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "b0e1b2a389ae5720887a6a25a22c28c3d2eec3885ea55ff21241b09432dc3815",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/mana/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/mana/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "ccdaa01905823aebf49f8162177b8bd2",
+      "last_modified": "2026-11-08T05:43:38.814Z",
+      "size": 71687,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "6d5aa0e17a12e5231b17d83102ca14b7c730a297280339a323868b512c404773",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/mei/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/mei/profile/avatars/graduated.jpg",
+      "etag": "deb86af6b46c68fc0da2ac9aa938bd95",
+      "last_modified": "2026-11-08T05:43:45.323Z",
+      "size": 33158,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "bdef2743189c7ec2840460d6ad9f9278b07fff413567d105a830a74d1c483fe6",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/mina/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/mina/profile/avatars/graduated.jpg",
+      "etag": "eb0a78a673ec9e959b70003a7c4d91ca",
+      "last_modified": "2026-11-08T05:43:46.092Z",
+      "size": 111380,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "49267a931d5155f7f88da1b4b2efa856546be229b0e5cd151ce5dd509152d5b1",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/minami/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/minami/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "add81f49ad932e39d2e82a1494670aeb",
+      "last_modified": "2026-11-08T05:43:38.842Z",
+      "size": 64611,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "fc880c9542c91a9eada407bc1aaef2e54b26c671888818baab60ea0c460bdbe7",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/mirei/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/mirei/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "ac4a61fde91ccf4f3b68bdad12da59b7",
+      "last_modified": "2026-11-08T05:43:38.884Z",
+      "size": 78939,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "dc4284bffff48d53375e03ca874fa2b1509919652391fbcbb281a64ad424ea68",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/misaki/profile/avatars/3rd-generation-debut.jpg",
+    "snapshot": {
+      "key": "members/misaki/profile/avatars/3rd-generation-debut.jpg",
+      "etag": "c1a246aba7ceb95a084987c57c255ae4",
+      "last_modified": "2026-11-08T05:43:39.336Z",
+      "size": 65261,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "c235638c379415b260ee82c161dd33b172ad283a51042804bd6f8ace51b97672",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/mizuha/official-photos/1st-album.webp",
+    "snapshot": {
+      "key": "members/mizuha/official-photos/1st-album.webp",
+      "etag": "307c5c721b7207a9332211fc39ed4de9",
+      "last_modified": "2026-11-08T05:44:58.176Z",
+      "size": 52994,
+      "http_metadata": {
+        "contentType": "image/webp"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "80ffd50f172188c51ed98f2915f290cdbe84a62ef30b93f6adb1620fcb95891f",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/mizuha/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/mizuha/profile/avatars/graduated.jpg",
+      "etag": "751a6b468378a5f6392ee2525b7ef429",
+      "last_modified": "2026-11-08T05:43:46.332Z",
+      "size": 138116,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "5449865443d843e2478bcdf2b04397643a85b9893e0e6eb21e4d8d53586a728f",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/moe/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/moe/profile/avatars/graduated.jpg",
+      "etag": "47833e117a6bf69a03f7c731bdecd931",
+      "last_modified": "2026-11-08T05:43:46.562Z",
+      "size": 75561,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "1e2d9a2911f0aa2f5f280d296f3c84862fa980542c87051e8a708ac3382fc245",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/nagomi/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/nagomi/profile/avatars/graduated.jpg",
+      "etag": "77e9c094aba008337daa05b9d78f2d95",
+      "last_modified": "2026-11-08T05:43:49.524Z",
+      "size": 153496,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "3d29cafe8cb87365f342865de274b063ee31ef4ffc93b419fab95310690eaca1",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/oto/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/oto/profile/avatars/graduated.jpg",
+      "etag": "8401285e01bd1806e69b5d8ef8a6aa3b",
+      "last_modified": "2026-11-08T05:43:49.451Z",
+      "size": 46695,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "3ae33c46c8702d1b89cadf87d6f57f66cab840a542adadf03c9a12c81674f1b6",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/reina/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/reina/profile/avatars/graduated.jpg",
+      "etag": "6fad53577fe7ec782335cbeb7590f07b",
+      "last_modified": "2026-11-08T05:43:50.301Z",
+      "size": 54739,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "196336ca2b8701e6317cf85f80ee77b430f9717158693c6e63bf0c22c64392c6",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/ruri/official-photos/1st-album.webp",
+    "snapshot": {
+      "key": "members/ruri/official-photos/1st-album.webp",
+      "etag": "bb8aa2020c38938a0f879d1238fd456b",
+      "last_modified": "2026-11-08T05:46:26.340Z",
+      "size": 46486,
+      "http_metadata": {
+        "contentType": "image/webp"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "119b2a3854760bc5665d8c30aa65af247c84023a67b9fae35eb31401b2efa4a4",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/ruri/official-photos/ruri-1st.jpg",
+    "snapshot": {
+      "key": "members/ruri/official-photos/ruri-1st.jpg",
+      "etag": "83cdfe90d8f923705ad1128c93500130",
+      "last_modified": "2026-11-08T05:46:34.809Z",
+      "size": 209502,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "453f0f53351c9a2d9efa8241049b2303f17066db1e0d008b7607274ba1b6ace6",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/ruri/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/ruri/profile/avatars/graduated.jpg",
+      "etag": "633d706f874b02268910ed23f603a916",
+      "last_modified": "2026-11-08T05:43:49.820Z",
+      "size": 142130,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "5198da9970effba0c9c38a9a117330015a1024018d002d15633008a582ccc2b7",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/urara/profile/avatars/graduated.jpg",
+    "snapshot": {
+      "key": "members/urara/profile/avatars/graduated.jpg",
+      "etag": "a78f36af8248a67e96fdcb53585c1cd9",
+      "last_modified": "2026-11-08T05:43:52.819Z",
+      "size": 142354,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "5c0ca8544107110a2b86a28d5724546226d32af420a7a59de7441a9454b0d89c",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "members/uta/free-talk.ts",
+    "snapshot": {
+      "key": "members/uta/free-talk.ts",
+      "etag": "7b29d38b59f8b7ec5741c85ca2e59bdc",
+      "last_modified": "2026-11-08T06:52:07.848Z",
+      "size": 15818320,
+      "http_metadata": {
+        "contentType": "video/mp2t"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "members/uta/official-photos/9th-single-v2.jpg",
+    "snapshot": {
+      "key": "members/uta/official-photos/9th-single-v2.jpg",
+      "etag": "86992597c8434b223c6d4527520222cc",
+      "last_modified": "2026-11-08T05:51:22.427Z",
+      "size": 716154,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "c7476fc9e7fba82e81dd305d70e0f39044e32aeaa75563af6a870fc6afc44ca6",
+    "protected": false,
+    "canonical": true
+  },
+  {
+    "key": "programs/keisanchu/logo.svg",
+    "snapshot": {
+      "key": "programs/keisanchu/logo.svg",
+      "etag": "2ea815455fd4511aae3c9c04b06d3367",
+      "last_modified": "2026-11-08T06:51:59.590Z",
+      "size": 9178,
+      "http_metadata": {
+        "contentType": "image/svg+xml"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "programs/keisanchu/poster.jpg",
+    "snapshot": {
+      "key": "programs/keisanchu/poster.jpg",
+      "etag": "f7f3f8ec7d90ba4a135a0b6e5f8afa04",
+      "last_modified": "2026-11-08T06:52:02.069Z",
+      "size": 454085,
+      "http_metadata": {
+        "contentType": "image/jpeg"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  },
+  {
+    "key": "video/freetalk/kawase_uta.ts",
+    "snapshot": {
+      "key": "video/freetalk/kawase_uta.ts",
+      "etag": "7b29d38b59f8b7ec5741c85ca2e59bdc",
+      "last_modified": "2026-08-11T14:57:14.218Z",
+      "size": 15818320,
+      "http_metadata": {
+        "contentType": "video/mp2t"
+      },
+      "custom_metadata": {},
+      "storage_class": "Standard"
+    },
+    "expected_sha256": "",
+    "protected": true,
+    "canonical": false
+  }
+]

@@ -1,0 +1,510 @@
+[
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Luna/10th.webp",
+    "member": "luna",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 62060,
+    "sha256": "53d9ce6498af61223c903f8ad492cb5382ec245bd3585ac6aec9be4d9d86de84",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Luna/11th.webp",
+    "member": "luna",
+    "format": "WEBP",
+    "mode": "RGBA",
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "size": 75114,
+    "sha256": "03812d3c781fd3d09297b56af69b0f10ed87ec451dbec02310b70a2631243c80",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Luna/2nd-album.webp",
+    "member": "luna",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      667,
+      932
+    ],
+    "size": 90662,
+    "sha256": "6696346011952c57732a3d752ec1e6f8367bfbbd9ebeeb68f0870c076960666e",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Luna/9th-v1.webp",
+    "member": "luna",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      1000,
+      1325
+    ],
+    "size": 215366,
+    "sha256": "e101fbb376626ecf656ec6fd86ab819673d440b00886b28afe1c167336e7a831",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Luna/9th-v2.webp",
+    "member": "luna",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 191364,
+    "sha256": "35ff600fe6d69f61c6a675d01c424c790ed6e3049779371c3742525c4a07abd0",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/10th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 85592,
+    "sha256": "b675c6c7572102b7e26fc6b10ac1dcd8dfb3f223cc5812527c440af8dcf96482",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/11th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGBA",
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "size": 92408,
+    "sha256": "579399cb38be40a89bd2a7b0c36c5ccfa6dec4fb309d611bbfe9bd97602b5a5a",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/1st.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      650,
+      650
+    ],
+    "size": 41208,
+    "sha256": "3317293cca713b37ab6446fa133c69cf8e20fdc6ae86318b32c5f0be4cdc7c14",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/1th-album.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 59190,
+    "sha256": "d62f97e2bdbebe064299a7c057a6cb58dc5b63a8c892f55026e7816f055bd976",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/2nd-album.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      667,
+      1001
+    ],
+    "size": 96314,
+    "sha256": "297f65f5a3805ec5596d1cd069496b99e7aed98f18390f611e7255f0f9d521ca",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/2nd.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      640,
+      960
+    ],
+    "size": 58490,
+    "sha256": "b1ee85df80f9aa6b4419d85dd0c4226dd67a44f68a850be9c254064e9e2dbf79",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "icc_profile",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/3rd.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      880,
+      1267
+    ],
+    "size": 92530,
+    "sha256": "ea0039f8d6c6bae5e17f4cdd66eaa21cd8faac5db86ad54194e7440724975db2",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/4th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 66792,
+    "sha256": "2cd17fc0c8dc507fdc0eb450d911d9dcae833afe0ab80a397e9acc11912114cf",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "exif",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/5th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 137876,
+    "sha256": "3e96319765dc5cbdf0237d0505296f20f0c5a25e27d79b574c7ddae643ba7fb8",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "exif",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/6th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 77588,
+    "sha256": "6b7a5bf2a886621595a092161a5452e53e0089e21be2023f3fe7c574eb5b93d1",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "exif",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/7th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 129152,
+    "sha256": "8d7731a331931a260457c5eb07beec6de53c27e8e1971b9a144308a08332d4ad",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/8th.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 84176,
+    "sha256": "0efabf6f9c457e5026f044205a4afefe11329ef0332740fa8f6e38611b3c93e1",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/9th-v1.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 170708,
+    "sha256": "0272544fc068c0e1157a7321a6da2667b9dba1503d876ecbeb4d46f30508e85d",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Moe/9th-v2.webp",
+    "member": "moe",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 173366,
+    "sha256": "a22fba92045df06ea3fb69cd0fd60d10f8f972dc389d548cfdd0b70e42450fc7",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/1st.webp",
+    "member": "mei",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      301,
+      450
+    ],
+    "size": 18452,
+    "sha256": "a14f056e4a73368a59dac554cfca3458663a39106076f5dbb1587aecbe769e37",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/2nd.webp",
+    "member": "mei",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      640,
+      960
+    ],
+    "size": 54030,
+    "sha256": "febead13901ef3fd5c213c4287eb167602eeb08ecf1b45520f847e2e36adf2da",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "icc_profile",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/3rd.webp",
+    "member": "mei",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      880,
+      1267
+    ],
+    "size": 85338,
+    "sha256": "3ef437f53261f5106a004edd7502e1e32df30294e7fda4322d94137126307e96",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/4th.webp",
+    "member": "mei",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "size": 62256,
+    "sha256": "d6a9526ea661839362ffc0244ceeb9ef368c182903978fea6739ac81bf8f8d62",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "exif",
+      "xmp",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/debut.webp",
+    "member": "mei",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      1000,
+      1500
+    ],
+    "size": 126940,
+    "sha256": "23a69c9cfd7f34c9efce4b80ebe344c94752d980ed05438291ec22f287fb1e67",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "icc_profile",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/hikari.jpg",
+    "member": "mei",
+    "format": "JPEG",
+    "mode": "RGB",
+    "dimensions": [
+      960,
+      1440
+    ],
+    "size": 682239,
+    "sha256": "c9b04acb746b89167d61ac546d1811965f4e4679e04086b17cca29bb6a20c55c",
+    "metadata_keys": [
+      "exif",
+      "xmp",
+      "adobe",
+      "adobe_transform",
+      "dpi"
+    ],
+    "exif": {}
+  },
+  {
+    "file": "/Users/astral/Desktop/Projects/Res/Mei/yui.webp",
+    "member": "mei",
+    "format": "WEBP",
+    "mode": "RGB",
+    "dimensions": [
+      600,
+      494
+    ],
+    "size": 48676,
+    "sha256": "c06f6c0cf699bc351890a39c0214152a5c80ac8adb90ac10e723cb994274cbf6",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "icc_profile",
+      "exif",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {
+      "274": "1",
+      "531": "1"
+    }
+  }
+]

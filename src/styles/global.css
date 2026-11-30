@@ -70,6 +70,7 @@
 }
 
 :root {
+  color-scheme: light;
   --accent: --alpha(var(--color-black) / 4%);
   --accent-foreground: var(--color-neutral-800);
   --background: var(--color-white);
@@ -113,6 +114,9 @@
   --sidebar-primary-foreground: var(--color-neutral-50);
   --sidebar-ring: var(--color-neutral-400);
   --wiki-brand: #008cd2;
+  --media-bilibili: #006f96;
+  --media-youtube: #c90000;
+  --media-niconico: #231815;
 
   /* Unified Motion Tokens */
   --duration-fast: 130ms;
@@ -125,6 +129,10 @@
 }
 
 .dark {
+  color-scheme: dark;
+  --media-bilibili: #55c7ef;
+  --media-youtube: #ff7070;
+  --media-niconico: #e4dedc;
   --accent: --alpha(var(--color-white) / 4%);
   --accent-foreground: var(--color-neutral-100);
   --background: color-mix(in srgb, var(--color-neutral-950) 95%, var(--color-white));
@@ -175,6 +183,8 @@
   html {
     @apply font-sans;
     scrollbar-gutter: stable;
+    scroll-padding-top: 5rem;
+    scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
   }
   body {
     @apply bg-background text-foreground;
@@ -185,7 +195,7 @@
   }
 }
 
-/* Only main content moves; the root snapshot swaps without animation. */
+/* Main content moves during page navigation. The header background stays steady. */
 @keyframes page-out {
   from {
     opacity: 1;
@@ -200,7 +210,7 @@
 @keyframes page-in {
   from {
     opacity: 0;
-    transform: translateY(5px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
@@ -208,10 +218,72 @@
   }
 }
 
-/* Root snapshot stays steady without fade or translate so SiteHeader does not jitter. */
+/* Keep the root and sticky header steady, without overlapping old snapshots. */
 ::view-transition-old(root),
-::view-transition-new(root) {
+::view-transition-old(site-header),
+::view-transition-old(site-header-nav) {
+  opacity: 0;
+  mix-blend-mode: normal;
   animation: none;
+}
+
+::view-transition-new(root),
+::view-transition-new(site-header),
+::view-transition-new(site-header-nav) {
+  mix-blend-mode: normal;
+  animation: none;
+}
+
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 50;
+}
+
+::view-transition-group(site-header-nav) {
+  animation: none;
+  z-index: 51;
+}
+
+::view-transition-image-pair(site-header-nav) {
+  isolation: auto;
+}
+
+@keyframes nav-out-up {
+  from { opacity: 1; }
+  to { opacity: 0; translate: 0 -4px; }
+}
+
+@keyframes nav-in-up {
+  from { opacity: 0; translate: 0 4px; }
+  to { opacity: 1; }
+}
+
+@keyframes nav-out-down {
+  from { opacity: 1; }
+  to { opacity: 0; translate: 0 4px; }
+}
+
+@keyframes nav-in-down {
+  from { opacity: 0; translate: 0 -4px; }
+  to { opacity: 1; }
+}
+
+:root[data-header-transition="to-blog"]::view-transition-old(site-header-nav) {
+  opacity: 1;
+  animation: nav-out-up var(--duration-fast) var(--ease-in-out-subtle) both;
+}
+
+:root[data-header-transition="to-blog"]::view-transition-new(site-header-nav) {
+  animation: nav-in-up var(--duration-page) var(--ease-out-subtle) 40ms both;
+}
+
+:root[data-header-transition="to-wiki"]::view-transition-old(site-header-nav) {
+  opacity: 1;
+  animation: nav-out-down var(--duration-fast) var(--ease-in-out-subtle) both;
+}
+
+:root[data-header-transition="to-wiki"]::view-transition-new(site-header-nav) {
+  animation: nav-in-down var(--duration-page) var(--ease-out-subtle) 40ms both;
 }
 
 /* Avoid geometry interpolation when content width or height changes. */
@@ -219,12 +291,16 @@
   animation: none;
 }
 
+::view-transition-image-pair(page-content) {
+  isolation: auto;
+}
+
 ::view-transition-old(page-content) {
-  animation: page-out var(--duration-page) var(--ease-out-subtle) both;
+  animation: page-out var(--duration-fast) var(--ease-in-out-subtle) both;
 }
 
 ::view-transition-new(page-content) {
-  animation: page-in var(--duration-page) var(--ease-out-subtle) both;
+  animation: page-in var(--duration-page) var(--ease-out-subtle) 30ms both;
 }
 
 /* Disclosure Grid-row Animation */
@@ -285,5 +361,9 @@ details[open]:has(.disclosure-content.closing) .disclosure-arrow {
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none !important;
+  }
+
+  :root[data-header-transition]::view-transition-old(site-header-nav) {
+    opacity: 0 !important;
   }
 }

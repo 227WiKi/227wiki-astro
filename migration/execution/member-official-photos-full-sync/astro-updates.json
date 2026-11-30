@@ -1,0 +1,183 @@
+{
+  "path_updates": [
+    {
+      "member": "emma",
+      "photo_id": "10th",
+      "old_key": "photo/emma/10th.webp",
+      "canonical_key": "members/emma/official-photos/10th-single.webp"
+    },
+    {
+      "member": "emma",
+      "photo_id": "11th",
+      "old_key": "photo/emma/11th.jpg",
+      "canonical_key": "members/emma/official-photos/11th-single.webp"
+    },
+    {
+      "member": "emma",
+      "photo_id": "2nd-album",
+      "old_key": "photo/emma/2nd-album.jpg",
+      "canonical_key": "members/emma/official-photos/2nd-album.webp"
+    },
+    {
+      "member": "emma",
+      "photo_id": "9th-v1",
+      "old_key": "photo/emma/9th.jpg",
+      "canonical_key": "members/emma/official-photos/9th-single.webp"
+    },
+    {
+      "member": "emma",
+      "photo_id": "9th-v2",
+      "old_key": "photo/emma/9th-2.jpg",
+      "canonical_key": "members/emma/official-photos/9th-single-v2.webp"
+    },
+    {
+      "member": "mao",
+      "photo_id": "10th",
+      "old_key": "photo/mao/10th.webp",
+      "canonical_key": "members/mao/official-photos/10th-single.webp"
+    },
+    {
+      "member": "mao",
+      "photo_id": "11th",
+      "old_key": "photo/mao/11th.jpg",
+      "canonical_key": "members/mao/official-photos/11th-single.webp"
+    },
+    {
+      "member": "mao",
+      "photo_id": "2nd-album",
+      "old_key": "photo/mao/2nd-album.jpg",
+      "canonical_key": "members/mao/official-photos/2nd-album.webp"
+    },
+    {
+      "member": "mao",
+      "photo_id": "9th-v1",
+      "old_key": "photo/mao/9th.jpg",
+      "canonical_key": "members/mao/official-photos/9th-single.webp"
+    },
+    {
+      "member": "mao",
+      "photo_id": "9th-v2",
+      "old_key": "photo/mao/9th-2.jpg",
+      "canonical_key": "members/mao/official-photos/9th-single-v2.webp"
+    },
+    {
+      "member": "nao",
+      "photo_id": "10th",
+      "old_key": "photo/nao/10th.webp",
+      "canonical_key": "members/nao/official-photos/10th-single.webp"
+    },
+    {
+      "member": "nao",
+      "photo_id": "11th",
+      "old_key": "photo/nao/11th.jpg",
+      "canonical_key": "members/nao/official-photos/11th-single.webp"
+    },
+    {
+      "member": "nao",
+      "photo_id": "2nd-album",
+      "old_key": "photo/nao/2nd-album.jpg",
+      "canonical_key": "members/nao/official-photos/2nd-album.webp"
+    },
+    {
+      "member": "nao",
+      "photo_id": "9th-v1",
+      "old_key": "photo/nao/9th.jpg",
+      "canonical_key": "members/nao/official-photos/9th-single.webp"
+    },
+    {
+      "member": "nao",
+      "photo_id": "9th-v2",
+      "old_key": "photo/nao/9th-2.jpg",
+      "canonical_key": "members/nao/official-photos/9th-single-v2.webp"
+    },
+    {
+      "member": "rino",
+      "photo_id": "10th",
+      "old_key": "photo/rino/10th.webp",
+      "canonical_key": "members/rino/official-photos/10th-single.webp"
+    },
+    {
+      "member": "rino",
+      "photo_id": "11th",
+      "old_key": "photo/rino/11th.jpg",
+      "canonical_key": "members/rino/official-photos/11th-single.webp"
+    },
+    {
+      "member": "rino",
+      "photo_id": "2nd-album",
+      "old_key": "photo/rino/2nd-album.jpg",
+      "canonical_key": "members/rino/official-photos/2nd-album.webp"
+    },
+    {
+      "member": "rino",
+      "photo_id": "9th-v1",
+      "old_key": "photo/rino/9th.jpg",
+      "canonical_key": "members/rino/official-photos/9th-single.webp"
+    },
+    {
+      "member": "rino",
+      "photo_id": "9th-v2",
+      "old_key": "photo/rino/9th-2.jpg",
+      "canonical_key": "members/rino/official-photos/9th-single-v2.webp"
+    },
+    {
+      "member": "satsuki",
+      "photo_id": "10th",
+      "old_key": "photo/satsuki/10th.webp",
+      "canonical_key": "members/satsuki/official-photos/10th-single.webp"
+    },
+    {
+      "member": "satsuki",
+      "photo_id": "11th",
+      "old_key": "photo/satsuki/11th.jpg",
+      "canonical_key": "members/satsuki/official-photos/11th-single.webp"
+    },
+    {
+      "member": "satsuki",
+      "photo_id": "2nd-album",
+      "old_key": "photo/satsuki/2nd-album.jpg",
+      "canonical_key": "members/satsuki/official-photos/2nd-album.webp"
+    },
+    {
+      "member": "satsuki",
+      "photo_id": "9th-v1",
+      "old_key": "photo/satsuki/9th.jpg",
+      "canonical_key": "members/satsuki/official-photos/9th-single.webp"
+    },
+    {
+      "member": "satsuki",
+      "photo_id": "9th-v2",
+      "old_key": "photo/satsuki/9th-2.jpg",
+      "canonical_key": "members/satsuki/official-photos/9th-single-v2.webp"
+    }
+  ],
+  "photo_additions": [
+    {
+      "member": "emma",
+      "id": "17th",
+      "path": "members/emma/official-photos/17th-single.jpg"
+    },
+    {
+      "member": "mao",
+      "id": "17th",
+      "path": "members/mao/official-photos/17th-single.jpg"
+    },
+    {
+      "member": "nao",
+      "id": "17th",
+      "path": "members/nao/official-photos/17th-single.jpg"
+    },
+    {
+      "member": "rino",
+      "id": "17th",
+      "path": "members/rino/official-photos/17th-single.jpg"
+    },
+    {
+      "member": "satsuki",
+      "id": "17th",
+      "path": "members/satsuki/official-photos/17th-single.jpg"
+    }
+  ],
+  "resolved_rows": 25,
+  "rows_before_and_after": 266
+}

@@ -5,16 +5,19 @@ export type SongData = CollectionEntry<"songs">["data"];
 
 /** Fail static route generation instead of emitting a broken canonical link. */
 export function assertSongReferences(
-  releases: readonly CollectionEntry<"releases">[],
-  songs: readonly CollectionEntry<"songs">[],
+  releases: readonly Pick<CollectionEntry<"releases">, "id" | "data">[],
+  songs: readonly Pick<CollectionEntry<"songs">, "id" | "data">[],
 ): void {
-  const songIds = new Set(songs.map(({ id }) => id));
+  const versionIds = new Map(songs.map(({ id, data }) => [id, new Set(data.versions?.map((version) => version.id) ?? [])]));
   for (const release of releases) {
     for (const edition of release.data.editions) {
       for (const [index, disc] of edition.audioDiscs.entries()) {
         for (const track of disc.tracks) {
-          if (track.song && !songIds.has(track.song)) {
-            throw new Error(`Unknown Song "${track.song}" in Release "${release.id}", Edition "${edition.id}", disc ${index + 1}, track ${track.number}`);
+          const at = `Release "${release.id}", Edition "${edition.id}", disc ${index + 1}, track ${track.number}`;
+          if (track.song && !versionIds.has(track.song)) throw new Error(`Unknown Song "${track.song}" in ${at}`);
+          // Only declared Versions are addressable; the implicit one is reached by omitting `version`.
+          if (track.song && track.version && !versionIds.get(track.song)!.has(track.version)) {
+            throw new Error(`Unknown Version "${track.version}" of Song "${track.song}" in ${at}`);
           }
         }
       }
@@ -22,11 +25,45 @@ export function assertSongReferences(
   }
 }
 
-/** Filtering at Release level includes each work once, regardless of editions. */
-export function releasesForSong(releases: readonly CollectionEntry<"releases">[], songId: string) {
-  return releases.filter(({ data }) => data.editions.some((edition) =>
-    edition.audioDiscs.some((disc) => disc.tracks.some((track) => track.song === songId)),
-  )).sort((a, b) => a.data.releaseDate.localeCompare(b.data.releaseDate));
+/** Fail the build when a Version credits a Member ID that does not exist. */
+export function assertSongPerformerReferences(
+  songs: readonly Pick<CollectionEntry<"songs">, "id" | "data">[],
+  members: readonly Pick<CollectionEntry<"members">, "id">[],
+): void {
+  const memberIds = new Set(members.map(({ id }) => id));
+  const errors = songs.flatMap(({ id, data }) => (data.versions ?? []).flatMap((version) => (version.performers ?? [])
+    .filter((performer) => performer.type === "member" && performer.ref && !memberIds.has(performer.ref))
+    .map((performer) => `${id}/${version.id}: unknown Member "${performer.ref}"`)));
+  if (errors.length) throw new Error(`Invalid Song performer references:\n${errors.join("\n")}`);
+}
+
+type ReleaseEntry = Pick<CollectionEntry<"releases">, "id" | "data">;
+
+const compareText = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
+const releaseTypeOrder = { single: 0, album: 1 } as const;
+
+/**
+ * The Releases (Singles and Albums) that contain a Song, each exactly once.
+ * Only tracks whose `song` equals the Song ID count, on any Edition or disc;
+ * titles are never matched. Order: release date ascending; same date by
+ * Single before Album, then release number, then Release ID, so the result
+ * never depends on collection order.
+ */
+export function releasesForSong<T extends ReleaseEntry>(releases: readonly T[], songId: string): T[] {
+  const matches = new Map<string, T>();
+  for (const release of releases) {
+    if (matches.has(release.id)) continue;
+    const containsSong = release.data.editions.some((edition) =>
+      edition.audioDiscs.some((disc) => disc.tracks.some((track) => track.song === songId)),
+    );
+    if (containsSong) matches.set(release.id, release);
+  }
+  return [...matches.values()].sort((a, b) =>
+    compareText(a.data.releaseDate, b.data.releaseDate)
+    || releaseTypeOrder[a.data.releaseType] - releaseTypeOrder[b.data.releaseType]
+    || a.data.releaseNumber - b.data.releaseNumber
+    || compareText(a.id, b.id),
+  );
 }
 
 type LiveEventEntry = Pick<CollectionEntry<"liveEvents">, "id" | "data">;
@@ -60,8 +97,6 @@ export interface SongLiveYearGroup {
   appearances: SongLiveAppearance[];
   lives: SongLiveEventGroup[];
 }
-
-const compareText = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
 
 /**
  * Derive a Song's Live history from Setlists. Only entries whose `song` equals

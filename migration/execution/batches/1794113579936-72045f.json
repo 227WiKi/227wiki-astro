@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/misaki/16th.webp",
+      "new_key": "members/misaki/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:48.870Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f4895778d4f494f5b14b29785248e76d122f29fe7f52f899cef21b08acf778e3",
+      "target_sha256": "f4895778d4f494f5b14b29785248e76d122f29fe7f52f899cef21b08acf778e3",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 98908,
+      "source_metadata": {
+        "key": "photo/misaki/16th.webp",
+        "etag": "1821429078dca7c4bb2765dc58edf318",
+        "last_modified": "2026-08-11T14:57:10.049Z",
+        "size": 98908,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/misaki/official-photos/singles/16th-single/16th.webp",
+        "etag": "1821429078dca7c4bb2765dc58edf318",
+        "last_modified": "2026-11-08T04:52:50.970Z",
+        "size": 98908,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:52.188Z"
+    },
+    {
+      "old_key": "photo/mizuha/2nd.webp",
+      "new_key": "members/mizuha/official-photos/singles/2nd-single/2nd.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:48.870Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7dee949f4dbae9fdd1aa09fc02c9aa9934e2ec71515b73ca3c1060b01929d714",
+      "target_sha256": "7dee949f4dbae9fdd1aa09fc02c9aa9934e2ec71515b73ca3c1060b01929d714",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 63302,
+      "source_metadata": {
+        "key": "photo/mizuha/2nd.webp",
+        "etag": "6c31824d22904e0041e64e2f61e1a20b",
+        "last_modified": "2026-08-11T14:57:10.878Z",
+        "size": 63302,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/2nd-single/2nd.webp",
+        "etag": "6c31824d22904e0041e64e2f61e1a20b",
+        "last_modified": "2026-11-08T04:52:51.017Z",
+        "size": 63302,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:52.276Z"
+    },
+    {
+      "old_key": "photo/misaki/debut.webp",
+      "new_key": "members/misaki/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:48.870Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c1f0d4c92fd530b2fd65ad04d39bc210c3f7badd338a1be1e43b489f06e9cc3a",
+      "target_sha256": "c1f0d4c92fd530b2fd65ad04d39bc210c3f7badd338a1be1e43b489f06e9cc3a",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 87756,
+      "source_metadata": {
+        "key": "photo/misaki/debut.webp",
+        "etag": "9aa4eed2bdcd1459b7e87c2085a075b2",
+        "last_modified": "2026-08-11T14:57:09.211Z",
+        "size": 87756,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/misaki/official-photos/other/debut.webp",
+        "etag": "9aa4eed2bdcd1459b7e87c2085a075b2",
+        "last_modified": "2026-11-08T04:52:51.430Z",
+        "size": 87756,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:52.635Z"
+    },
+    {
+      "old_key": "photo/mizuha/1st.jpg",
+      "new_key": "members/mizuha/official-photos/singles/1st-single/1st.jpg",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:48.870Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "19690f86614bb723b79ed8bb7baf0a1ac7d1891a92d44c7f64673b85214d8da3",
+      "target_sha256": "19690f86614bb723b79ed8bb7baf0a1ac7d1891a92d44c7f64673b85214d8da3",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 81467,
+      "source_metadata": {
+        "key": "photo/mizuha/1st.jpg",
+        "etag": "e0245de1f4f96c0b9dec738044206191",
+        "last_modified": "2026-08-11T14:57:09.257Z",
+        "size": 81467,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/1st-single/1st.jpg",
+        "etag": "e0245de1f4f96c0b9dec738044206191",
+        "last_modified": "2026-11-08T04:52:51.481Z",
+        "size": 81467,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:52.827Z"
+    },
+    {
+      "old_key": "photo/mizuha/4th.webp",
+      "new_key": "members/mizuha/official-photos/singles/4th-single/4th.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:52.276Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "06172ebdcefe3e78fe0f757be85a3e7e2c84b2f61ab644e1a1fc7590b0e31647",
+      "target_sha256": "06172ebdcefe3e78fe0f757be85a3e7e2c84b2f61ab644e1a1fc7590b0e31647",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 61566,
+      "source_metadata": {
+        "key": "photo/mizuha/4th.webp",
+        "etag": "02d76d4736d798a060a3c128375d4b11",
+        "last_modified": "2026-08-11T14:57:10.836Z",
+        "size": 61566,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/4th-single/4th.webp",
+        "etag": "02d76d4736d798a060a3c128375d4b11",
+        "last_modified": "2026-11-08T04:52:54.367Z",
+        "size": 61566,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:55.632Z"
+    },
+    {
+      "old_key": "photo/mizuha/3rd.webp",
+      "new_key": "members/mizuha/official-photos/singles/3rd-single/3rd.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:52.188Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "dd3593e98aa5a28c82f770dfdd48b13949d7ad3e834b2699cb3f1dfb8a55cc5a",
+      "target_sha256": "dd3593e98aa5a28c82f770dfdd48b13949d7ad3e834b2699cb3f1dfb8a55cc5a",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 77154,
+      "source_metadata": {
+        "key": "photo/mizuha/3rd.webp",
+        "etag": "6778d89cf53b4f1e632768268ae0bd91",
+        "last_modified": "2026-08-11T14:57:09.483Z",
+        "size": 77154,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/3rd-single/3rd.webp",
+        "etag": "6778d89cf53b4f1e632768268ae0bd91",
+        "last_modified": "2026-11-08T04:52:54.612Z",
+        "size": 77154,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:55.877Z"
+    },
+    {
+      "old_key": "photo/mizuha/5th.webp",
+      "new_key": "members/mizuha/official-photos/singles/5th-single/5th.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:52.635Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7246798e99da2ecbdd7b9f1f9705fa9fe2a2e66c50052d16171d4819dc659dfa",
+      "target_sha256": "7246798e99da2ecbdd7b9f1f9705fa9fe2a2e66c50052d16171d4819dc659dfa",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 137594,
+      "source_metadata": {
+        "key": "photo/mizuha/5th.webp",
+        "etag": "44dd46f2aa6bbcfccafab210a4b9dabe",
+        "last_modified": "2026-08-11T14:57:09.342Z",
+        "size": 137594,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/5th-single/5th.webp",
+        "etag": "44dd46f2aa6bbcfccafab210a4b9dabe",
+        "last_modified": "2026-11-08T04:52:54.834Z",
+        "size": 137594,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:56.015Z"
+    },
+    {
+      "old_key": "photo/mizuha/6th.webp",
+      "new_key": "members/mizuha/official-photos/singles/6th-single/6th.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:52.827Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "17d9473d4483f61616d51bf61221d07e86a144e8297f0617857a972b1fd40e34",
+      "target_sha256": "17d9473d4483f61616d51bf61221d07e86a144e8297f0617857a972b1fd40e34",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 75962,
+      "source_metadata": {
+        "key": "photo/mizuha/6th.webp",
+        "etag": "81ec6cd5b43063839aff9d33121952cf",
+        "last_modified": "2026-08-11T14:57:10.579Z",
+        "size": 75962,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/6th-single/6th.webp",
+        "etag": "81ec6cd5b43063839aff9d33121952cf",
+        "last_modified": "2026-11-08T04:52:55.095Z",
+        "size": 75962,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:56.346Z"
+    },
+    {
+      "old_key": "photo/mizuha/8th.webp",
+      "new_key": "members/mizuha/official-photos/singles/8th-single/8th.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:55.877Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "b55cdef6ff410538aaac7d85fc56298bcea44c1aff6e22d29db43ba13434f212",
+      "target_sha256": "b55cdef6ff410538aaac7d85fc56298bcea44c1aff6e22d29db43ba13434f212",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 63634,
+      "source_metadata": {
+        "key": "photo/mizuha/8th.webp",
+        "etag": "84f5fe091be195ec6c6499dc6a6a9c31",
+        "last_modified": "2026-08-11T14:57:12.267Z",
+        "size": 63634,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/8th-single/8th.webp",
+        "etag": "84f5fe091be195ec6c6499dc6a6a9c31",
+        "last_modified": "2026-11-08T04:52:58.159Z",
+        "size": 63634,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:59.480Z"
+    },
+    {
+      "old_key": "photo/mizuha/7th.webp",
+      "new_key": "members/mizuha/official-photos/singles/7th-single/7th.webp",
+      "bucket": "227wiki",
+      "batch": "B10",
+      "started_at": "2026-11-08T04:52:55.632Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8f46e6ec280314eb0444241b1aabc86fba788e42f63eed4c5deedd8e947a2d82",
+      "target_sha256": "8f46e6ec280314eb0444241b1aabc86fba788e42f63eed4c5deedd8e947a2d82",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 99092,
+      "source_metadata": {
+        "key": "photo/mizuha/7th.webp",
+        "etag": "5f16e66d51a4b643fd183988844ed987",
+        "last_modified": "2026-08-11T14:57:10.155Z",
+        "size": 99092,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mizuha/official-photos/singles/7th-single/7th.webp",
+        "etag": "5f16e66d51a4b643fd183988844ed987",
+        "last_modified": "2026-11-08T04:52:58.330Z",
+        "size": 99092,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:59.564Z"
+    }
+  ]
+}

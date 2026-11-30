@@ -20,15 +20,15 @@ birthplace: "冲绳县"
 heightCm: 149.2
 bloodType: B
 
-avatar: photo/avatar/16th/iko.jpg
+avatar: members/iko/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "photo/iko/16th.webp"
+    path: "members/iko/official-photos/16th-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/iko/debut.webp"
+    path: "members/iko/official-photos/debut.webp"
 
 socials:
   - platform: x

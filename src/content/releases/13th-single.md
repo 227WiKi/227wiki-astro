@@ -6,12 +6,12 @@ releaseNumber: 13
 releaseDate: "2024-10-30"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/13th-1.jpg
+cover: music/singles/13th-single-cover.jpg
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-12985〜12988
-    cover: photo/songs/single/13th-1.jpg
+    cover: music/singles/13th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-12989〜12992
-    cover: photo/songs/single/13th-2.jpg
+    cover: music/singles/13th-single-limited-b-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: limited-c
     name: 完全生産限定盤C
     catalogNumber: SRCL-12993〜12996
-    cover: photo/songs/single/13th-3.jpg
+    cover: music/singles/13th-single-limited-c-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -98,7 +98,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-12997
-    cover: photo/songs/single/13th-4.jpg
+    cover: music/singles/13th-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -123,7 +123,7 @@ editions:
   - id: atri
     name: 期間生産限定盤 (ATRI盤)
     catalogNumber: SRCL-12998〜12999
-    cover: photo/songs/single/13th-1.jpg
+    cover: music/singles/13th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

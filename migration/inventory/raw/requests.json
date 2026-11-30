@@ -1,0 +1,178 @@
+{
+  "transport": "Cloudflare plugin GET captures, validated offline replay",
+  "method": "GET",
+  "requests": [
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000
+      },
+      "page": 1
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZsdW5hJTJGbW9iMjk2Y0JDLmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5ZWYxYTUwNDI1ZTcxZDMyYzFlZjNhNzIwOSUyMiU3RA=="
+      },
+      "page": 2
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZtYW8lMkZtb2JLd1NYVHQuanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTllYjYyNmMxMGQzMmZhZDE2ODcwMzZiNWY4JTIyJTdE"
+      },
+      "page": 3
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZtb2UlMkY1MDFhOTMwMDVkYTQxOGJmZmM0OGY2OGM1ODNjYi0wMS5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWU3YzU2NWU2MTAxZTNjY2E1NzYxYmEyNDklMjIlN0Q="
+      },
+      "page": 4
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZuYW8lMkZtb2JnekRtTlguanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTllNDExZTcxMzk5NGYzYTA2MWQyYWVlNGQ5JTIyJTdE"
+      },
+      "page": 5
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZzYXRzdWtpJTJGbW9iblZjZGx4LmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5ZTA3Y2M0MDMxMDA3YTkwZTQxNTJjODBlMSUyMiU3RA=="
+      },
+      "page": 6
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmFzYW9rYV9tYW9fXyUyRjIwMjMtMDEtMDVfMTItMzMtMjdfVVRDXzEuanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTljZGFmNjI3OGU5Y2IxNTg2MWVkNDdkNWNiJTIyJTdE"
+      },
+      "page": 7
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmN1cmVfcmlub2NoaSUyRjIwMjMtMDItMjNfMTItNTYtMDlfVVRDLnR4dCUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5YzliMGRmNWVlOWQ2OWMyZWU0NDVkNGE1MCUyMiU3RA=="
+      },
+      "page": 8
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmthd2FzZV91dGElMkYyMDIxLTA1LTA2XzA5LTExLTI0X1VUQy50eHQlMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWQzY2E1ODMxMTU2MTZkOWEwZDI0ODQxZTclMjIlN0Q="
+      },
+      "page": 9
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRnNhbGx5YW1ha2klMkYyMDE4LTA5LTA4XzAxLTE1LTEzX1VUQy5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWM1YzcyMTE5MjMxMjY5MmViZTcyNWMxYjklMjIlN0Q="
+      },
+      "page": 10
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkYlNDBvdG9fYW1heWEyMjclMkZvdG9fYW1heWEyMjctMTUzNzU2MDAxMTcyMzEyNDczNi0yMDIyMDYxN18wNjE3MjctaW1nMS5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOTk0Nzc2ZjJlNGIxYzM5ZWI3YmFiNzU5ODElMjIlN0Q="
+      },
+      "page": 11
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkZtaW5hX2tpeW9pMjI3JTJGbWluYV9raXlvaTIyNy0xNTI1OTczOTc2NDY3Mzc0MDgwLTIwMjIwNTE1LTAxLmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5YTRjNGFjNmU3MzlmOTNhNTBlMzljYWFlMyUyMiU3RA=="
+      },
+      "page": 12
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkZtb2VwaXlvXzIyNyUyRm1vZXBpeW9fMjI3XzExMTE0NTI0NjU5MjMxMjUyNTBfcGhvdG9fMV8yMDE5MDMyOC5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOTljY2Y1NDQ1ZDZiNTI2YzA4YzY4ZTA4NDclMjIlN0Q="
+      },
+      "page": 13
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIycGhvdG8lMkZyZWluYSUyRjd0aC53ZWJwJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZWFjMmI3N2M3MjAwMDA0NjdhMjExNjk5ZjEzJTIyJTdE"
+      },
+      "page": 14
+    },
+    {
+      "bucket": "227wiki",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "start_after": "video/freetalk/uta.mp4"
+      },
+      "page": "end-probe"
+    },
+    {
+      "bucket": "227wiki-res",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000
+      },
+      "page": 1
+    },
+    {
+      "bucket": "227wiki-res",
+      "method": "GET",
+      "endpoint": "objects",
+      "query": {
+        "per_page": 1000,
+        "start_after": "video/freetalk/uta.mp4"
+      },
+      "page": "end-probe"
+    }
+  ],
+  "domain_reads": [
+    "227wiki",
+    "227wiki-res"
+  ]
+}

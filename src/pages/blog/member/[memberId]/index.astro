@@ -1,0 +1,84 @@
+---
+import { getCollection } from "astro:content";
+import BlogEmptyState from "@/components/blog/BlogEmptyState.astro";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogMemberHeader from "@/components/blog/BlogMemberHeader.astro";
+import BlogPagination from "@/components/blog/BlogPagination.astro";
+import BlogPostGrid from "@/components/blog/BlogPostGrid.astro";
+import { resourceUrl } from "@/lib/assets";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+export async function getStaticPaths() {
+  const blog = await getBlogService();
+  return blog.knownMemberIds().map((memberId) => ({
+    params: { memberId },
+  }));
+}
+
+const memberId = Astro.params.memberId;
+if (!memberId) {
+  throw new Error("Missing memberId parameter");
+}
+
+const [blog, memberEntries] = await Promise.all([
+  getBlogService(),
+  getCollection("members"),
+]);
+
+const memberEntry = memberEntries.find((entry) => entry.id === memberId);
+const memberName = memberEntry?.data.nameJa ?? memberId;
+const nameZh = memberEntry?.data.nameZh;
+const memberStatus = memberEntry?.data.status;
+const photoPath = memberEntry?.data.avatar ?? memberEntry?.data.officialPhotos[0]?.path;
+const photoUrl = photoPath ? resourceUrl(photoPath) : undefined;
+
+const pageData = blog.memberPage(memberId, 1);
+const posts = pageData?.posts ?? [];
+const totalPosts = pageData?.totalPosts ?? 0;
+const totalPages = pageData?.totalPages ?? 0;
+---
+
+<BlogLayout
+  title={`${memberName} 博客 - Blog`}
+  description={`浏览 ${memberName} 的 22/7 官方博客文章。`}
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: "成员", href: blogUrls.members() },
+    { label: memberName, href: blogUrls.member(memberId) },
+  ]}
+  activeNav="members"
+  urls={blogUrls}
+>
+  <BlogMemberHeader
+    slot="header"
+    memberName={memberName}
+    nameZh={nameZh}
+    memberStatus={memberStatus}
+    photoUrl={photoUrl}
+    totalPosts={totalPosts}
+    memberProfileHref={`/member/${memberId}/`}
+  />
+
+  {posts.length > 0 ? (
+    <div class="flex min-w-0 flex-col gap-6">
+      <BlogPostGrid posts={posts} urls={blogUrls} headingLevel="h2" />
+      <BlogPagination
+        currentPage={pageData?.currentPage ?? null}
+        totalPages={totalPages}
+        hrefForPage={(page) => blogUrls.member(memberId, page)}
+        label={`${memberName} 博客分页`}
+      />
+    </div>
+  ) : (
+    <BlogEmptyState
+      title="暂无公开博客文章"
+      message={`目前没有收录 ${memberName} 的公开博客文章。`}
+      actions={[
+        { label: "返回成员列表", href: blogUrls.members(), variant: "outline" },
+        { label: "浏览全部博文", href: blogUrls.home(), variant: "ghost" },
+      ]}
+      urls={blogUrls}
+    />
+  )}
+</BlogLayout>

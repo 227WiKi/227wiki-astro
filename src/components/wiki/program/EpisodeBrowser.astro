@@ -1,0 +1,230 @@
+---
+import type { EpisodeFilter, ProgramEpisodeKey } from "@/lib/program-episodes";
+import { segmentedControlItemVariants, segmentedControlRootClassName } from "@/lib/segmented-control";
+import { buttonVariants } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import EpisodeSelect from "./EpisodeSelect";
+import { cn } from "@/lib/utils";
+
+interface Props {
+  base: string;
+  parentHref: string;
+  parentLabel?: string;
+  keys: ProgramEpisodeKey[];
+  filters: EpisodeFilter[];
+  groupFilter?: string;
+  placeholder?: string;
+  unit?: string;
+  noun?: string;
+  keepGroupHeadings?: boolean;
+}
+const {
+  base, parentHref, parentLabel = "返回节目介绍", keys, filters, groupFilter,
+  placeholder = "搜索集数、标题或日期", unit = "集", noun = "剧集",
+  keepGroupHeadings = false,
+} = Astro.props;
+const json = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c");
+const segmentClass = cn(segmentedControlItemVariants({ size: "default" }), "z-10 min-w-0 has-checked:text-foreground has-focus-visible:outline-ring whitespace-normal [overflow-wrap:anywhere] text-center");
+const group = filters.filter(({ name }) => name === groupFilter);
+const remaining = filters.filter(({ name }) => name !== groupFilter);
+---
+<program-episode-browser class="flex min-w-0 flex-col gap-6" data-base={base} data-group-filter={groupFilter} data-unit={unit} data-keep-headings={keepGroupHeadings ? "" : undefined}>
+  <script is:inline type="application/json" data-episode-keys set:html={json(keys)} />
+  <script is:inline type="application/json" data-episode-filters set:html={json(filters)} />
+  {keys.length > 0 && <form role="search" aria-label={`搜索${noun}`} class="flex min-w-0 flex-col gap-4" hidden>
+    {[...group, null, ...remaining].map((filter) => filter === null ? <div class="flex min-w-0 items-center gap-2">
+      <label class="sr-only" for="episode-query">{placeholder}</label>
+      <Input nativeInput id="episode-query" name="q" type="search" autoComplete="off" placeholder={placeholder} className="max-w-md" />
+      <button type="button" data-clear-query class={buttonVariants({ variant: "ghost", size: "sm" })} hidden>清除</button>
+    </div> : filter.control === "select" ? <div class="flex min-w-0 flex-wrap items-center gap-2">
+      <label id={`episode-${filter.name}-label`} for={`episode-${filter.name}`} class="text-sm font-medium">{filter.label}</label>
+      <div data-episode-select data-name={filter.name} class="min-w-0 max-w-full">
+        <EpisodeSelect client:load id={`episode-${filter.name}`} labelId={`episode-${filter.name}-label`} name={filter.name} options={filter.options} defaultValue={filter.defaultValue ?? "all"} />
+      </div>
+    </div> : <fieldset class="min-w-0"><legend class="mb-2 text-sm font-medium">{filter.label}</legend>
+      <div data-episode-switcher class={cn(segmentedControlRootClassName, "max-w-full flex-wrap p-1", filter.name === groupFilter ? "justify-start gap-1" : "gap-1")}>
+        <span data-episode-indicator aria-hidden="true" class="pointer-events-none absolute left-0 top-0 rounded-md bg-background shadow-sm/5 transition-none dark:bg-input"></span>
+        {filter.options.map(({ value, label }) => <label class={segmentClass}><input class="sr-only" type="radio" name={filter.name} value={value} checked={value === (filter.defaultValue ?? "all")} />{label}</label>)}
+      </div>
+    </fieldset>)}
+    <div class="flex flex-wrap items-center gap-2">
+      <p data-count role="status" class="text-sm text-muted-foreground">共 {keys.length} {unit}</p>
+      <button type="button" data-reset class={buttonVariants({ variant: "ghost", size: "sm" })} hidden>清除搜索和筛选</button>
+    </div>
+  </form>}
+  <p data-missing role="status" class="flex flex-wrap items-center gap-3" hidden>未找到对应{noun}。<a class={buttonVariants({ variant: "outline" })} href={base}>浏览全部{noun}</a></p>
+  <slot />
+  <p data-empty hidden>没有符合条件的{noun}。<button type="button" data-reset class={buttonVariants({ variant: "link", size: "sm" })}>清除搜索和筛选</button></p>
+  {keys.length === 0
+    ? <p>暂无{noun}资料。<a href={parentHref}>{parentLabel}</a></p>
+    : <noscript><p>全部{noun}均在本页，可使用浏览器查找功能浏览。</p></noscript>}
+</program-episode-browser>
+
+<script>
+  import { defaultEpisodeState, episodeStateQuery, matchesProgramEpisode, readEpisodeState, revealProgramEpisode, type EpisodeFilter, type ProgramEpisodeState, type ProgramEpisodeKey } from "@/lib/program-episodes";
+  class ProgramEpisodeBrowser extends HTMLElement {
+    private controller?: AbortController;
+    connectedCallback() {
+      const form = this.querySelector("form");
+      if (this.controller || !form) return;
+      this.controller = new AbortController();
+      const { signal } = this.controller;
+      const keys: ProgramEpisodeKey[] = JSON.parse(this.querySelector("[data-episode-keys]")!.textContent!);
+      const filters: EpisodeFilter[] = JSON.parse(this.querySelector("[data-episode-filters]")!.textContent!);
+      const defaults = defaultEpisodeState(filters);
+      const groupFilter = this.dataset.groupFilter;
+      const unit = this.dataset.unit;
+      const query = form.querySelector<HTMLInputElement>("input[name=q]")!;
+      const fields = [...form.querySelectorAll<HTMLInputElement>("input[type=radio]")];
+      const selects = [...form.querySelectorAll<HTMLElement>("[data-episode-select]")];
+      const switchers = [...form.querySelectorAll<HTMLElement>("[data-episode-switcher]")];
+      const animations = new Map<HTMLElement, Animation>();
+      const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+      const motion = getComputedStyle(this);
+      const positionIndicators = (animate = false) => {
+        for (const switcher of switchers) {
+          const indicator = switcher.querySelector<HTMLElement>("[data-episode-indicator]")!;
+          const selected = switcher.querySelector<HTMLInputElement>("input:checked")?.parentElement;
+          if (!selected || !switcher.getClientRects().length) continue;
+          // Start from the visible position, including a still-running transition.
+          const previous = indicator.getBoundingClientRect();
+          const target = selected.getBoundingClientRect();
+          const root = switcher.getBoundingClientRect();
+          animations.get(indicator)?.cancel();
+          const transform = `translate(${target.left - root.left}px, ${target.top - root.top}px)`;
+          indicator.style.transform = transform;
+          indicator.style.width = `${target.width}px`;
+          indicator.style.height = `${target.height}px`;
+          if (animate && previous.width && !reducedMotion.matches &&
+            (previous.left !== target.left || previous.top !== target.top || previous.width !== target.width || previous.height !== target.height)) {
+            animations.set(indicator, indicator.animate([
+              { transform: `translate(${previous.left - root.left}px, ${previous.top - root.top}px)`, width: `${previous.width}px`, height: `${previous.height}px` },
+              { transform, width: `${target.width}px`, height: `${target.height}px` },
+            ], {
+              duration: parseFloat(motion.getPropertyValue("--duration-normal")),
+              easing: motion.getPropertyValue("--ease-out-subtle").trim(),
+            }));
+          }
+        }
+      };
+      const resizeObserver = new ResizeObserver(() => positionIndicators());
+      for (const switcher of switchers) {
+        resizeObserver.observe(switcher);
+        switcher.querySelectorAll("label").forEach((label) => resizeObserver.observe(label));
+      }
+      reducedMotion.addEventListener("change", () => positionIndicators(), { signal });
+      signal.addEventListener("abort", () => {
+        resizeObserver.disconnect();
+        for (const animation of animations.values()) animation.cancel();
+      }, { once: true });
+      const cards = new Map([...this.querySelectorAll<HTMLElement>("[data-episode-id]")].map((card) => [card.dataset.episodeId!, card]));
+      const list = this.querySelector<HTMLElement>("[data-episode-list]")!;
+      const groups = [...list.querySelectorAll<HTMLElement>("[data-episode-group]")].map((element) => ({
+        element,
+        heading: element.querySelector<HTMLElement>("[data-episode-group-heading]"),
+        cards: [...element.querySelectorAll<HTMLElement>("[data-episode-id]")],
+      }));
+      const count = this.querySelector<HTMLElement>("[data-count]")!;
+      const empty = this.querySelector<HTMLElement>("[data-empty]")!;
+      const missing = this.querySelector<HTMLElement>("[data-missing]")!;
+      const clearQuery = this.querySelector<HTMLButtonElement>("[data-clear-query]")!;
+      const reset = form.querySelector<HTMLButtonElement>("[data-reset]")!;
+      let state = defaults;
+      let scrollFrame = 0;
+      const writeURL = (mode: "push" | "replace", hash = "") => {
+        const url = `${this.dataset.base}${episodeStateQuery(state, filters)}${hash}`;
+        if (url !== `${location.pathname}${location.search}${location.hash}`) history[mode === "push" ? "pushState" : "replaceState"](history.state, "", url);
+      };
+      const render = (animate = false) => {
+        let shown = 0;
+        for (const key of keys) {
+          const card = cards.get(key.id)!;
+          card.hidden = !matchesProgramEpisode(key, state);
+          if (!card.hidden) shown++;
+        }
+        for (const group of groups) {
+          group.element.hidden = group.cards.every((card) => card.hidden);
+          if (group.heading && !this.hasAttribute("data-keep-headings")) {
+            group.heading.hidden = Boolean(groupFilter && state.filters[groupFilter] !== "all");
+          }
+        }
+        query.value = state.query;
+        for (const field of fields) field.checked = field.value === state.filters[field.name];
+        for (const select of selects) {
+          const value = state.filters[select.dataset.name!];
+          if (select.dataset.value === value) continue;
+          select.dataset.value = value;
+          select.dispatchEvent(new CustomEvent("episode-select:set", { detail: value }));
+        }
+        count.textContent = shown === keys.length ? `共 ${keys.length} ${unit}` : `显示 ${shown} ${unit}，共 ${keys.length} ${unit}`;
+        list.hidden = shown === 0;
+        empty.hidden = shown > 0 || keys.length === 0;
+        clearQuery.hidden = state.query === "";
+        reset.hidden = !state.query && filters.every(({ name }) => state.filters[name] === defaults.filters[name]);
+        positionIndicators(animate);
+      };
+      const sync = () => {
+        if (location.pathname !== this.dataset.base) return;
+        cancelAnimationFrame(scrollFrame);
+        const revealed = revealProgramEpisode(readEpisodeState(new URLSearchParams(location.search), filters), location.hash, keys, filters, groupFilter);
+        state = revealed.state;
+        const section = groups.find(({ element }) => element.id && location.hash === `#${element.id}`);
+        render();
+        if (section?.element.hidden && section.cards[0]) {
+          const first = section.cards[0];
+          const sectionState = revealProgramEpisode({ ...state, query: "" }, `#${first.id}`, keys, filters, groupFilter).state;
+          const withQuery = { ...sectionState, query: state.query };
+          const ids = new Set(section.cards.map((card) => card.dataset.episodeId));
+          state = keys.some((key) => ids.has(key.id) && matchesProgramEpisode(key, withQuery)) ? withQuery : sectionState;
+          render();
+        }
+        missing.hidden = !location.hash.startsWith("#episode-") || Boolean(revealed.target);
+        writeURL("replace", location.hash);
+        const target = revealed.target ? cards.get(revealed.target) : section?.element;
+        if (target) {
+          scrollFrame = requestAnimationFrame(() => { target.scrollIntoView({ block: "start", behavior: "instant" }); target.focus({ preventScroll: true }); });
+        }
+      };
+      const update = (next: Partial<ProgramEpisodeState>, mode: "push" | "replace") => {
+        cancelAnimationFrame(scrollFrame);
+        state = { ...state, ...next };
+        missing.hidden = true;
+        render(true);
+        // Manual browsing clears the old anchor so refresh never silently undoes a filter.
+        writeURL(mode);
+      };
+      form.addEventListener("submit", (event) => event.preventDefault(), { signal });
+      query.addEventListener("input", () => update({ query: query.value }, "replace"), { signal });
+      form.addEventListener("change", (event) => {
+        const field = event.target;
+        if (!(field instanceof HTMLInputElement) || !filters.some(({ name }) => name === field.name)) return;
+        update({ filters: { ...state.filters, [field.name]: field.value } }, "push");
+      }, { signal });
+      form.addEventListener("episode-select:change", (event) => {
+        const { name, value } = (event as CustomEvent<{ name: string; value: string }>).detail;
+        const select = selects.find((element) => element.dataset.name === name);
+        if (!select || !filters.some((filter) => filter.name === name)) return;
+        select.dataset.value = value;
+        update({ filters: { ...state.filters, [name]: value } }, "push");
+      }, { signal });
+      clearQuery.addEventListener("click", () => { update({ query: "" }, "replace"); query.focus(); }, { signal });
+      for (const button of this.querySelectorAll("[data-reset]")) button.addEventListener("click", () => { update(defaults, "push"); query.focus(); }, { signal });
+      window.addEventListener("popstate", sync, { signal });
+      window.addEventListener("hashchange", sync, { signal });
+      // ClientRouter connects this element before committing the destination URL.
+      document.addEventListener("astro:after-swap", sync, { signal });
+      signal.addEventListener("abort", () => cancelAnimationFrame(scrollFrame), { once: true });
+      render();
+      sync();
+      form.hidden = false;
+      positionIndicators();
+    }
+    disconnectedCallback() { this.controller?.abort(); this.controller = undefined; }
+  }
+  if (!customElements.get("program-episode-browser")) customElements.define("program-episode-browser", ProgramEpisodeBrowser);
+</script>
+
+<style>
+  program-episode-browser [hidden], program-episode-browser :global([hidden]) { display: none; }
+  program-episode-browser :global(.episode-grid) { align-items: stretch; }
+</style>

@@ -1,0 +1,15 @@
+---
+import type { EpisodeListingEntry, ProgramEntry, SeasonEntry } from "@/lib/tv";
+import SeasonCard from "./SeasonCard.astro";
+
+interface Props { seasons: SeasonEntry[]; episodes: EpisodeListingEntry[]; status: ProgramEntry["data"]["status"]; }
+const { seasons, episodes, status } = Astro.props;
+const counts = new Map<string, number>();
+for (const { data } of episodes) {
+  if (data.season) counts.set(data.season, (counts.get(data.season) ?? 0) + 1);
+}
+---
+
+<div data-season-list class="grid min-w-0 items-stretch gap-3 md:grid-cols-2">
+  {seasons.map((season) => <SeasonCard season={season} episodeCount={counts.get(season.id) ?? 0} programStatus={status} />)}
+</div>

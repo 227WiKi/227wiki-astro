@@ -1,4 +1,15 @@
 ---
-import SectionLanding from "@/components/wiki/common/SectionLanding.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import { RadioProgramCard } from "@/components/wiki/radio/RadioProgramCard";
+import { sectionPages } from "@/config/site";
+import { loadRadioContent } from "@/lib/radio-content";
+const { programs, members } = await loadRadioContent();
+programs.sort((a, b) => a.data.startDate.localeCompare(b.data.startDate) || a.id.localeCompare(b.id));
 ---
-<SectionLanding sectionKey="radio" />
+<BaseLayout title="Radio" description={sectionPages.radio.description} wide>
+  <div class="flex min-w-0 flex-col gap-8"><Breadcrumbs items={[{ label: "Radio", href: "/radio/" }]} /><PageHeader title="Radio" />
+    {programs.length ? <div class="grid min-w-0 auto-rows-fr items-stretch gap-4 xl:grid-cols-2">{programs.map((program) => <RadioProgramCard program={program} members={members} />)}</div> : <p>暂无节目资料。<a href="/">返回首页</a></p>}
+  </div>
+</BaseLayout>

@@ -1,0 +1,26 @@
+---
+import { ChevronRight } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+import { radioPeriodStatus, type RadioProgramEntry, type RadioMember } from "@/lib/radio";
+import RadioPeople from "./RadioPeople.astro";
+interface Props { program: RadioProgramEntry; members: RadioMember[]; }
+const { program: { data }, members } = Astro.props;
+const folded = data.hosts.length > 2 || data.hosts.reduce((sum, h) => sum + h.people.length, 0) > 6;
+const ContentTag = folded ? "details" : "div";
+---
+{(data.hosts.length > 0 || data.castNote) && <section aria-labelledby="hosting"><h2 id="hosting">主持与出演</h2>
+  {data.castNote && <p>{data.castNote}</p>}
+  {data.hosts.length > 0 && <ContentTag class="space-y-4">
+    {folded && <summary class={cn(buttonVariants({ variant: "ghost", size: "xl" }), "list-none text-sm sm:text-sm [&::-webkit-details-marker]:hidden")}><ChevronRight className="size-3.5 text-muted-foreground" aria-hidden="true" />历任主持安排</summary>}
+    {data.hosts.map((assignment) => <div class="flex flex-col gap-2">
+      {assignment.label && <p class="font-medium">{assignment.label}</p>}
+      {assignment.startDate && <p class="text-sm leading-5 text-muted-foreground">担任主持 <time datetime={assignment.startDate}>{assignment.startDate}</time></p>}
+      {radioPeriodStatus(assignment.endDate, data.status === "airing" ? "现任" : undefined) && <p class="text-sm leading-5 text-muted-foreground">{radioPeriodStatus(assignment.endDate, data.status === "airing" ? "现任" : undefined)}</p>}
+      <RadioPeople people={assignment.people} members={members} />
+    </div>)}
+  </ContentTag>}
+</section>}
+<style>
+  section :global(p) { margin: 0; }
+</style>

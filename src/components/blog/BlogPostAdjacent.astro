@@ -1,0 +1,80 @@
+---
+import type { BlogPostMetadata } from "@/lib/blog";
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+import { Calendar, ChevronLeft, ChevronRight } from "lucide-react";
+
+interface Props {
+  older: BlogPostMetadata | null;
+  newer: BlogPostMetadata | null;
+  urls?: BlogUrls;
+}
+
+const { older, newer, urls = blogUrls } = Astro.props;
+const linkClass =
+  "group flex min-w-0 flex-col justify-between gap-2 rounded-xl border border-border bg-card p-4 text-card-foreground transition-[border-color,background-color] duration-(--duration-fast) ease-(--ease-out-subtle) hover:border-foreground/20 hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none";
+---
+
+{
+  (older || newer) && (
+    <nav
+      aria-label="同成员上下篇"
+      class="grid grid-cols-1 items-stretch gap-4 border-t border-border pt-6 sm:grid-cols-2"
+    >
+      {older && (
+        <a
+          href={urls.post(older.id)}
+          aria-label={older.title ? `上一篇：${older.title}` : `上一篇：${older.date}`}
+          class={linkClass}
+        >
+          <span class="inline-flex items-center gap-1 text-sm text-muted-foreground">
+            <ChevronLeft
+              aria-hidden="true"
+              className="size-3.5 shrink-0 text-muted-foreground transition-transform duration-(--duration-fast) ease-(--ease-out-subtle) group-hover:-translate-x-1 motion-reduce:transition-none"
+            />
+            <span>上一篇</span>
+          </span>
+          {older.title && (
+            <span
+              class="line-clamp-2 text-base font-medium text-foreground [overflow-wrap:anywhere]"
+              lang="ja"
+            >
+              {older.title}
+            </span>
+          )}
+          <span class="inline-flex items-center gap-1 text-sm tabular-nums text-muted-foreground">
+            <Calendar aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+            <time datetime={older.date}>{older.date}</time>
+          </span>
+        </a>
+      )}
+
+      {newer && (
+        <a
+          href={urls.post(newer.id)}
+          aria-label={newer.title ? `下一篇：${newer.title}` : `下一篇：${newer.date}`}
+          class:list={[linkClass, !older && "sm:col-start-2", "sm:items-end sm:text-right"]}
+        >
+          <span class="inline-flex items-center gap-1 text-sm text-muted-foreground">
+            <span>下一篇</span>
+            <ChevronRight
+              aria-hidden="true"
+              className="size-3.5 shrink-0 text-muted-foreground transition-transform duration-(--duration-fast) ease-(--ease-out-subtle) group-hover:translate-x-1 motion-reduce:transition-none"
+            />
+          </span>
+          {newer.title && (
+            <span
+              class="line-clamp-2 text-base font-medium text-foreground [overflow-wrap:anywhere]"
+              lang="ja"
+            >
+              {newer.title}
+            </span>
+          )}
+          <span class="inline-flex items-center gap-1 text-sm tabular-nums text-muted-foreground">
+            <Calendar aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+            <time datetime={newer.date}>{newer.date}</time>
+          </span>
+        </a>
+      )}
+    </nav>
+  )
+}

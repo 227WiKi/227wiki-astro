@@ -6,12 +6,12 @@ releaseNumber: 12
 releaseDate: "2024-05-01"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/12th-1.jpg
+cover: music/singles/12th-single-cover.jpg
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-12830〜12831
-    cover: photo/songs/single/12th-1.jpg
+    cover: music/singles/12th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -40,7 +40,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-12832〜12833
-    cover: photo/songs/single/12th-1.jpg
+    cover: music/singles/12th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -69,7 +69,7 @@ editions:
   - id: first-press
     name: 初回生産限定盤
     catalogNumber: SRCL-12834〜12835
-    cover: photo/songs/single/12th-1.jpg
+    cover: music/singles/12th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -98,7 +98,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-12836
-    cover: photo/songs/single/12th-1.jpg
+    cover: music/singles/12th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

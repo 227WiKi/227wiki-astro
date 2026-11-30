@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-08T08:55:00.898349+00:00",
+  "scanned_files": 668,
+  "active_matches": [],
+  "offline_fixture_matches": [
+    {
+      "file": "tests/r2-migrate.test.mjs",
+      "line": 6,
+      "old_key": "members/sally/official-photos/singles/13th-single/13th.jpg"
+    },
+    {
+      "file": "tests/r2-migrate.test.mjs",
+      "line": 20,
+      "old_key": "members/sally/official-photos/singles/13th-single/13th.jpg"
+    }
+  ],
+  "excluded": "migration/**, docs/migration/**, dependency/generated/VCS/credential directories"
+}

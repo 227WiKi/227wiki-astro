@@ -1,0 +1,99 @@
+---
+import { render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import WikiArticle from "@/components/wiki/WikiArticle.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import FloatingTOC from "@/components/wiki/article/FloatingTOC.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import TVReferences from "@/components/wiki/tv/TVReferences.astro";
+import AnimeInfobox from "@/components/wiki/anime/AnimeInfobox.astro";
+import AnimeEpisodeCards from "@/components/wiki/anime/AnimeEpisodeCards.astro";
+import EpisodeBrowser from "@/components/wiki/program/EpisodeBrowser.astro";
+import AnimeMusic from "@/components/wiki/anime/AnimeMusic.astro";
+import AnimeStaffCast from "@/components/wiki/anime/AnimeStaffCast.astro";
+import { loadAnimeContent } from "@/lib/anime-content";
+import { animeEpisodeFilters, animeEpisodeKey, animeWorkHref, sortAnimeWorks, workEpisodes } from "@/lib/anime";
+
+interface Props {
+  work: CollectionEntry<"animeWorks">;
+}
+
+export async function getStaticPaths() {
+  const { works } = await loadAnimeContent();
+  return sortAnimeWorks(works).map((work) => ({
+    params: { work: work.id },
+    props: { work },
+  }));
+}
+
+const { work } = Astro.props;
+const { data } = work;
+const content = await loadAnimeContent();
+const sortedWorks = sortAnimeWorks(content.works);
+const episodes = workEpisodes(content.episodes, work.id);
+const { Content, headings } = await render(work);
+
+const episodesHeading = data.type === "short" ? "短篇列表" : "集数";
+const hasSpecial = episodes.some((ep) => ep.data.type === "special");
+const hasMusic = Boolean(data.music && (data.music.themes.length > 0 || data.music.episodeSongs.length > 0));
+const hasStaff = data.staff.length > 0;
+const hasCast = data.cast.length > 0;
+const hasReferences = data.references.length > 0 || Boolean(data.officialUrl);
+
+const toc = [
+  { slug: "overview", text: "简介", depth: 2 },
+  ...headings,
+  { slug: "episodes", text: episodesHeading, depth: 2 },
+  ...(hasSpecial ? [{ slug: "special", text: "番外篇", depth: 3 }] : []),
+  ...(hasMusic ? [{ slug: "music", text: "音乐", depth: 2 }] : []),
+  ...(hasStaff ? [{ slug: "staff", text: "制作人员", depth: 2 }] : []),
+  ...(hasCast ? [{ slug: "cast", text: "配音", depth: 2 }] : []),
+  ...(hasReferences ? [{ slug: "references", text: "参考资料与官方链接", depth: 2 }] : []),
+  { slug: "anime-details", text: "作品资料", depth: 2 },
+];
+---
+
+<BaseLayout title={data.title} description={data.description} wide>
+  <WikiArticleLayout infoboxPlacement="after-content">
+    <ContextNav
+      slot="context"
+      title="动画"
+      collapsedLabel="浏览其他动画作品"
+      items={sortedWorks.map(({ id, data: workData }) => ({
+        label: workData.title,
+        href: animeWorkHref(id),
+        current: id === work.id,
+      }))}
+    />
+    <Fragment slot="header">
+      <Breadcrumbs items={[{ label: "Anime", href: "/anime/" }, { label: data.title }]} />
+      <PageHeader title={data.title} lang={data.title === data.titleJa ? "ja" : undefined} />
+    </Fragment>
+    <AnimeInfobox slot="infobox" work={work} />
+    <WikiArticle>
+      <section aria-labelledby="overview">
+        <h2 id="overview">简介</h2>
+        <p>{data.description}</p>
+        <Content />
+      </section>
+      <section aria-labelledby="episodes">
+        <h2 id="episodes">{episodesHeading}</h2>
+        <EpisodeBrowser base={animeWorkHref(work.id)} parentHref="/anime/" parentLabel="返回动画索引" keys={episodes.map(animeEpisodeKey)} filters={animeEpisodeFilters(episodes)} groupFilter="type" keepGroupHeadings>
+          <AnimeEpisodeCards episodes={episodes} songs={content.songs} />
+        </EpisodeBrowser>
+      </section>
+      <AnimeMusic music={data.music} songs={content.songs} />
+      <AnimeStaffCast staff={data.staff} cast={data.cast} members={content.members} />
+      <TVReferences references={data.references} officialUrl={data.officialUrl} />
+    </WikiArticle>
+    <FloatingTOC slot="toc" headings={toc} />
+  </WikiArticleLayout>
+</BaseLayout>
+
+<style>
+  #overview {
+    margin-block-start: 0;
+  }
+</style>

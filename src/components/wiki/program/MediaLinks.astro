@@ -1,0 +1,58 @@
+---
+import { ExternalLink } from "lucide-react";
+import { siBilibili, siYoutube, siNiconico, siSpotify, siApplepodcasts, siSoundcloud } from "simple-icons";
+import { buttonVariants } from "@/components/ui/button";
+
+interface Link { url: string; provider: string; accessibleName: string; visibleLabel?: string; }
+interface Props { links: Link[]; title: string; }
+const { links, title } = Astro.props;
+const brands = new Map([["bilibili", siBilibili], ["youtube", siYoutube], ["niconico", siNiconico], ["spotify", siSpotify], ["apple", siApplepodcasts], ["soundcloud", siSoundcloud]]);
+---
+{links.length > 0 && <div class="flex min-w-0 flex-wrap gap-3" role="group" aria-label={`${title}的媒体链接`}>
+  {links.map(({ url, provider, visibleLabel, accessibleName }) => {
+    const brand = brands.get(provider);
+    return <a
+      class={buttonVariants({ variant: "ghost", size: visibleLabel ? "default" : "icon", className: "platform-link min-w-0 max-w-full focus-visible:ring-current" })}
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={accessibleName}
+      title={accessibleName}
+      data-provider={provider}
+    >
+      {brand
+        ? <svg viewBox="0 0 24 24" class="platform-icon size-3.5 fill-current" aria-hidden="true" focusable="false"><path d={brand.path} /></svg>
+        : <ExternalLink className="platform-icon size-3.5" aria-hidden="true" />}
+      {visibleLabel && <span class="min-w-0 whitespace-normal text-start text-sm [overflow-wrap:anywhere]">{visibleLabel}</span>}
+    </a>;
+  })}
+</div>}
+
+<style>
+  a.platform-link {
+    color: var(--muted-foreground);
+    text-decoration: none;
+    transition-property: color, background-color, border-color;
+    transition-duration: var(--duration-normal);
+    transition-timing-function: var(--ease-in-out-subtle);
+  }
+  a.platform-link[data-provider="bilibili"]:is(:hover, :focus-visible) {
+    color: var(--media-bilibili);
+    background-color: color-mix(in srgb, var(--media-bilibili) 10%, transparent);
+  }
+  a.platform-link[data-provider="youtube"]:is(:hover, :focus-visible) {
+    color: var(--media-youtube);
+    background-color: color-mix(in srgb, var(--media-youtube) 10%, transparent);
+  }
+  a.platform-link[data-provider="niconico"]:is(:hover, :focus-visible) {
+    color: var(--media-niconico);
+    background-color: var(--accent);
+  }
+  a.platform-link:focus-visible { outline: none; }
+  .platform-icon { transition: scale var(--duration-normal) var(--ease-out-subtle); }
+  a.platform-link:is(:hover, :focus-visible) .platform-icon { scale: 1.08; }
+  @media (prefers-reduced-motion: reduce) {
+    a.platform-link, .platform-icon { transition: none; }
+    a.platform-link:is(:hover, :focus-visible) .platform-icon { scale: none; }
+  }
+</style>

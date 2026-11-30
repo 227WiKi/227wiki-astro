@@ -1,0 +1,40 @@
+
+> suzuhana_moe@0.1.0 prebuild
+> npm run archive:sync
+
+
+> suzuhana_moe@0.1.0 archive:sync
+> node scripts/generate-archive-registry.mjs
+
+Generated archive registry for 3 members (20 loaders).
+
+> suzuhana_moe@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1650.9ms
+  Running TypeScript ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/4) ...
+  Generating static pages using 11 workers (1/4) 
+  Generating static pages using 11 workers (2/4) 
+  Generating static pages using 11 workers (3/4) 
+✓ Generating static pages using 11 workers (4/4) in 155.7ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /[slug]
+├ ƒ /[slug]/instagram
+├ ƒ /[slug]/media
+├ ƒ /[slug]/tweets
+├ ƒ /api/archive/[slug]/media
+└ ƒ /api/archive/[slug]/tweets
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

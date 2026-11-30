@@ -1,0 +1,1 @@
+batch,bucket,old_key,new_key,migration_status,operation,put_attempted,put_performed,source_sha256,target_sha256,metadata_status,source_preserved,started_at,finished_at,error

@@ -1,0 +1,160 @@
+---
+import { ChevronLeft, ChevronRight, ChevronsRight } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+interface Props {
+  currentPage: number | null;
+  totalPages: number;
+  hrefForPage: (page: number) => string;
+  label?: string;
+}
+
+const {
+  currentPage,
+  totalPages,
+  hrefForPage,
+  label = "分页导航",
+} = Astro.props;
+
+type PaginationItem = number | "ellipsis";
+
+function buildItems(current: number, total: number): readonly PaginationItem[] {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, index) => index + 1);
+  }
+  if (current <= 3) {
+    return [1, 2, 3, "ellipsis", total];
+  }
+  if (current >= total - 2) {
+    return [1, "ellipsis", total - 2, total - 1, total];
+  }
+  return [1, "ellipsis", current - 1, current, current + 1, "ellipsis", total];
+}
+
+const show = currentPage !== null && totalPages > 1;
+const page = currentPage ?? 1;
+const items = show ? buildItems(page, totalPages) : [];
+const hasPrev = page > 1;
+const hasNext = page < totalPages;
+const directionClass = cn(buttonVariants({ variant: "outline", size: "sm" }), "min-w-11 rounded-full sm:min-w-16");
+const numberClass = "min-w-8 rounded-full px-1 tabular-nums";
+// Only replace the final path segment; a member ID can also be numeric.
+const pageTemplate = show
+  ? hrefForPage(987654).replace(/\/987654(?=\/?$)/, "/__PAGE__")
+  : undefined;
+---
+
+{show && (
+  <nav aria-label={label} class="flex items-center justify-between gap-2 pt-4 sm:gap-4">
+    {hasPrev ? (
+      <a href={hrefForPage(page - 1)} rel="prev" aria-label="上一页" class={directionClass}>
+        <ChevronLeft aria-hidden="true" className="size-4" />
+      </a>
+    ) : (
+      <span aria-hidden="true" class={cn(directionClass, "pointer-events-none opacity-50")}>
+        <ChevronLeft aria-hidden="true" className="size-4" />
+      </span>
+    )}
+
+    <div class="flex min-w-0 flex-1 flex-wrap items-center justify-center gap-2">
+      <ol class="flex min-w-0 flex-wrap items-center justify-center gap-1 sm:gap-2">
+        {items.map((item) => (
+          <li>
+            {item === "ellipsis" ? (
+              <span aria-hidden="true" class="inline-flex items-center px-1 text-sm text-muted-foreground">…</span>
+            ) : item === page ? (
+              <span aria-current="page" class={cn(buttonVariants({ variant: "default", size: "sm" }), numberClass)}>
+                {item}
+              </span>
+            ) : (
+              <a href={hrefForPage(item)} class={cn(buttonVariants({ variant: "outline", size: "sm" }), numberClass)}>
+                {item}
+              </a>
+            )}
+          </li>
+        ))}
+      </ol>
+      <form
+        data-blog-page-jump
+        data-page-first={hrefForPage(1)}
+        data-page-template={pageTemplate}
+        data-total-pages={String(totalPages)}
+        class="inline-flex shrink-0 items-center rounded-full border border-input bg-background focus-within:ring-2 focus-within:ring-ring"
+        hidden
+      >
+        <input
+          name="page"
+          type="text"
+          inputmode="numeric"
+          pattern="[0-9]*"
+          enterkeyhint="go"
+          autocomplete="off"
+          required
+          aria-label="跳转到指定页码"
+          class="w-12 rounded-s-full bg-transparent py-1 ps-2 text-center text-base leading-5 text-foreground tabular-nums outline-none sm:text-sm"
+        />
+        <button
+          type="submit"
+          aria-label="跳转"
+          class={cn(buttonVariants({ variant: "ghost", size: "icon-sm" }), "rounded-full")}
+        >
+          <ChevronsRight aria-hidden="true" className="size-4" />
+        </button>
+      </form>
+    </div>
+
+    {hasNext ? (
+      <a href={hrefForPage(page + 1)} rel="next" aria-label="下一页" class={directionClass}>
+        <ChevronRight aria-hidden="true" className="size-4" />
+      </a>
+    ) : (
+      <span aria-hidden="true" class={cn(directionClass, "pointer-events-none opacity-50")}>
+        <ChevronRight aria-hidden="true" className="size-4" />
+      </span>
+    )}
+  </nav>
+)}
+
+<script>
+  import { navigate } from "astro:transitions/client";
+
+  function setupBlogPageJump() {
+    document.querySelectorAll<HTMLFormElement>("form[data-blog-page-jump]").forEach((form) => {
+      if (form.dataset.blogPageJumpBound) return;
+      const input = form.querySelector<HTMLInputElement>('input[name="page"]');
+      const { pageFirst, pageTemplate, totalPages } = form.dataset;
+      if (!input || !pageFirst || !pageTemplate?.includes("__PAGE__") || !totalPages) return;
+      const max = Number(totalPages);
+
+      form.dataset.blogPageJumpBound = "true";
+      input.addEventListener("input", () => {
+        input.setCustomValidity("");
+      });
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const raw = input.value.trim();
+        const validDigits = /^\d+$/.test(raw);
+        const page = validDigits ? Number(raw) : NaN;
+        if (!validDigits || !Number.isSafeInteger(page) || page < 1 || page > max) {
+          input.setCustomValidity(`请输入 1 到 ${max} 之间的页码`);
+          input.reportValidity();
+          return;
+        }
+        input.setCustomValidity("");
+        const target = page === 1 ? pageFirst : pageTemplate.replace("__PAGE__", String(page));
+        navigate(target);
+      });
+      form.hidden = false;
+    });
+  }
+
+  setupBlogPageJump();
+  document.addEventListener("astro:page-load", setupBlogPageJump);
+</script>
+
+<style>
+  form[hidden] {
+    display: none;
+  }
+</style>

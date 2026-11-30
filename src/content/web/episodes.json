@@ -1,0 +1,1446 @@
+{
+  "sitakke-utakke-sitakke-01": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 1,
+    "date": "2022-07-21",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1wt4y1L79k/",
+        "version": "CC中字"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-02": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 2,
+    "date": "2022-08-29",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1pB4y1G7q3/",
+        "version": "CC中字"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-03": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 3,
+    "date": "2022-09-29",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Ud4y1q77A/",
+        "version": "CC中字"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-04": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 4,
+    "date": "2022-10-27",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-05": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 5,
+    "date": "2022-11-24",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=2",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-06": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 6,
+    "date": "2022-12-26",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=3",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-07": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 7,
+    "date": "2023-01-13",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=4",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-08": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 8,
+    "date": "2023-02-10",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=5",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-09": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 9,
+    "date": "2023-03-20",
+    "people": [
+      {
+        "name": "相川奈央",
+        "ref": "nao",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=6",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-10": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 10,
+    "date": "2023-04-20",
+    "people": [
+      {
+        "name": "宫濑玲奈",
+        "ref": "reina",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV18u411Y7HK/",
+        "version": "中字"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-11": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 11,
+    "date": "2023-05-16",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=7",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-sitakke-12": {
+    "program": "sitakke-utakke",
+    "run": "sitakke",
+    "number": 12,
+    "date": "2023-06-09",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12s421T7ZG/?p=8",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-special-2024-02-08": {
+    "program": "sitakke-utakke",
+    "run": "special",
+    "kind": "special",
+    "numberLabel": "SP",
+    "date": "2024-02-08",
+    "people": [
+      {
+        "name": "相川奈央",
+        "ref": "nao",
+        "role": "participant"
+      },
+      {
+        "name": "凉花萌",
+        "ref": "moe",
+        "role": "participant"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1iZ421z7m8/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-01": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 1,
+    "date": "2024-02-26",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1tW421P7Re/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-02": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 2,
+    "date": "2024-03-21",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1ut421V7Vs/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-03": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 3,
+    "date": "2024-04-18",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Zx4y187nh/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-04": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 4,
+    "date": "2024-05-17",
+    "people": [
+      {
+        "name": "西条和",
+        "ref": "nagomi",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1kU411o7vk/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-05": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 5,
+    "date": "2024-06-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1gn4y1X7Tw/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-06": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 6,
+    "date": "2024-07-30",
+    "people": [
+      {
+        "name": "凉花萌",
+        "ref": "moe",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1QyvCesEQp/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-07": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 7,
+    "date": "2024-08-22",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1ihW5eHEcn/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-08": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 8,
+    "date": "2024-09-19",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1KYtQenEqH/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-09": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 9,
+    "date": "2024-10-24",
+    "people": [
+      {
+        "name": "麻丘真央",
+        "ref": "mao",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1TCykYSEfb/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-10": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 10,
+    "date": "2024-11-21",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV12GUDYmE4H/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-11": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 11,
+    "date": "2024-12-29",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1e568YjEUw/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-12": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 12,
+    "date": "2025-01-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1ZGwseZEML/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-13": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 13,
+    "date": "2025-02-21",
+    "people": [
+      {
+        "name": "天城莎莉",
+        "ref": "sally",
+        "role": "guest"
+      },
+      {
+        "name": "望月りの",
+        "ref": "rino",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV112AZeBEjZ/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-14": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 14,
+    "date": "2025-03-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1X4XvYdEjm/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-15": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 15,
+    "date": "2025-04-19",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Vg5tznE4F/?p=1",
+        "version": "机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-16": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 16,
+    "date": "2025-05-23",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1vUjJzuEew/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-17": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 17,
+    "date": "2025-06-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV132KPzFEgQ/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-18": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 18,
+    "date": "2025-07-19",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1GfudzXESo/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-19": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 19,
+    "date": "2025-08-17",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1czY1zFEcs/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-20": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 20,
+    "date": "2025-09-19",
+    "people": [
+      {
+        "name": "椎名樱月",
+        "ref": "satsuki",
+        "role": "guest"
+      },
+      {
+        "name": "月城咲舞",
+        "ref": "emma",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1WBpQzZEb6/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-21": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 21,
+    "date": "2025-10-10",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1ew4szGEYV/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-22": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 22,
+    "date": "2025-11-18",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV11xy7BeEjq/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-23": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 23,
+    "date": "2025-12-26",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1SyBBBnEps/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-24": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 24,
+    "date": "2026-01-13",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1jrrJBHE7W/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-25": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 25,
+    "date": "2026-02-19",
+    "people": [
+      {
+        "name": "相川奈央",
+        "ref": "nao",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV17tZzBSEmM/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-26": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 26,
+    "date": "2026-03-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1qiAJz3E9T/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-27": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 27,
+    "date": "2026-04-14",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV11fQLBUEBm/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-28": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 28,
+    "date": "2026-05-22",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1bQG86AEsR/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-29": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 29,
+    "date": "2026-06-09",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1AREk63EUh/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-30": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 30,
+    "date": "2026-07-14",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1G4Nh69Ext/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-31": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 31,
+    "date": "2026-08-07",
+    "people": [
+      {
+        "name": "3期生全员（桧山依子缺席）",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV17EuU6oE46/",
+        "version": "CC机翻"
+      }
+    ]
+  },
+  "sitakke-utakke-utakke-32": {
+    "program": "sitakke-utakke",
+    "run": "utakke",
+    "number": 32,
+    "date": "2026-09-01",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Vot56BE2X/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-01": {
+    "program": "utakata-radio",
+    "number": 1,
+    "date": "2025-09-06",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3EvP/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-02": {
+    "program": "utakata-radio",
+    "number": 2,
+    "date": "2025-09-13",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3EZf/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-03": {
+    "program": "utakata-radio",
+    "number": 3,
+    "date": "2025-09-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3Eyq/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-04": {
+    "program": "utakata-radio",
+    "number": 4,
+    "date": "2025-09-27",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3Exm/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-05": {
+    "program": "utakata-radio",
+    "number": 5,
+    "date": "2025-10-04",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Zhr4B3Eyv/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-06": {
+    "program": "utakata-radio",
+    "number": 6,
+    "date": "2025-10-11",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3Eep/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-07": {
+    "program": "utakata-radio",
+    "number": 7,
+    "date": "2025-10-18",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3ELa/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-08": {
+    "program": "utakata-radio",
+    "number": 8,
+    "date": "2025-10-25",
+    "people": [
+      {
+        "name": "椎名樱月",
+        "ref": "satsuki",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Zhr4B3E9H/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-09": {
+    "program": "utakata-radio",
+    "number": 9,
+    "date": "2025-11-01",
+    "people": [
+      {
+        "name": "椎名樱月",
+        "ref": "satsuki",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1fhr4B3E3S/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-10": {
+    "program": "utakata-radio",
+    "number": 10,
+    "date": "2025-11-08",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3EBJ/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-11": {
+    "program": "utakata-radio",
+    "number": 11,
+    "date": "2025-11-15",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3EBW/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-12": {
+    "program": "utakata-radio",
+    "number": 12,
+    "date": "2025-11-22",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1fhr4B3EM5/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-13": {
+    "program": "utakata-radio",
+    "number": 13,
+    "date": "2025-11-29",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3EzH/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-14": {
+    "program": "utakata-radio",
+    "number": 14,
+    "date": "2025-12-06",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3ECe/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-15": {
+    "program": "utakata-radio",
+    "number": 15,
+    "date": "2025-12-13",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Ehr4BGE1d/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-16": {
+    "program": "utakata-radio",
+    "number": 16,
+    "date": "2025-12-20",
+    "people": [
+      {
+        "name": "望月りの",
+        "ref": "rino",
+        "role": "substitute"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Bhr4B3ELU/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-17": {
+    "program": "utakata-radio",
+    "number": 17,
+    "date": "2025-12-27",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1zhr4B3Eww/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-18": {
+    "program": "utakata-radio",
+    "number": 18,
+    "date": "2026-01-03",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1zbr4BkEsk/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-19": {
+    "program": "utakata-radio",
+    "number": 19,
+    "date": "2026-01-10",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1zbr4BkEC4/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-20": {
+    "program": "utakata-radio",
+    "number": 20,
+    "date": "2026-01-17",
+    "people": [
+      {
+        "name": "望月りの",
+        "ref": "rino",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1nRk4BUEmS/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-21": {
+    "program": "utakata-radio",
+    "number": 21,
+    "date": "2026-01-24",
+    "people": [
+      {
+        "name": "望月りの",
+        "ref": "rino",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1zvztB6EpS/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-22": {
+    "program": "utakata-radio",
+    "number": 22,
+    "date": "2026-01-31",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1R1FAzEEJP/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-23": {
+    "program": "utakata-radio",
+    "number": 23,
+    "date": "2026-02-07",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1GncPzJEBH/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-24": {
+    "program": "utakata-radio",
+    "number": 24,
+    "date": "2026-02-14",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1cBZ4BsE8S/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-25": {
+    "program": "utakata-radio",
+    "number": 25,
+    "date": "2026-02-21",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1hxfABuE52/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-26": {
+    "program": "utakata-radio",
+    "number": 26,
+    "date": "2026-02-28",
+    "people": [
+      {
+        "name": "麻仓桃",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1BBPTz5ESE/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-27": {
+    "program": "utakata-radio",
+    "number": 27,
+    "date": "2026-03-07",
+    "people": [
+      {
+        "name": "麻仓桃",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1bSNuzBEnd/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-28": {
+    "program": "utakata-radio",
+    "number": 28,
+    "date": "2026-03-14",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1qwwKzAEPF/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-29": {
+    "program": "utakata-radio",
+    "number": 29,
+    "date": "2026-03-21",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV16CANzuE9S/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-30": {
+    "program": "utakata-radio",
+    "number": 30,
+    "date": "2026-03-28",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1NjX9BdEcC/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-31": {
+    "program": "utakata-radio",
+    "number": 31,
+    "date": "2026-04-04",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1RgSXBFE9p/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-32": {
+    "program": "utakata-radio",
+    "number": 32,
+    "date": "2026-04-11",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1qqDRBVEXy/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-33": {
+    "program": "utakata-radio",
+    "number": 33,
+    "date": "2026-04-18",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1j8dfBAEHp/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-34": {
+    "program": "utakata-radio",
+    "number": 34,
+    "date": "2026-04-25",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1spoqBHEGL/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-35": {
+    "program": "utakata-radio",
+    "number": 35,
+    "date": "2026-05-02",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV18aRAB8E9g/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-36": {
+    "program": "utakata-radio",
+    "number": 36,
+    "date": "2026-05-09",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1cG5m6rE9K/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-37": {
+    "program": "utakata-radio",
+    "number": 37,
+    "date": "2026-05-16",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1vA5Z64Eoa/",
+        "version": "生肉"
+      }
+    ]
+  },
+  "utakata-radio-38": {
+    "program": "utakata-radio",
+    "number": 38,
+    "date": "2026-05-23",
+    "people": [
+      {
+        "name": "鹫崎健",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Pg7m6XEHE/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-39": {
+    "program": "utakata-radio",
+    "number": 39,
+    "date": "2026-05-30",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Qv7m6vEGi/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-40": {
+    "program": "utakata-radio",
+    "number": 40,
+    "date": "2026-06-06",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1S6EH6FE9Q/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-41": {
+    "program": "utakata-radio",
+    "number": 41,
+    "date": "2026-06-13",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1KrJW6wEjj/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-42": {
+    "program": "utakata-radio",
+    "number": 42,
+    "date": "2026-06-20",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1FmjW6jEms/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-43": {
+    "program": "utakata-radio",
+    "number": 43,
+    "date": "2026-06-27",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1BJTP6hEHd/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-44": {
+    "program": "utakata-radio",
+    "number": 44,
+    "date": "2026-07-04",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1MwNA6TEBr/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-45": {
+    "program": "utakata-radio",
+    "number": 45,
+    "date": "2026-07-11",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1SkNN62EVL/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-46": {
+    "program": "utakata-radio",
+    "number": 46,
+    "date": "2026-07-18",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1BZKT6MErm/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-47": {
+    "program": "utakata-radio",
+    "number": 47,
+    "date": "2026-07-25",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1bx3365Er3/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-48": {
+    "program": "utakata-radio",
+    "number": 48,
+    "date": "2026-08-01",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1in3S6wEav/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-49": {
+    "program": "utakata-radio",
+    "number": 49,
+    "date": "2026-08-08",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1AkuG6vE1a/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-50": {
+    "program": "utakata-radio",
+    "number": 50,
+    "date": "2026-08-15",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1ecb26FEHx/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-51": {
+    "program": "utakata-radio",
+    "number": 51,
+    "date": "2026-08-22",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Vv8U6BEw1/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-52": {
+    "program": "utakata-radio",
+    "number": 52,
+    "date": "2026-08-29",
+    "people": [
+      {
+        "name": "HANNA",
+        "role": "guest"
+      }
+    ],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1NW4m6jEn8/",
+        "version": "机翻"
+      }
+    ]
+  },
+  "utakata-radio-53": {
+    "program": "utakata-radio",
+    "number": 53,
+    "date": "2026-09-05",
+    "people": [],
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1uBb76GEzy/",
+        "version": "机翻"
+      }
+    ]
+  }
+}

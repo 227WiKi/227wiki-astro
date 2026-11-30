@@ -1,0 +1,107 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import FloatingTOC from "@/components/wiki/article/FloatingTOC.astro";
+import Infobox from "@/components/wiki/article/Infobox.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import MetadataList from "@/components/wiki/common/MetadataList.astro";
+import MetadataRow from "@/components/wiki/common/MetadataRow.astro";
+import WikiArticle from "@/components/wiki/WikiArticle.astro";
+import ProgramHeader from "@/components/wiki/tv/ProgramHeader.astro";
+import TVReferences from "@/components/wiki/tv/TVReferences.astro";
+import MediaLinks from "@/components/wiki/program/MediaLinks.astro";
+import WebEpisodeCards from "@/components/wiki/web/WebEpisodeCards.astro";
+import { buttonVariants } from "@/components/ui/button";
+import WebPerson from "@/components/wiki/web/WebPerson.astro";
+import { resourceUrl } from "@/lib/assets";
+import { loadWebContent } from "@/lib/web-content";
+import { webEpisodeHref, webEpisodeIndexHref, webHref, webMediaLinks } from "@/lib/web";
+interface Props { program: CollectionEntry<"webPrograms">; }
+export async function getStaticPaths() {
+  const { programs } = await loadWebContent();
+  return programs.map((program) => ({ params: { program: program.id }, props: { program } }));
+}
+const { program } = Astro.props;
+const { data } = program;
+const { programs, episodes, archives, members } = await loadWebContent();
+const ownEpisodes = episodes.filter(({ data }) => data.program === program.id);
+const ownArchives = archives.filter(({ data }) => data.program === program.id);
+const archive = data.kind === "archive";
+const references = data.references.filter(({ url }, index) => data.references.findIndex((link) => link.url === url) === index);
+const toc = [
+  ...(data.summary ? [{ slug: "overview", text: archive ? "活动简介" : "节目简介", depth: 2 }] : []),
+  ...(archive ? ownArchives.map(({ id, data }) => ({ slug: id, text: `${data.year} 年`, depth: 2 }))
+    : [{ slug: "episodes", text: "剧集", depth: 2 }]),
+  ...(references.length ? [{ slug: "references", text: "参考资料与官方链接", depth: 2 }] : []),
+  { slug: "program-details", text: "节目资料", depth: 2 },
+];
+---
+
+<BaseLayout title={data.title} description={data.summary ?? data.titleZh ?? data.title} wide>
+  <WikiArticleLayout infoboxPlacement="after-content">
+    <ContextNav slot="context" title="网络节目与活动" collapsedLabel="浏览其他节目" items={programs.map(({ id, data }) => ({ label: data.title, href: webHref(id), current: id === program.id }))} />
+    <Fragment slot="header">
+      <Breadcrumbs items={[{ label: "Web", href: "/web/" }, { label: data.title }]} />
+      <ProgramHeader title={data.title} lang={data.lang} />
+    </Fragment>
+    <Infobox slot="infobox" scroll="page" label="节目资料">
+      <div id="program-details" tabindex="-1" class="flex min-w-0 scroll-mt-24 flex-col gap-5 rounded-lg focus-visible:outline-2 focus-visible:outline-ring">
+        {data.image && <div class="wiki-inset-media"><img src={resourceUrl(data.image)} alt={`${data.title} 宣传图`} width="1280" height="720" decoding="async" class="block h-auto w-full rounded-[var(--wiki-media-radius)] object-contain" /></div>}
+        <MetadataList>
+          {data.titleZh && <MetadataRow label="中文名">{data.titleZh}</MetadataRow>}
+          <MetadataRow label="类型">{archive ? "生日活动" : "个人节目"}</MetadataRow>
+          {data.member && <MetadataRow label="成员"><WebPerson person={data.member} members={members} /></MetadataRow>}
+          {data.startDate && <MetadataRow label="首播"><time datetime={data.startDate}>{data.startDate}</time></MetadataRow>}
+          {data.endDate && <MetadataRow label="完结"><time datetime={data.endDate}>{data.endDate}</time></MetadataRow>}
+          {data.statusLabel && <MetadataRow label="播出状态">{data.statusLabel}</MetadataRow>}
+          {data.platforms.length > 0 && <MetadataRow label="播出平台">{data.platforms.join("、")}</MetadataRow>}
+          {data.schedule && <MetadataRow label="播出时间">{data.schedule}</MetadataRow>}
+          <MetadataRow label={archive ? "年份档案" : "剧集"}>{archive ? `${ownArchives.length} 年` : `${ownEpisodes.length} 期`}</MetadataRow>
+        </MetadataList>
+      </div>
+    </Infobox>
+    <WikiArticle>
+      {data.summary && <section aria-labelledby="overview"><h2 id="overview">{archive ? "活动简介" : "节目简介"}</h2><p>{data.summary}</p></section>}
+      {archive ? ownArchives.map(({ id, data }) => {
+        const related = episodes.find((episode) => episode.id === data.episode);
+        return <section aria-labelledby={id} class="web-archive">
+          <h2 id={id}>{data.year} 年</h2>
+          <h3 lang="ja">{data.title}</h3>
+          {data.description && <p>{data.description}</p>}
+          <MediaLinks links={webMediaLinks(data.mediaLinks, data.title)} title={data.title} />
+          {related && <p><a href={webEpisodeHref(related)}>查看这期节目</a></p>}
+        </section>;
+      }) : <section aria-labelledby="episodes">
+        <h2 id="episodes">剧集</h2>
+        {ownEpisodes.length ? <WebEpisodeCards program={program} episodes={ownEpisodes.slice(0, 4)} members={members} /> : <p>暂无剧集资料。</p>}
+        <p><a data-web-episode-index data-web-program={webHref(program.id)} class={buttonVariants({ variant: "outline" })} href={webEpisodeIndexHref(program.id)}>浏览全部剧集</a></p>
+      </section>}
+      <TVReferences references={references} />
+    </WikiArticle>
+    <FloatingTOC slot="toc" headings={toc} />
+  </WikiArticleLayout>
+</BaseLayout>
+
+<script>
+  // Legacy Web episode bookmarks used the program page for search and deep links.
+  function redirectLegacyEpisodeUrl() {
+    const link = document.querySelector<HTMLAnchorElement>("[data-web-episode-index]");
+    if (!link || location.pathname !== link.dataset.webProgram) return;
+    const params = new URLSearchParams(location.search);
+    const hasEpisode = location.hash.startsWith("#episode-");
+    const hasFilters = ["run", "year", "q"].some((name) => params.has(name));
+    if (hasEpisode || (!location.hash && hasFilters)) {
+      location.replace(`${link.href}${location.search}${location.hash}`);
+    }
+  }
+  redirectLegacyEpisodeUrl();
+  document.addEventListener("astro:page-load", redirectLegacyEpisodeUrl);
+  window.addEventListener("hashchange", redirectLegacyEpisodeUrl);
+</script>
+
+<style>
+  a[data-web-episode-index] { color: var(--foreground); text-decoration: none; }
+  a[data-web-episode-index]:focus-visible { outline: none; }
+</style>

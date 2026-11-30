@@ -1,0 +1,9 @@
+---
+import MediaContentsTable from "./MediaContentsTable.astro";
+import { bonusContentRows, type BonusMedia } from "@/lib/releases";
+
+interface Props { media: BonusMedia; label: string; }
+const { media, label } = Astro.props;
+---
+
+<MediaContentsTable rows={bonusContentRows(media)} label={label} />

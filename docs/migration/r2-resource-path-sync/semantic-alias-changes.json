@@ -1,0 +1,132 @@
+[
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/ruri.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/photo-1.jpeg",
+    "canonical_key": "members/ruri/official-photos/photo-1.jpeg",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/1st.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/ruri-1st.jpg",
+    "canonical_key": "members/ruri/official-photos/ruri-1st.jpg",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/ruriWhiteDress.webp",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/debut.webp",
+    "canonical_key": "members/ruri/official-photos/debut.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/reina.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/reina/1st.webp",
+    "new_reference": "https://res.227wiki.eu.org/members/reina/official-photos/1st-single.jpg",
+    "canonical_key": "members/reina/official-photos/1st-single.jpg",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/2nd.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/2nd-single.webp",
+    "canonical_key": "members/ruri/official-photos/2nd-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/3rd.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/3rd-single.webp",
+    "canonical_key": "members/ruri/official-photos/3rd-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/4th.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/4th-single.webp",
+    "canonical_key": "members/ruri/official-photos/4th-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/5th.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/5th-single.webp",
+    "canonical_key": "members/ruri/official-photos/5th-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/6th.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/6th-single.webp",
+    "canonical_key": "members/ruri/official-photos/6th-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/7th.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/7th-single.webp",
+    "canonical_key": "members/ruri/official-photos/7th-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/ruri.md",
+    "old_reference": "https://res.227wiki.eu.org/photo/ruri/8th.jpg",
+    "new_reference": "https://res.227wiki.eu.org/members/ruri/official-photos/8th-single.webp",
+    "canonical_key": "members/ruri/official-photos/8th-single.webp",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Same member and official-photo label in current Astro content; canonical confirmed live"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/keisanchu/index.md",
+    "old_reference": "https://nananiji.zzzhxxx.top/assets/keisanchu/keisanchu_poster.jpg!compress",
+    "new_reference": "https://res.227wiki.eu.org/programs/keisanchu/poster.jpg",
+    "canonical_key": "programs/keisanchu/poster.jpg",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Current formal program uses this live official poster; remove legacy image-processing suffix unsupported by R2"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/keisanchu/index.md",
+    "old_reference": "https://nananiji.zzzhxxx.top/assets/keisanchu/keisanchu_poster.jpg!preview",
+    "new_reference": "https://res.227wiki.eu.org/programs/keisanchu/poster.jpg",
+    "canonical_key": "programs/keisanchu/poster.jpg",
+    "count": 1,
+    "kind": "SEMANTIC_RESOURCE_ALIAS",
+    "evidence": "Current formal program uses this live official poster; remove legacy image-processing suffix unsupported by R2"
+  }
+]

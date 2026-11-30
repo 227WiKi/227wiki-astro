@@ -1,0 +1,101 @@
+---
+import { Card } from "@/components/ui/card";
+import type { BlogPost, BlogPostMetadata } from "@/lib/blog";
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+import { Calendar, User } from "lucide-react";
+import BlogAuthorCard, { type BlogAuthorProfile } from "./BlogAuthorCard.astro";
+import BlogPostBody from "./BlogPostBody.astro";
+import BlogPostAdjacent from "./BlogPostAdjacent.astro";
+import BlogReaderFab from "./BlogReaderFab.astro";
+
+interface Props {
+  post: BlogPost;
+  adjacent: { older: BlogPostMetadata | null; newer: BlogPostMetadata | null };
+  urls?: BlogUrls;
+  authorProfile?: BlogAuthorProfile;
+  memberProfileHref?: string;
+}
+
+const { post, adjacent, urls = blogUrls, authorProfile, memberProfileHref } = Astro.props;
+const year = post.date.slice(0, 4);
+const month = post.date.slice(5, 7);
+const metaLinkClass =
+  "rounded-xs underline-offset-4 transition-colors duration-(--duration-fast) ease-(--ease-out-subtle) hover:text-foreground hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none";
+---
+
+<article
+  data-blog-article
+  class="grid min-w-0 gap-6 pb-16 lg:grid-cols-[minmax(0,1fr)_17.5rem] lg:items-start lg:gap-x-8"
+>
+  <header class="flex min-w-0 flex-col gap-4 lg:col-start-1 lg:row-start-1">
+    {post.cover && (
+      <Card className="min-w-0 p-2">
+        <div class="aspect-video overflow-hidden rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*2-1px))]">
+          <img
+            src={post.cover}
+            alt=""
+            width="1280"
+            height="720"
+            data-blog-cover=""
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            class="block h-full w-full object-cover object-center"
+          />
+        </div>
+      </Card>
+    )}
+
+    <div class="flex min-w-0 flex-col gap-3">
+      {
+        post.title ? (
+          <h1
+            class="font-heading text-2xl font-semibold tracking-tight text-foreground [overflow-wrap:anywhere] sm:text-3xl"
+            lang="ja"
+          >
+            {post.title}
+          </h1>
+        ) : (
+          <h1 class="sr-only">{`${post.author} ${post.date}`}</h1>
+        )
+      }
+
+      <div class="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+        <span class="inline-flex items-center gap-1">
+          <Calendar aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+          <a href={urls.archive(year, month)} class:list={["tabular-nums text-muted-foreground", metaLinkClass]}>
+            <time datetime={post.date}>{post.date}</time>
+          </a>
+        </span>
+
+        <span class="inline-flex min-w-0 items-center gap-1">
+          <User aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+          {
+            post.memberId ? (
+              <a href={urls.member(post.memberId)} lang="ja" class:list={["font-medium text-foreground [overflow-wrap:anywhere]", metaLinkClass]}>
+                {post.author}
+              </a>
+            ) : (
+              <span class="font-medium text-foreground [overflow-wrap:anywhere]" lang="ja">{post.author}</span>
+            )
+          }
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <div class="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:sticky lg:top-24">
+    <BlogAuthorCard
+      profile={authorProfile ?? { author: post.author, memberId: post.memberId }}
+      urls={urls}
+      memberProfileHref={memberProfileHref}
+    />
+  </div>
+
+  <div class="flex min-w-0 flex-col gap-6 lg:col-start-1 lg:row-start-2">
+    <BlogPostBody originalHtml={post.originalHtml} translatedHtml={post.translatedHtml} />
+    <BlogPostAdjacent older={adjacent.older} newer={adjacent.newer} urls={urls} />
+  </div>
+
+  <BlogReaderFab hasTranslation={Boolean(post.translatedHtml)} />
+</article>

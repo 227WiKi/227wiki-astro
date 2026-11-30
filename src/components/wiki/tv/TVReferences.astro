@@ -1,0 +1,12 @@
+---
+import type { TVProgram } from "@/lib/tv-schema";
+interface Props { references: TVProgram["references"]; officialUrl?: string; id?: string; compact?: boolean; }
+const { references, officialUrl, id = "references", compact = false } = Astro.props;
+const links = [...references];
+if (officialUrl && !links.some(({ url }) => url === officialUrl)) links.unshift({ label: "官方网站", url: officialUrl });
+---
+
+{links.length > 0 && <section aria-labelledby={id}>
+  {compact ? <h4 id={id} class="font-medium">参考资料与官方链接</h4> : <h2 id={id}>参考资料与官方链接</h2>}
+  <ul>{links.map(({ label, url }) => <li><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>)}</ul>
+</section>}

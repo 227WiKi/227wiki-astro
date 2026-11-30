@@ -1,0 +1,233 @@
+---
+import { ArrowRight, CalendarDays, User } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { Card, CardPanel } from "@/components/ui/card";
+import { defaultBlogCover } from "@/config/blog";
+import type { BlogPage, BlogPostMetadata } from "@/lib/blog";
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+import BlogEmptyState from "./BlogEmptyState.astro";
+import BlogMemberCard from "./BlogMemberCard.astro";
+import BlogPagination from "./BlogPagination.astro";
+import BlogPostGrid from "./BlogPostGrid.astro";
+
+interface BlogHomeMemberItem {
+  id: string;
+  nameJa: string;
+  nameZh?: string;
+  status: "active" | "graduated";
+  count: number;
+  photoUrl?: string;
+}
+
+interface BlogHomeArchiveYear {
+  year: string;
+  count: number;
+}
+
+interface Props {
+  featured: BlogPostMetadata | null;
+  recommendations: readonly BlogPostMetadata[];
+  firstPage: BlogPage;
+  members: readonly BlogHomeMemberItem[];
+  archives: readonly BlogHomeArchiveYear[];
+  urls?: BlogUrls;
+}
+
+const {
+  featured,
+  recommendations,
+  firstPage,
+  members,
+  archives,
+  urls = blogUrls,
+} = Astro.props;
+
+const activeMembers = members.filter((member) => member.status === "active");
+const quickMembers = (activeMembers.length > 0 ? activeMembers : members).slice(0, 6);
+const hasRecommendations = recommendations.length > 0;
+const featuredLinkLabel =
+  featured && !featured.title ? `${featured.author} ${featured.date} 博客文章` : undefined;
+const iconClass = "size-3.5 shrink-0 text-muted-foreground";
+---
+
+{firstPage.posts.length === 0 ? (
+  <BlogEmptyState message="目前还没有公开的博客文章。" urls={urls} />
+) : (
+  <div class="flex min-w-0 flex-col gap-10">
+    {(featured || hasRecommendations) && (
+      <div class:list={["grid min-w-0 gap-8 lg:gap-6", featured && hasRecommendations && "lg:grid-cols-2"]}>
+        {featured && (
+          <section aria-label="精选博文" class="flex min-w-0 flex-col">
+            <a
+              href={urls.post(featured.id)}
+              aria-label={featuredLinkLabel}
+              class="group flex min-w-0 flex-1 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+            >
+              <Card className="w-full min-w-0 transition-[border-color] duration-(--duration-fast) group-hover:border-foreground/20 motion-reduce:transition-none">
+                <CardPanel className="flex min-w-0 flex-col gap-4 p-4">
+                  <div class="-mx-2 -mt-2">
+                    <img
+                      data-blog-cover=""
+                      src={featured.cover ?? defaultBlogCover}
+                      alt=""
+                      width={1280}
+                      height={720}
+                      loading="eager"
+                      decoding="async"
+                      fetchpriority="high"
+                      class="block aspect-video w-full rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*2-1px))] object-cover object-center"
+                    />
+                  </div>
+                  {featured.title && (
+                    <h2
+                      lang="ja"
+                      title={featured.title}
+                      class="line-clamp-2 font-heading text-xl leading-7 font-semibold text-(--wiki-brand) underline-offset-4 group-hover:underline sm:text-2xl [overflow-wrap:anywhere]"
+                    >
+                      {featured.title}
+                    </h2>
+                  )}
+                  {featured.description && (
+                    <p lang="ja" class="line-clamp-3 text-sm leading-6 text-muted-foreground [overflow-wrap:anywhere]">
+                      {featured.description}
+                    </p>
+                  )}
+                  <dl class="mt-auto flex min-w-0 flex-wrap items-center gap-x-4 gap-y-1 text-sm leading-5 text-muted-foreground">
+                    <div class="flex min-w-0 items-center gap-2">
+                      <User aria-hidden="true" className={iconClass} />
+                      <dt class="sr-only">作者</dt>
+                      <dd lang="ja" title={featured.author} class="min-w-0 truncate">{featured.author}</dd>
+                    </div>
+                    <div class="flex min-w-0 items-center gap-2">
+                      <CalendarDays aria-hidden="true" className={iconClass} />
+                      <dt class="sr-only">日期</dt>
+                      <dd class="tabular-nums"><time datetime={featured.date}>{featured.date}</time></dd>
+                    </div>
+                  </dl>
+                </CardPanel>
+              </Card>
+            </a>
+          </section>
+        )}
+
+        {hasRecommendations && (
+          <section aria-label="推荐阅读" class="flex min-w-0 flex-col">
+            <Card className="min-w-0 flex-1">
+              <ol class="flex flex-1 flex-col divide-y px-4">
+                {recommendations.map((post) => (
+                  <li class="flex min-w-0 flex-1 items-center py-2">
+                    <a
+                      href={urls.post(post.id)}
+                      aria-label={post.title ? undefined : `${post.author} ${post.date} 博客文章`}
+                      class="group flex w-full min-w-0 items-center gap-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                    >
+                      <img
+                        data-blog-cover=""
+                        src={post.cover ?? defaultBlogCover}
+                        alt=""
+                        width={96}
+                        height={54}
+                        loading="lazy"
+                        decoding="async"
+                        class="aspect-video w-24 shrink-0 rounded-lg bg-muted object-cover"
+                      />
+                      <div class="flex min-w-0 flex-col gap-1">
+                        {post.title && (
+                          <h2 lang="ja" title={post.title} class="line-clamp-2 text-base leading-5 font-medium text-(--wiki-brand) underline-offset-4 transition-[color] duration-(--duration-fast) group-hover:underline motion-reduce:transition-none [overflow-wrap:anywhere]">
+                            {post.title}
+                          </h2>
+                        )}
+                        <dl class="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-1 text-sm leading-5 text-muted-foreground">
+                          <div class="flex min-w-0 items-center gap-2">
+                            <User aria-hidden="true" className={iconClass} />
+                            <dt class="sr-only">作者</dt>
+                            <dd lang="ja" title={post.author} class="min-w-0 truncate">{post.author}</dd>
+                          </div>
+                          <div class="flex min-w-0 items-center gap-2">
+                            <CalendarDays aria-hidden="true" className={iconClass} />
+                            <dt class="sr-only">日期</dt>
+                            <dd class="tabular-nums"><time datetime={post.date}>{post.date}</time></dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </Card>
+          </section>
+        )}
+      </div>
+    )}
+
+    {quickMembers.length > 0 && (
+      <section aria-labelledby="blog-home-members" class="flex min-w-0 flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <h2 id="blog-home-members" class="font-heading text-xl font-semibold tracking-tight sm:text-2xl">
+            成员博客
+          </h2>
+          <a
+            href={urls.members()}
+            aria-label="查看全部成员博客"
+            class={buttonVariants({ variant: "outline", size: "sm" })}
+          >
+            <span>查看全部</span>
+            <ArrowRight aria-hidden="true" className="size-3.5" />
+          </a>
+        </div>
+        <div class="grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {quickMembers.map((member) => <BlogMemberCard {...member} href={urls.member(member.id)} />)}
+        </div>
+      </section>
+    )}
+
+    {archives.length > 0 && (
+      <section aria-labelledby="blog-home-archives" class="flex min-w-0 flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <h2 id="blog-home-archives" class="font-heading text-xl font-semibold tracking-tight sm:text-2xl">
+            博客归档
+          </h2>
+          <a
+            href={urls.archives()}
+            aria-label="查看全部按月归档"
+            class={buttonVariants({ variant: "outline", size: "sm" })}
+          >
+            <span>查看全部</span>
+            <ArrowRight aria-hidden="true" className="size-3.5" />
+          </a>
+        </div>
+        <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
+          {archives.map((entry) => (
+            <li>
+              <a
+                href={urls.archive(entry.year)}
+                class="group flex items-center justify-between gap-2 rounded-xl border bg-card px-4 py-3 text-sm leading-5 transition-[border-color,background-color] duration-(--duration-fast) hover:border-foreground/20 hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none"
+              >
+                <span class="font-medium text-foreground transition-[color] duration-(--duration-fast) group-hover:text-(--wiki-brand) tabular-nums motion-reduce:transition-none">
+                  {entry.year} 年
+                </span>
+                <span class="text-muted-foreground tabular-nums">{entry.count} 篇</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section aria-labelledby="blog-home-latest" class="flex min-w-0 flex-col gap-4">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <h2 id="blog-home-latest" class="font-heading text-xl font-semibold tracking-tight sm:text-2xl">
+          最新博文
+        </h2>
+        <p class="tabular-nums text-sm text-muted-foreground">共 {firstPage.totalPosts} 篇</p>
+      </div>
+      <BlogPostGrid posts={firstPage.posts} urls={urls} />
+      <BlogPagination
+        currentPage={firstPage.currentPage}
+        totalPages={firstPage.totalPages}
+        hrefForPage={(page) => urls.home(page)}
+        label="最新博文分页"
+      />
+    </section>
+  </div>
+)}

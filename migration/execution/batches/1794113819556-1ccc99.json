@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/songs/single/7th-3.jpg",
+      "new_key": "music/singles/7th-single/artwork/editions/first-press/cover.jpg",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:47.317Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "ea50b695df8fdc8590881dec7c60f19fa251374c19cfb993d2bc1f3b7616e8d6",
+      "target_sha256": "ea50b695df8fdc8590881dec7c60f19fa251374c19cfb993d2bc1f3b7616e8d6",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 56525,
+      "source_metadata": {
+        "key": "photo/songs/single/7th-3.jpg",
+        "etag": "ee10af0234763e121a6cbb33cf84d64f",
+        "last_modified": "2026-09-16T02:50:37.493Z",
+        "size": 56525,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/7th-single/artwork/editions/first-press/cover.jpg",
+        "etag": "ee10af0234763e121a6cbb33cf84d64f",
+        "last_modified": "2026-11-08T04:56:49.460Z",
+        "size": 56525,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:50.631Z"
+    },
+    {
+      "old_key": "photo/songs/single/7th-2.jpg",
+      "new_key": "music/singles/7th-single/artwork/cover.jpg",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:47.317Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3bdeb609541ac9bbbb07733a80f156973a7536d5490159f2e41939022f776f83",
+      "target_sha256": "3bdeb609541ac9bbbb07733a80f156973a7536d5490159f2e41939022f776f83",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 61414,
+      "source_metadata": {
+        "key": "photo/songs/single/7th-2.jpg",
+        "etag": "ee7bea65be6acee3805cc7d865fd38e9",
+        "last_modified": "2026-09-16T02:50:37.552Z",
+        "size": 61414,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/7th-single/artwork/cover.jpg",
+        "etag": "ee7bea65be6acee3805cc7d865fd38e9",
+        "last_modified": "2026-11-08T04:56:49.663Z",
+        "size": 61414,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:50.888Z"
+    },
+    {
+      "old_key": "photo/songs/single/7th-4.jpg",
+      "new_key": "music/singles/7th-single/artwork/editions/regular/cover.jpg",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:47.317Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "dcc3aaf44c03c01577b8cdca69954562e231b12067c19939625fa3eb21ddc06d",
+      "target_sha256": "dcc3aaf44c03c01577b8cdca69954562e231b12067c19939625fa3eb21ddc06d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 62932,
+      "source_metadata": {
+        "key": "photo/songs/single/7th-4.jpg",
+        "etag": "c2d0e48df0893504012f632ab542f4cc",
+        "last_modified": "2026-09-16T02:50:38.126Z",
+        "size": 62932,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/7th-single/artwork/editions/regular/cover.jpg",
+        "etag": "c2d0e48df0893504012f632ab542f4cc",
+        "last_modified": "2026-11-08T04:56:49.825Z",
+        "size": 62932,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:51.093Z"
+    },
+    {
+      "old_key": "photo/songs/single/8th-1.webp",
+      "new_key": "music/singles/8th-single/artwork/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:47.317Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "52b38cb23964c995f8994884480cf284d9174b56fb770d986867d41a91ae6a30",
+      "target_sha256": "52b38cb23964c995f8994884480cf284d9174b56fb770d986867d41a91ae6a30",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 185244,
+      "source_metadata": {
+        "key": "photo/songs/single/8th-1.webp",
+        "etag": "c961f3789c7868783fa1897d8be8f0c6",
+        "last_modified": "2026-09-16T02:50:38.381Z",
+        "size": 185244,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/8th-single/artwork/cover.webp",
+        "etag": "c961f3789c7868783fa1897d8be8f0c6",
+        "last_modified": "2026-11-08T04:56:50.089Z",
+        "size": 185244,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:51.506Z"
+    },
+    {
+      "old_key": "photo/songs/single/8th-2.webp",
+      "new_key": "music/singles/8th-single/artwork/editions/limited-b/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:50.631Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3e7ebdc4ce3d1fb82723c2f9bad5249d2615cea191675f4a62d6faac2c0021ea",
+      "target_sha256": "3e7ebdc4ce3d1fb82723c2f9bad5249d2615cea191675f4a62d6faac2c0021ea",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 201384,
+      "source_metadata": {
+        "key": "photo/songs/single/8th-2.webp",
+        "etag": "96817b5756b79880599acf5836a27be2",
+        "last_modified": "2026-09-16T02:50:38.544Z",
+        "size": 201384,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/8th-single/artwork/editions/limited-b/cover.webp",
+        "etag": "96817b5756b79880599acf5836a27be2",
+        "last_modified": "2026-11-08T04:56:53.117Z",
+        "size": 201384,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:54.344Z"
+    },
+    {
+      "old_key": "photo/songs/single/8th-3.webp",
+      "new_key": "music/singles/8th-single/artwork/editions/first-press/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:50.888Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "ea38d0e8f7f9eb3c32ed44a24d06a457b47e95d53985e379aaac4e507fcf7fde",
+      "target_sha256": "ea38d0e8f7f9eb3c32ed44a24d06a457b47e95d53985e379aaac4e507fcf7fde",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 297904,
+      "source_metadata": {
+        "key": "photo/songs/single/8th-3.webp",
+        "etag": "3de15d4bfb7e64cfb3dea296a66339f9",
+        "last_modified": "2026-09-16T02:50:38.421Z",
+        "size": 297904,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/8th-single/artwork/editions/first-press/cover.webp",
+        "etag": "3de15d4bfb7e64cfb3dea296a66339f9",
+        "last_modified": "2026-11-08T04:56:53.431Z",
+        "size": 297904,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:54.719Z"
+    },
+    {
+      "old_key": "photo/songs/single/8th-4.webp",
+      "new_key": "music/singles/8th-single/artwork/editions/regular/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:51.093Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7c2f7e398f77d5fa5bd4f2b0ce9fbcf8e3914c905bfaa5c1e188b9dd5b7d3627",
+      "target_sha256": "7c2f7e398f77d5fa5bd4f2b0ce9fbcf8e3914c905bfaa5c1e188b9dd5b7d3627",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 327242,
+      "source_metadata": {
+        "key": "photo/songs/single/8th-4.webp",
+        "etag": "8567b960921f6dab70ee1e3e8f5d0ad0",
+        "last_modified": "2026-09-16T02:50:39.334Z",
+        "size": 327242,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/8th-single/artwork/editions/regular/cover.webp",
+        "etag": "8567b960921f6dab70ee1e3e8f5d0ad0",
+        "last_modified": "2026-11-08T04:56:53.699Z",
+        "size": 327242,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:55.161Z"
+    },
+    {
+      "old_key": "photo/songs/single/9th-1.webp",
+      "new_key": "music/singles/9th-single/artwork/editions/limited-a/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:51.506Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c1227f8a10eed9ecc282c6a56ef798cc1894efc8234e93e6792a04a77fcf5046",
+      "target_sha256": "c1227f8a10eed9ecc282c6a56ef798cc1894efc8234e93e6792a04a77fcf5046",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 489520,
+      "source_metadata": {
+        "key": "photo/songs/single/9th-1.webp",
+        "etag": "775d1b61b2b645f15f06bee2805f1ae2",
+        "last_modified": "2026-09-16T02:50:39.197Z",
+        "size": 489520,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/9th-single/artwork/editions/limited-a/cover.webp",
+        "etag": "775d1b61b2b645f15f06bee2805f1ae2",
+        "last_modified": "2026-11-08T04:56:54.146Z",
+        "size": 489520,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:55.462Z"
+    },
+    {
+      "old_key": "photo/songs/single/9th-3.webp",
+      "new_key": "music/singles/9th-single/artwork/editions/first-press/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:54.719Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "ae881d838040acd8eebd9855f9928930ac6d896d68c3461fdb0b195f0d3b616c",
+      "target_sha256": "ae881d838040acd8eebd9855f9928930ac6d896d68c3461fdb0b195f0d3b616c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 436520,
+      "source_metadata": {
+        "key": "photo/songs/single/9th-3.webp",
+        "etag": "3be41648a490218a986b8d3aeaee55a3",
+        "last_modified": "2026-09-16T02:50:40.118Z",
+        "size": 436520,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/9th-single/artwork/editions/first-press/cover.webp",
+        "etag": "3be41648a490218a986b8d3aeaee55a3",
+        "last_modified": "2026-11-08T04:56:57.332Z",
+        "size": 436520,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:58.646Z"
+    },
+    {
+      "old_key": "photo/songs/single/9th-2.webp",
+      "new_key": "music/singles/9th-single/artwork/editions/limited-b/cover.webp",
+      "bucket": "227wiki",
+      "batch": "B24",
+      "started_at": "2026-11-08T04:56:54.344Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "947679cc25b921376c8d7c1caea51cdba82cfee91a05c338e089d4e2cc2a032c",
+      "target_sha256": "947679cc25b921376c8d7c1caea51cdba82cfee91a05c338e089d4e2cc2a032c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 416388,
+      "source_metadata": {
+        "key": "photo/songs/single/9th-2.webp",
+        "etag": "60e8e7eb123afde14e060eee79621297",
+        "last_modified": "2026-09-16T02:50:39.531Z",
+        "size": 416388,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "music/singles/9th-single/artwork/editions/limited-b/cover.webp",
+        "etag": "60e8e7eb123afde14e060eee79621297",
+        "last_modified": "2026-11-08T04:56:57.289Z",
+        "size": 416388,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:56:58.858Z"
+    }
+  ]
+}

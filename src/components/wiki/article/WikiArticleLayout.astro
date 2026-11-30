@@ -2,9 +2,10 @@
 // Composition only: the caller owns routing, headings, and entity data.
 interface Props {
   infoboxWidth?: "default" | "wide";
+  infoboxPlacement?: "before-content" | "after-content";
 }
 
-const { infoboxWidth = "default" } = Astro.props;
+const { infoboxWidth = "default", infoboxPlacement = "before-content" } = Astro.props;
 const hasContext = Astro.slots.has("context");
 const hasInfobox = Astro.slots.has("infobox");
 const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
@@ -17,9 +18,10 @@ const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
   <div class="article-header min-w-0 flex flex-col gap-6">
     <slot name="header" />
   </div>
-  {hasInfobox && <div class="article-infobox min-w-0"><slot name="infobox" /></div>}
+  {hasInfobox && infoboxPlacement === "before-content" && <div class="article-infobox min-w-0"><slot name="infobox" /></div>}
   {hasContext && <div class="article-context min-w-0"><slot name="context" /></div>}
   <div class="article-main min-w-0"><slot /></div>
+  {hasInfobox && infoboxPlacement === "after-content" && <div class="article-infobox min-w-0"><slot name="infobox" /></div>}
 </div>
 <slot name="toc" />
 

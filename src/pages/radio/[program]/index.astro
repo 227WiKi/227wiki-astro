@@ -1,0 +1,49 @@
+---
+import { render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import WikiArticle from "@/components/wiki/WikiArticle.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import FloatingTOC from "@/components/wiki/article/FloatingTOC.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import ProgramHeader from "@/components/wiki/tv/ProgramHeader.astro";
+import TVReferences from "@/components/wiki/tv/TVReferences.astro";
+import RadioHosting from "@/components/wiki/radio/RadioHosting.astro";
+import RadioProgramInfobox from "@/components/wiki/radio/RadioProgramInfobox.astro";
+import RadioEpisodeCards from "@/components/wiki/radio/RadioEpisodeCards.astro";
+import { buttonVariants } from "@/components/ui/button";
+import { loadRadioContent } from "@/lib/radio-content";
+import { radioProgramHref, radioEpisodeIndexHref, radioProgramEpisodes } from "@/lib/radio";
+interface Props { program: CollectionEntry<"radioPrograms">; }
+export async function getStaticPaths() { const { programs } = await loadRadioContent(); return programs.map((program) => ({ params: { program: program.id }, props: { program } })); }
+const { program } = Astro.props;
+const { data } = program;
+const content = await loadRadioContent();
+const episodes = radioProgramEpisodes(content.episodes, program.id);
+const related = content.programs.filter(({ id }) => data.relatedPrograms.includes(id));
+const { Content, headings } = await render(program);
+const toc = [{ slug: "overview", text: "节目简介", depth: 2 }, ...headings, ...(data.hosts.length || data.castNote ? [{ slug: "hosting", text: "主持与出演", depth: 2 }] : []), { slug: "episodes", text: "分期", depth: 2 }, ...(data.references.length || data.officialUrl ? [{ slug: "references", text: "参考资料与官方链接", depth: 2 }] : []), { slug: "program-details", text: "节目资料", depth: 2 }];
+---
+<BaseLayout title={data.titleJa} description={data.summary} wide>
+  <WikiArticleLayout infoboxPlacement="after-content">
+    <ContextNav slot="context" title="广播节目" collapsedLabel="浏览其他节目" items={content.programs.map(({ id, data }) => ({ label: data.titleJa, href: radioProgramHref(id), current: id === program.id }))} />
+    <Fragment slot="header"><Breadcrumbs items={[{ label: "Radio", href: "/radio/" }, { label: data.titleJa }]} />{data.logo ? <ProgramHeader title={data.titleJa} logo={data.logo} /> : <PageHeader title={data.titleJa} lang="ja" />}</Fragment>
+    <RadioProgramInfobox slot="infobox" program={program} related={related} />
+    <WikiArticle>
+      <section aria-labelledby="overview"><h2 id="overview">节目简介</h2><p>{data.summary}</p><Content /></section>
+      <RadioHosting program={program} members={content.members} />
+      <section aria-labelledby="episodes"><h2 id="episodes">分期</h2>
+        {episodes.length ? <RadioEpisodeCards episodes={episodes.slice(0, 4)} members={content.members} /> : <p>暂无分期资料。</p>}
+        <p><a data-radio-browse class={buttonVariants({ variant: "outline" })} href={radioEpisodeIndexHref(program.id)}>浏览全部分期</a></p>
+      </section>
+      <TVReferences references={data.references} officialUrl={data.officialUrl} />
+    </WikiArticle>
+    <FloatingTOC slot="toc" headings={toc} />
+  </WikiArticleLayout>
+</BaseLayout>
+<style>
+  #overview { margin-block-start: 0; }
+  a[data-radio-browse] { color: var(--foreground); text-decoration: none; }
+  a[data-radio-browse]:focus-visible { outline: none; }
+</style>

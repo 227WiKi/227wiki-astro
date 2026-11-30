@@ -6,12 +6,12 @@ releaseNumber: 16
 releaseDate: "2026-04-22"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/16th-1.jpg
+cover: music/singles/16th-single-cover.jpg
 editions:
   - id: limited-a
     name: 完全生産限定盤 Type-A
     catalogNumber: SRCL-13650〜13652
-    cover: photo/songs/single/16th-1.jpg
+    cover: music/singles/16th-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -44,7 +44,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤 Type-B
     catalogNumber: SRCL-13653〜13655
-    cover: photo/songs/single/16th-2.jpg
+    cover: music/singles/16th-single-limited-b-cover.jpg
     audioDiscs:
       - label: CD (Disc 1)
         tracks:
@@ -88,7 +88,7 @@ editions:
   - id: limited-first-press
     name: 初回仕様限定盤
     catalogNumber: SRCL-13657〜13658
-    cover: photo/songs/single/16th-3.jpg
+    cover: music/singles/16th-single-limited-first-press-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -121,7 +121,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-13656
-    cover: photo/songs/single/16th-4.jpg
+    cover: music/singles/16th-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

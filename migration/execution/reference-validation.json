@@ -1,0 +1,276 @@
+{
+  "reference_occurrences": 291,
+  "avatar_bindings": 15,
+  "files": [
+    {
+      "file": "src/content/live-events/2018/2018-warikirenai-live-shampoo.md",
+      "before_sha256": "874c2faede15275e84ce65f654f3ca0b290c89d833cae4c3ea356101fe9b97c8",
+      "after_sha256": "4233ff99c616d5c568223d99a0134dbd80ac4fd8faec1b758fa7c9c6036e509f"
+    },
+    {
+      "file": "src/content/live-events/2019/2019-birthday-event.md",
+      "before_sha256": "cfb54d7bc5ec70842cd6d7a9f5ed246aa5f9ca595e2454b872ebd33b594461e5",
+      "after_sha256": "8553db7f98f54c95a2411cb841cf82100e7d9b17e5ac7d8989dfa59aa00e39b4"
+    },
+    {
+      "file": "src/content/live-events/2020/2020-anniversary-live.md",
+      "before_sha256": "f5f999e0ae34debf3f04c94c9617ba48785620ed44f0d45d5dae9dd8a05d18e6",
+      "after_sha256": "d7d3ce0e8cf374089bf8b1b6a17a38a38571c44caae8f8936b9cc43b0aef135a"
+    },
+    {
+      "file": "src/content/live-events/2020/2020-live-11.md",
+      "before_sha256": "d280bc49179f324752c50ff44f68ffa23f25c803ea65b14e17d98eb565e45060",
+      "after_sha256": "2f6cc010b9242abda303b9f6bc6e7193ab4b0fea7b65b9d16219e94396b8d8d7"
+    },
+    {
+      "file": "src/content/live-events/2020/2020-muzui-release-special-live.md",
+      "before_sha256": "edbf3eea2e460a671268eb64c78de0012e86789e5537bc94f9e641bdd67f91ee",
+      "after_sha256": "a7afdd959d4a90e4321b11fd4287c226da746266b833113552127f4636ccbb80"
+    },
+    {
+      "file": "src/content/live-events/2021/2021-1st-album-release-tour.md",
+      "before_sha256": "c979fcdf015c9a57730d47b62c08149d7b62325a133846f85dee55576020076d",
+      "after_sha256": "9b10c8cc3b02d7b1ab3f87b7c05c23ccafaefb76f46228ad9a592bf2e5d654b5"
+    },
+    {
+      "file": "src/content/live-events/2021/2021-boku-ga-motteru-mono-nara-release-live.md",
+      "before_sha256": "a5226509709a2bb061b21f2a54d457610baec7794c7d3eb5076d0b511fbaaae1",
+      "after_sha256": "af365ebe335b09c79f154e220c41ce9ccdfac4023833466a875e8020dbaff4a5"
+    },
+    {
+      "file": "src/content/live-events/2021/2021-mission-paradise.md",
+      "before_sha256": "548d59c2166069fb77e30a95048324e5edb9c3be52039ab13b32020f47963444",
+      "after_sha256": "6e5eb3c0c609c7d417d738503e254d36210fb115c217336e4ea1be925aa14acd"
+    },
+    {
+      "file": "src/content/members/aina.md",
+      "before_sha256": "5b6f1652e795ee060347c3bdee9a5708dcd6619809ab7e8c6751d7f8f6f9a51e",
+      "after_sha256": "b33864feb34a11bc4be93e4fea645781ae84baf34c7b370335f59d4d920da41f"
+    },
+    {
+      "file": "src/content/members/alice.md",
+      "before_sha256": "10ec5e24d7b2696cb7863dd03f7eb34cdd97426df57c882691bff3280fc53879",
+      "after_sha256": "5b893b6aa478a17570a2dc6bd3441ed5b65911350b85cc464c4f3e26780fc4e7"
+    },
+    {
+      "file": "src/content/members/chiharu.md",
+      "before_sha256": "ad75bb58cde8e6575881f2173f7b43a9911b84ea3aa2a5be00b6d7411b3d094c",
+      "after_sha256": "a2e583f2ade5d0209bf6009b61056843d1559edff3bd7fdccda7c2f3c9800d46"
+    },
+    {
+      "file": "src/content/members/emma.md",
+      "before_sha256": "11c162a9753a2eddf2c4a266535a9fb14de6c8ee0a6eba96ab1be96ee0cd9ecd",
+      "after_sha256": "1a5950127ed15e86da109733462e8681f8e41b2bd5786b75a8eb0a15cbaa94b6"
+    },
+    {
+      "file": "src/content/members/haruka.md",
+      "before_sha256": "e258e470ea0813d5031b2850f212a14de111c9b4314db507729f03bf03937c14",
+      "after_sha256": "fd2b6f44144bac64a35eca07dec21bd3f04ec4c0e98ec5f66a11603cd37dd6c9"
+    },
+    {
+      "file": "src/content/members/iko.md",
+      "before_sha256": "b23af0ff10044e846a1fad8fb8daf2201e034f319e8ec78540e0c03fdd9c84d6",
+      "after_sha256": "3a8a7a80317a4343e64ac2f93b52766c801724a9010fcc94ba8c93d32b4e5434"
+    },
+    {
+      "file": "src/content/members/julie.md",
+      "before_sha256": "75d008d7e4c96d51ed141701cdbaa361aa528ec95796e86d0161d81146f1bdaf",
+      "after_sha256": "dbeb2e4097e65f4704287fb2a577160edddc09df6ff78a714f5d4fdb79cc5787"
+    },
+    {
+      "file": "src/content/members/kanae.md",
+      "before_sha256": "0838682606b876931167b2e27480864c4f6bdb04e367a43779160f85c8d3434e",
+      "after_sha256": "3b90043e12ffc88d2aab8abfddd5b8cbd3c50f955fe29d214f027bb6c0a0acf0"
+    },
+    {
+      "file": "src/content/members/luna.md",
+      "before_sha256": "93122026805d4cfc8a897157e3d1ca350d3e8bcbcdd26702ce3b651491a62643",
+      "after_sha256": "1edb9e13990b3efe948690ea5a06d7e49d9b7cb94e66af4d956edc8f0d2505b0"
+    },
+    {
+      "file": "src/content/members/mana.md",
+      "before_sha256": "8308c4c69e026faee095c67f62d8415d10784ebf60ca76e6c0f613a4913498cf",
+      "after_sha256": "a0f71b95c929328cf8e7857489212028950a24c763d34431a830bcb189d8ad45"
+    },
+    {
+      "file": "src/content/members/mao.md",
+      "before_sha256": "e3861d193806af8e51198fd017f4ce678552fccfa82fed5ba4d4bf589c69ead3",
+      "after_sha256": "9f9d0dd672d7d2a42a419c52d910a5deb27222922eacde4407b9ebb219254d45"
+    },
+    {
+      "file": "src/content/members/minami.md",
+      "before_sha256": "d1a1570d4893743edb3535b40a260a03383d59ae493ba2eea7a09f3243345c82",
+      "after_sha256": "4e3473f5e5bbc7e339b59bc169af71ab8e4926338fb325879ccbf699e4a4308c"
+    },
+    {
+      "file": "src/content/members/mirei.md",
+      "before_sha256": "c63ce2d398138df9c572b918f8651843ef4d9887d4ac4d1519d5c502041f1a47",
+      "after_sha256": "5d67254d068a08d4808c220dfd1c92e924336348d2f0e6c3c6cd92215b425355"
+    },
+    {
+      "file": "src/content/members/misaki.md",
+      "before_sha256": "e8a015440a8f2783188a0567ef157f045549fa6d5b1cf89d4c019a8ba31da382",
+      "after_sha256": "778673f556996a706d2aae4aa4903b05ffd65d1496893a3eddb91f8dca8f3ec5"
+    },
+    {
+      "file": "src/content/members/mizuha.md",
+      "before_sha256": "71db5142705f7fcb5cf0c878855ee49523bbae833f6949770199810840ba3789",
+      "after_sha256": "c5a40df1b0d7d6716d611274f01916ef3f8128f4c35ec235874bb812e31f6b4e"
+    },
+    {
+      "file": "src/content/members/moe.md",
+      "before_sha256": "fe46bc6156a0a8c376fa55d32d96e48b6aafc4dafb826a0fa83e8bb39b81267c",
+      "after_sha256": "58b32b91454d1bc516d7ce0f32139e643041b3e62ff447cccece096a86e0b469"
+    },
+    {
+      "file": "src/content/members/nagomi.md",
+      "before_sha256": "0a407f79e16ee5fa488cf5872c183c822773891aa62d7278da041a238e1fb4be",
+      "after_sha256": "b8c4229bb7082229bc88e1ed16de03ee82ebe2a8f74c88354d06fbca923c5e21"
+    },
+    {
+      "file": "src/content/members/nao.md",
+      "before_sha256": "f55f26cc0e65047602c50ccb46d8018c07dcff7626d4656c2797c3e3ef8959d0",
+      "after_sha256": "b4972c704c6d01a12d34d1301e347ad2c0397624fea22f71d7d44d30768a29e3"
+    },
+    {
+      "file": "src/content/members/oto.md",
+      "before_sha256": "ccfd3d6671765c5f9869522dac594aec6fad30c0916c4aa609650bd808a46a1f",
+      "after_sha256": "aeed203b39daa579916fd6ee63ef9618781fd88beff345234a54a9575dfbb18c"
+    },
+    {
+      "file": "src/content/members/reina.md",
+      "before_sha256": "8ff56915de4c40dcb32f903a1407c793a3748024dfcff82253fcbdf48b98d490",
+      "after_sha256": "b0f48fe0ac8c5bb9a006085ec6bb80f30cea706f671e4ad5622a6452c3f268a8"
+    },
+    {
+      "file": "src/content/members/rino.md",
+      "before_sha256": "3c46ec1da10a8782ce76be2827f39b1e7c871b9e27e2fea9240d9068b4457f9a",
+      "after_sha256": "9f803feca7daf9e59c3d9910db1259fac3615445465b88dd924b7aef70b8fb73"
+    },
+    {
+      "file": "src/content/members/ruri.md",
+      "before_sha256": "19a0b999e6838548d5e3337493d1fb3565d9c29fff405b06ec1d5d168b2c1c24",
+      "after_sha256": "d5a764fe8cbbb8f9cff373a4caf17af4710a33f245348d2058d55a25dbc1bfd7"
+    },
+    {
+      "file": "src/content/members/sally.md",
+      "before_sha256": "3cc930ee8c25b81b34c8771b712a46cbf3497dfddd5acaf2adc228623f05cf60",
+      "after_sha256": "d2152f4b3e49731769a8ef9c390f0e854d33fa25b5417a9c7effe4bdcbefe0bb"
+    },
+    {
+      "file": "src/content/members/satsuki.md",
+      "before_sha256": "0f5346e764ff1d3f88dd7f6cb1fed260a3e1aa8abcce94f4aff886ecd2408c6a",
+      "after_sha256": "d8ff715bdd9b1b4ae1bff687a19cc9be9b4628a5308787fe77ae919c9a7ebf7d"
+    },
+    {
+      "file": "src/content/members/uta.md",
+      "before_sha256": "67e5307d1a7c19e9893ec646bc180553d6db2de76ee49110a2cdd9d95f84aa0f",
+      "after_sha256": "7da460173749800bdb25d43076b5ab94af971679b91c1ff89c1b4ed1ba1ea270"
+    },
+    {
+      "file": "src/content/releases/10th-single.md",
+      "before_sha256": "4079bd4f98a0c43b236349357b348e9ba2d9731aacf2d3708c12a0d4a1058517",
+      "after_sha256": "29fd3e9f6c7a79d8e7d7271cdb99d544f96943e30f2d362f4fc0daf363a02a2b"
+    },
+    {
+      "file": "src/content/releases/11th-single.md",
+      "before_sha256": "2d1eaccf13d2407671c0166c81f080e489674dd32d995ea914eb920127c0b44d",
+      "after_sha256": "31eb385ff4606cc14f972d475042a33f5df2f54a1cfcf4265aeb0a2e6a83161a"
+    },
+    {
+      "file": "src/content/releases/12th-single.md",
+      "before_sha256": "668ed4da4b30e46eb9c62b0f2d44452885b059e5ef660c52631c4f8a91832ab2",
+      "after_sha256": "6ff6e572b75656cf2c6fc36807bd86d51a85b417d6926a3d04c8d060ce9aafbe"
+    },
+    {
+      "file": "src/content/releases/13th-single.md",
+      "before_sha256": "aa86e7b7ada1f443af73f9048988bb427f6369cb03da5f86f5607c92c0df93b5",
+      "after_sha256": "0191f3b06860f4e32e64d1d81ee32bec161c53815ed76bf4e7bd6581bccf7057"
+    },
+    {
+      "file": "src/content/releases/14th-single.md",
+      "before_sha256": "0c85b2690e28b979a6d400fac7d28efd58c4c9613da50da76c782a48d5e2ea42",
+      "after_sha256": "951378a22b1ce8e457a27c39db9c5c81a68b1c0632f9d32f4f78ac4f8ab42bc3"
+    },
+    {
+      "file": "src/content/releases/15th-single.md",
+      "before_sha256": "84cb6bd8d6dd0a0658c1fe0eafa55ada5a6672d07215ed2ac1e706e08a7be9af",
+      "after_sha256": "e3d84720e2657b2b7ba9d668282a9662027988204069b134f44d2dfabddc79f7"
+    },
+    {
+      "file": "src/content/releases/16th-single.md",
+      "before_sha256": "febf6417c1055a106bd41cc5119413fb614803fbe5d20d8b7d7b7a9eecbd9cc7",
+      "after_sha256": "a5f22f142c4f1d2d2a50997711dea4535b902e799e591193d91091123122fcf9"
+    },
+    {
+      "file": "src/content/releases/1st-album.md",
+      "before_sha256": "8c64c21b20cc13e9703cd8d3513ed708211ad170d949952407f54b6ddc2ae811",
+      "after_sha256": "76d75b3bb61f380d20b66a73f2493756713be94faaeff7f45b7588f55d9d658c"
+    },
+    {
+      "file": "src/content/releases/1st-single.md",
+      "before_sha256": "ba1d4968197de5cc54d5f00892368e9da1822fa05faa01fd9676f85d369f15bf",
+      "after_sha256": "0847c5ca0c01274b12f8b06ecf40b18803fbf1e926ca3350413e65b1465f4872"
+    },
+    {
+      "file": "src/content/releases/2nd-album.md",
+      "before_sha256": "ba063701a8404626f25587e24cc0c46fabf279d95bd785bef9b269c33396489b",
+      "after_sha256": "c074717c1545dc6ff6c9114b54fa7d36c916c5b66d3af48a2c8ceb704e1a4791"
+    },
+    {
+      "file": "src/content/releases/2nd-single.md",
+      "before_sha256": "e429b0e895e498ed03f9fb84ff68e9f25f48d80c811c109b53157efdc335e4a8",
+      "after_sha256": "7bbb90e7e487ab0e29f223470d798b89b0b5671fbc965171ca3aec8699a808f2"
+    },
+    {
+      "file": "src/content/releases/3rd-album.md",
+      "before_sha256": "59eb60715228a5e658c4477893ccf43541c013bb530f0dcbb6a02c4f6a09354d",
+      "after_sha256": "1ff90f5fba24f5b6906498391d097d0ad0658714dae3eb87c75ab1edc5f4498b"
+    },
+    {
+      "file": "src/content/releases/3rd-single.md",
+      "before_sha256": "214ed45a6cea39e8fd9da7d61de20a682ab15761b8c98398b152f856bcddfd0f",
+      "after_sha256": "4ba53e7816de3513858b174fb352dea5e60050ad4b59ebf2221fc43703f8e488"
+    },
+    {
+      "file": "src/content/releases/4th-single.md",
+      "before_sha256": "62b38e63680e6b632470799cef8e97838e717978d786f1f1e53fdbe21f47e468",
+      "after_sha256": "01e0d10bf065703ff9bba4f2e880181012c0c4c65dfdecb6c40c772ee3dc703d"
+    },
+    {
+      "file": "src/content/releases/5th-single.md",
+      "before_sha256": "6ea0eeb985853da36d0f20fbd4b76d0aedd5a106917a141268de7d4e26a0d40b",
+      "after_sha256": "e6a09e0cd0a1dfd907d0cc31f793b7620dd05f77966302d5e064c768747026fe"
+    },
+    {
+      "file": "src/content/releases/6th-single.md",
+      "before_sha256": "ca9b507e4cba832f50b2975a2bce380dfb79ecf7151e5803c770b08ff6bd4320",
+      "after_sha256": "65167065e83657e15534c09b9fc94e9795e3b3c920e18dc16809630fd713f0b2"
+    },
+    {
+      "file": "src/content/releases/7th-single.md",
+      "before_sha256": "28dd568cde37b360e0ec137fd4fa46f6d30e4169b578ee85341a591dbd67307f",
+      "after_sha256": "c0188c47421a9c41f9dd8d89c9f870528ab4d8f331fbed42d81efa3b5e5a4c15"
+    },
+    {
+      "file": "src/content/releases/8th-single.md",
+      "before_sha256": "92f25fee052399f4031f7aaa069d4e11bf04fa95c9a0eda3bcee940534e7f2be",
+      "after_sha256": "02dcb648c6baa3635afe55fb810ba30f5c94f87942a4b89051f857d149a7c0a2"
+    },
+    {
+      "file": "src/content/releases/9th-single.md",
+      "before_sha256": "9f817b9009b5cc34ad147dd51b2d68e963eda094b6eaf9aa102cc47f18dcd634",
+      "after_sha256": "cf6d3a9b399f0084d947ab48fd587d00a7baf32c73fbcdbca2f417d93169d158"
+    },
+    {
+      "file": "src/config/member-avatars.ts",
+      "before_sha256": "f0e431bd65055558aa3697091cf3887e45397bf873630e6e5cbbd24219cdf744",
+      "after_sha256": "cfda877e35f10cbc413a5afc7705497cd54c5bdb5f38dbea4e0d4aa8337369c3"
+    },
+    {
+      "file": "src/lib/member-avatars.ts",
+      "before_sha256": "30f3437137750d269c0aa3edcf735c1267dd2ab6c1529358a6d4844190610f6f",
+      "after_sha256": "f3e4b0f8c5e208fac0ffa13c1bb95343057a88dd635f4784c54da97dce6f5e3e"
+    }
+  ]
+}

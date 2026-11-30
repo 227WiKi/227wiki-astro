@@ -1,0 +1,51 @@
+---
+import { buttonVariants } from "@/components/ui/button";
+import { Card, CardPanel } from "@/components/ui/card";
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+
+export interface BlogEmptyAction {
+  label: string;
+  href: string;
+  variant?: "default" | "outline" | "secondary" | "ghost";
+}
+
+interface Props {
+  title?: string;
+  message: string;
+  actions?: readonly BlogEmptyAction[];
+  urls?: BlogUrls;
+}
+
+const {
+  title,
+  message,
+  actions,
+  urls = blogUrls,
+} = Astro.props;
+
+const resolvedActions: readonly BlogEmptyAction[] =
+  actions && actions.length > 0
+    ? actions
+    : [
+        { label: "浏览博文", href: urls.home(), variant: "outline" },
+        { label: "浏览成员", href: urls.members(), variant: "ghost" },
+      ];
+---
+
+<Card>
+  <CardPanel className="flex flex-col gap-4 p-6">
+    {title && <h2 class="font-heading text-lg font-semibold text-foreground">{title}</h2>}
+    <p class="text-sm leading-6 text-muted-foreground">{message}</p>
+    <slot />
+    <div class="flex flex-wrap items-center gap-2">
+      {resolvedActions.map((action) => (
+        <a
+          href={action.href}
+          class={buttonVariants({ variant: action.variant ?? "outline", size: "sm" })}
+        >
+          {action.label}
+        </a>
+      ))}
+    </div>
+  </CardPanel>
+</Card>

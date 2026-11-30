@@ -3,11 +3,12 @@ import "@/styles/wiki-surfaces.css";
 
 interface Props {
   label: string;
+  scroll?: "panel" | "page";
 }
-const { label } = Astro.props;
+const { label, scroll = "panel" } = Astro.props;
 ---
 
-<aside aria-label={label} class="infobox flex min-w-0 flex-col gap-5 rounded-2xl border bg-card p-5 text-card-foreground shadow-xs [overflow-wrap:anywhere]">
+<aside aria-label={label} data-scroll={scroll} class="infobox flex min-w-0 flex-col gap-5 rounded-2xl border bg-card p-5 text-card-foreground shadow-xs [overflow-wrap:anywhere]">
   <slot />
 </aside>
 
@@ -17,7 +18,7 @@ const { label } = Astro.props;
   }
 
   @media (min-width: 48rem) {
-    .infobox {
+    .infobox[data-scroll="panel"] {
       position: sticky;
       top: var(--article-sticky-top, 6rem);
       max-height: calc(100dvh - var(--article-sticky-top, 6rem) - 1.5rem);

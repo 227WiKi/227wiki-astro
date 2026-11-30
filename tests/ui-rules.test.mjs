@@ -3,11 +3,108 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 
-/** Files that follow docs/ui-rules.md. Add a file here when you bring it into line. */
+/** Files covered by source checks; inherited styles and rendered layout still need review. */
 export const RULED_FILES = [
+  "src/pages/web/index.astro",
+  "src/pages/web/[program]/index.astro",
+  "src/pages/web/[program]/episodes/index.astro",
+  "src/components/wiki/web/WebEpisodeList.astro",
+  "src/components/wiki/web/WebEpisodeCards.astro",
+  "src/components/wiki/web/WebPerson.astro",
+  "src/components/wiki/program/ProgramCard.tsx",
+  "src/components/wiki/program/ProgramIndex.astro",
+  "src/components/wiki/program/EpisodeBrowser.astro",
+  "src/components/wiki/program/EpisodeSelect.tsx",
+  "src/components/wiki/program/EpisodeCard.astro",
+  "src/components/wiki/program/EpisodeGrid.astro",
+  "src/components/wiki/program/MediaLinks.astro",
+  "src/pages/anime/index.astro",
+  "src/pages/anime/[work]/index.astro",
+  "src/components/wiki/anime/AnimeWorkCard.tsx",
+  "src/components/wiki/anime/AnimeInfobox.astro",
+  "src/components/wiki/anime/AnimeEpisodeCard.astro",
+  "src/components/wiki/anime/AnimeEpisodeCards.astro",
+  "src/components/wiki/anime/AnimeMusic.astro",
+  "src/components/wiki/anime/AnimeStaffCast.astro",
+  "src/pages/radio/index.astro",
+  "src/pages/radio/[program]/index.astro",
+  "src/pages/radio/[program]/episodes/index.astro",
+  "src/components/wiki/radio/RadioEpisodeCard.astro",
+  "src/components/wiki/radio/RadioEpisodeCards.astro",
+  "src/components/wiki/radio/RadioProgramCard.tsx",
+  "src/components/wiki/radio/RadioProgramInfobox.astro",
+  "src/components/wiki/radio/RadioEpisodeBrowser.astro",
+  "src/components/wiki/radio/RadioPeople.astro",
+  "src/components/wiki/radio/RadioHosting.astro",
+  "src/pages/tv/index.astro",
+  "src/components/wiki/tv/TVProgramCard.tsx",
+  "src/pages/tv/[program]/index.astro",
+  "src/pages/tv/[program]/episodes/index.astro",
+  "src/components/wiki/article/ContextNav.astro",
+  "src/pages/tv/[program]/episodes/[episode].astro",
+  "src/pages/tv/[program]/seasons/[season].astro",
+  "src/components/wiki/tv/AppearanceList.astro",
+  "src/components/wiki/tv/ProgramHeader.astro",
+  "src/components/wiki/tv/ProgramInfobox.astro",
+  "src/components/wiki/tv/EpisodeCard.astro",
+  "src/components/wiki/tv/EpisodeCards.astro",
+  "src/components/wiki/tv/SeasonCard.astro",
+  "src/components/wiki/tv/SeasonCards.astro",
+  "src/components/wiki/tv/EpisodeBrowser.astro",
+  "src/components/wiki/tv/TVRedirect.astro",
+  "src/components/wiki/tv/TVReferences.astro",
+  "src/components/wiki/release/EditionSection.astro",
+  "src/components/wiki/release/TrackList.astro",
+  "src/components/wiki/release/BonusMediaList.astro",
+  "src/components/wiki/release/MediaContentsTable.astro",
+  "src/components/wiki/song/LyricsSection.astro",
+  "src/pages/discography/songs/[slug].astro",
+  "src/components/wiki/song/ListeningLinks.astro",
+  "src/components/wiki/common/SectionCard.astro",
+  "src/components/wiki/release/ReleaseInfobox.astro",
+  "src/components/wiki/song/SongInfobox.astro",
+  "src/components/wiki/live/LiveInfobox.astro",
+  "src/components/wiki/live/LiveEventCard.tsx",
+  "src/components/wiki/common/PageHeader.astro",
+  "src/components/site/StaticHeaderNav.astro",
+  "src/components/wiki/member/VoiceSampleReferences.astro",
   "src/components/wiki/song/SongLiveHistory.astro",
   "src/components/wiki/song/SongLiveHistoryYear.astro",
   "src/components/wiki/song/SongLiveCard.tsx",
+  "src/components/wiki/song/SongReleaseList.astro",
+  "src/components/wiki/song/SongReleaseCard.tsx",
+  "src/components/wiki/song/SongIndex.astro",
+  "src/components/wiki/song/SongIndexItem.astro",
+  "src/pages/discography/songs/index.astro",
+  "src/styles/blog-prose.css",
+  "src/components/blog/BlogArchivesView.astro",
+  "src/components/blog/BlogAuthorCard.astro",
+  "src/components/blog/BlogEmptyState.astro",
+  "src/components/blog/BlogHeader.astro",
+  "src/components/blog/BlogHomeView.astro",
+  "src/components/blog/BlogLayout.astro",
+  "src/components/blog/BlogMemberCard.astro",
+  "src/components/blog/BlogMemberHeader.astro",
+  "src/components/blog/BlogMembersView.astro",
+  "src/components/blog/BlogPagination.astro",
+  "src/components/blog/BlogPostAdjacent.astro",
+  "src/components/blog/BlogPostBody.astro",
+  "src/components/blog/BlogPostCard.tsx",
+  "src/components/blog/BlogPostDetailView.astro",
+  "src/components/blog/BlogPostGrid.astro",
+  "src/components/blog/BlogReaderFab.astro",
+  "src/components/blog/BlogSubnav.astro",
+  "src/pages/blog/index.astro",
+  "src/pages/blog/page/[page].astro",
+  "src/pages/blog/posts/[id].astro",
+  "src/pages/blog/members/index.astro",
+  "src/pages/blog/member/[memberId]/index.astro",
+  "src/pages/blog/member/[memberId]/page/[page].astro",
+  "src/pages/blog/archives/index.astro",
+  "src/pages/blog/archives/[year]/index.astro",
+  "src/pages/blog/archives/[year]/page/[page].astro",
+  "src/pages/blog/archives/[year]/[month]/index.astro",
+  "src/pages/blog/archives/[year]/[month]/page/[page].astro",
 ];
 
 const sources = RULED_FILES.map((file) => ({ file, text: fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8") }));
@@ -15,7 +112,10 @@ const styleBlocks = (text) => [...text.matchAll(/<style[^>]*>([\s\S]*?)<\/style>
 const withoutComments = (text) => text.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:])\/\/.*$/gm, "$1").replace(/\{\/\*[\s\S]*?\*\/\}/g, "");
 
 function eachFile(check) {
-  for (const { file, text } of sources) check(file, withoutComments(text), styleBlocks(withoutComments(text)));
+  for (const { file, text } of sources) {
+    const clean = withoutComments(text);
+    check(file, clean, file.endsWith(".css") ? clean : styleBlocks(clean));
+  }
 }
 
 test("no capitals or wide letter spacing", () => {
@@ -33,7 +133,9 @@ test("sizes come from the design system", () => {
     assert(!half, `${file}: half-step spacing ${half?.[0]}`);
     assert(!/\btext-\[/.test(text), `${file}: arbitrary font size`);
     assert(!/\btext-(?:[5-9]xl)\b/.test(text), `${file}: font size above the scale`);
-    const height = text.match(/\b(?:min-|max-)?h-(?:auto|\d|\[|px)/);
+    // Only interactive elements are controls; card/grid and image heights are layout.
+    const controls = [...text.matchAll(/<(?:button|Button|a|input|select|textarea|summary)\b[^>]*>/g)].map(([tag]) => tag).join("\n");
+    const height = controls.match(/\b(?:min-|max-)?h-(?:auto|\d|\[|px)/);
     assert(!height, `${file}: control height override ${height?.[0]} (use coss size variants)`);
     for (const [, value] of css.matchAll(/font-size:\s*([\d.]+)rem/g)) assert(typeRem.has(Number(value)), `${file}: font-size ${value}rem`);
     for (const [, prop, values] of css.matchAll(/\b(margin[\w-]*|padding[\w-]*|gap|column-gap|row-gap|grid-template-columns):\s*([^;}]+)/g)) {

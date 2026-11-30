@@ -1,0 +1,43 @@
+---
+import { CalendarDays, CircleDot, ListVideo } from "lucide-react";
+import { Card, CardPanel } from "@/components/ui/card";
+import { seasonHref, seasonLabel, statusLabels, type ProgramEntry, type SeasonEntry } from "@/lib/tv";
+
+interface Props { season: SeasonEntry; episodeCount: number; programStatus: ProgramEntry["data"]["status"]; }
+const { season, episodeCount, programStatus } = Astro.props;
+const { data } = season;
+const title = seasonLabel(season);
+// A season with an end date is finished; an open one follows its programme.
+const status = data.endDate ? statusLabels.ended : programStatus === "airing" ? statusLabels.airing : undefined;
+---
+
+<a href={seasonHref(season)} data-season-id={season.id} class="season-card group block min-w-0 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+  <Card className="h-full min-w-0 transition-colors group-hover:border-foreground/20 motion-reduce:transition-none">
+    <CardPanel className="flex min-w-0 flex-col gap-2 p-3">
+      <h3 class="season-title line-clamp-2 [overflow-wrap:anywhere]" title={title}>{title}</h3>
+      <dl class="mt-auto flex min-w-0 flex-col gap-2 text-sm leading-5 text-muted-foreground">
+        <div class="flex min-w-0 items-center gap-2">
+          <ListVideo className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+          <dt class="sr-only">剧集</dt>
+          <dd class="min-w-0 truncate" title={`${episodeCount} 集`}>{episodeCount} 集</dd>
+        </div>
+        <div class="flex min-w-0 items-center gap-2">
+          <CalendarDays className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+          <dt class="sr-only">首播日期</dt>
+          <dd class="min-w-0 truncate tabular-nums" title={data.startDate}><time datetime={data.startDate}>{data.startDate}</time></dd>
+        </div>
+        {status && <div class="flex min-w-0 items-center gap-2">
+          <CircleDot className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+          <dt class="sr-only">播出状态</dt>
+          <dd class="min-w-0 truncate">{status}</dd>
+        </div>}
+      </dl>
+    </CardPanel>
+  </Card>
+</a>
+
+<style>
+  .season-card[href] { color: var(--card-foreground); text-decoration: none; }
+  .season-card[href]:focus-visible { outline: none; }
+  .season-card .season-title { margin: 0; min-block-size: 2.5rem; font-size: 1rem; font-weight: 500; line-height: 1.25rem; }
+</style>

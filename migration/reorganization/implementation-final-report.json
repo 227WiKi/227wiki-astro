@@ -1,0 +1,51 @@
+{
+  "scope": {
+    "bucket": "227wiki",
+    "archive": "excluded and untouched",
+    "legacy_bucket": "read-only/not modified",
+    "other_buckets": "excluded"
+  },
+  "final_objects": 333,
+  "copy_operations": 334,
+  "by_category": {
+    "Members": 274,
+    "Music": 50,
+    "Events": 9
+  },
+  "copy": {
+    "sha256_matches": 334,
+    "metadata_verified": 334,
+    "sources_preserved": 334,
+    "failed": 0,
+    "bytes_copied": 281081675
+  },
+  "directory_audit": {
+    "original_low_count_directories": 18,
+    "addressed": 18,
+    "over_nested_final_keys": 0
+  },
+  "references": {
+    "files_changed": 56,
+    "occurrences": 340,
+    "old_or_intermediate_runtime_references_remaining": 0,
+    "graduated_avatar_manifest_entries": 13
+  },
+  "validation": {
+    "mapping_audit": "PASS",
+    "live_r2_final_target_check": "333/333 present; metadata present; no Archive keys in queried namespaces",
+    "git_diff_check": "PASS",
+    "node_tests": "NOT RUN: node/npm executables unavailable in the current runner",
+    "production_build": "NOT RUN: node/npm executables unavailable in the current runner"
+  },
+  "release": {
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "reason": "The dev branch is already ahead by three commits and the worktree contains unrelated changes; no staging or publishing was performed."
+  },
+  "retention": {
+    "original_source_keys": "retained",
+    "previous_intermediate_keys": "retained",
+    "deletions": 0
+  }
+}

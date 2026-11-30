@@ -1,0 +1,146 @@
+[
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/1st-album.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/1st-album.webp",
+    "target_key": "members/urara/official-photos/1st-album.webp",
+    "original_size": 51458,
+    "normalized_size": 51458,
+    "original_sha256": "b30b2393981b829f6e6823fe01e074ea8f195d5d8da5204246c7eb25e7053e08",
+    "local_sha256": "b30b2393981b829f6e6823fe01e074ea8f195d5d8da5204246c7eb25e7053e08",
+    "content_type": "image/webp",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/1st.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/1st-single.webp",
+    "target_key": "members/urara/official-photos/1st-single.webp",
+    "original_size": 30920,
+    "normalized_size": 30920,
+    "original_sha256": "9ea589a69d8c13a4cdbf51193b018be90a3ec28596bb28f59becb038785f9c60",
+    "local_sha256": "9ea589a69d8c13a4cdbf51193b018be90a3ec28596bb28f59becb038785f9c60",
+    "content_type": "image/webp",
+    "dimensions": [
+      640,
+      640
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/2nd.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/2nd-single.webp",
+    "target_key": "members/urara/official-photos/2nd-single.webp",
+    "original_size": 107912,
+    "normalized_size": 107912,
+    "original_sha256": "5a8313bad21975343dd9c65b4933085735ab80efbbf4ab2054071af3f43316f9",
+    "local_sha256": "5a8313bad21975343dd9c65b4933085735ab80efbbf4ab2054071af3f43316f9",
+    "content_type": "image/webp",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/3rd.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/3rd-single.webp",
+    "target_key": "members/urara/official-photos/3rd-single.webp",
+    "original_size": 70346,
+    "normalized_size": 70346,
+    "original_sha256": "e36f6e553b865ba80f15be202b29a392e941e04d8c66aea790068c53366b7f10",
+    "local_sha256": "e36f6e553b865ba80f15be202b29a392e941e04d8c66aea790068c53366b7f10",
+    "content_type": "image/webp",
+    "dimensions": [
+      880,
+      1267
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/4th.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/4th-single.webp",
+    "target_key": "members/urara/official-photos/4th-single.webp",
+    "original_size": 59166,
+    "normalized_size": 59166,
+    "original_sha256": "9d4dc1fe204a94e35f56a75a37b5f7bcfa1e2a0b18cb3b310284f2bac060fad6",
+    "local_sha256": "9d4dc1fe204a94e35f56a75a37b5f7bcfa1e2a0b18cb3b310284f2bac060fad6",
+    "content_type": "image/webp",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/5th.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/5th-single.webp",
+    "target_key": "members/urara/official-photos/5th-single.webp",
+    "original_size": 148650,
+    "normalized_size": 148650,
+    "original_sha256": "3a2450e9d114df4f6d7e20c364dfdf36ac203c98ec4c6ead6c1902ec59ca8e28",
+    "local_sha256": "3a2450e9d114df4f6d7e20c364dfdf36ac203c98ec4c6ead6c1902ec59ca8e28",
+    "content_type": "image/webp",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/6th.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/6th-single.webp",
+    "target_key": "members/urara/official-photos/6th-single.webp",
+    "original_size": 102150,
+    "normalized_size": 102150,
+    "original_sha256": "b504e8b2b0182cd80c60b6725ff88df7b27be30fec953d9725f33619975444c1",
+    "local_sha256": "b504e8b2b0182cd80c60b6725ff88df7b27be30fec953d9725f33619975444c1",
+    "content_type": "image/webp",
+    "dimensions": [
+      1000,
+      1500
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/7th.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/7th-single.webp",
+    "target_key": "members/urara/official-photos/7th-single.webp",
+    "original_size": 112810,
+    "normalized_size": 112810,
+    "original_sha256": "312cf3107d081172b652c1be15e163e9f4f20ab38b7cad8f28976a8acfa20cc4",
+    "local_sha256": "312cf3107d081172b652c1be15e163e9f4f20ab38b7cad8f28976a8acfa20cc4",
+    "content_type": "image/webp",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  },
+  {
+    "member": "urara",
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/8th.webp",
+    "normalized_file": "/Users/astral/Desktop/Projects/Res/normalized/urara/official-photos/8th-single.webp",
+    "target_key": "members/urara/official-photos/8th-single.webp",
+    "original_size": 65462,
+    "normalized_size": 65462,
+    "original_sha256": "91beedee29bd0e9317a2d32a09bd0a231fdb81fba02c77b7e44aba6127ea8ee1",
+    "local_sha256": "91beedee29bd0e9317a2d32a09bd0a231fdb81fba02c77b7e44aba6127ea8ee1",
+    "content_type": "image/webp",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "conversion": "NONE_BYTE_PRESERVING_COPY"
+  }
+]

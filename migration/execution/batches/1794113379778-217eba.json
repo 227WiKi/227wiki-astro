@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/emma/14th.webp",
+      "new_key": "members/emma/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:27.477Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "402acd6f78548c3c994e81da15f9abad0150d4fdb6aefb33df0653ab517491a2",
+      "target_sha256": "402acd6f78548c3c994e81da15f9abad0150d4fdb6aefb33df0653ab517491a2",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 79826,
+      "source_metadata": {
+        "key": "photo/emma/14th.webp",
+        "etag": "bc9bbb317454b52ccd35769b35925dde",
+        "last_modified": "2026-08-11T14:57:12.180Z",
+        "size": 79826,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/emma/official-photos/singles/14th-single/14th.webp",
+        "etag": "bc9bbb317454b52ccd35769b35925dde",
+        "last_modified": "2026-11-08T04:49:29.819Z",
+        "size": 79826,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:31.121Z"
+    },
+    {
+      "old_key": "photo/emma/15th.webp",
+      "new_key": "members/emma/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:27.477Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d03d2bda4810492540462645d007a22b690e150b04114a059e88c05cb8f42e61",
+      "target_sha256": "d03d2bda4810492540462645d007a22b690e150b04114a059e88c05cb8f42e61",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 89874,
+      "source_metadata": {
+        "key": "photo/emma/15th.webp",
+        "etag": "d4609f15e78b9275def35d8a8f413931",
+        "last_modified": "2026-08-11T14:57:09.822Z",
+        "size": 89874,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/emma/official-photos/singles/15th-single/15th.webp",
+        "etag": "d4609f15e78b9275def35d8a8f413931",
+        "last_modified": "2026-11-08T04:49:30.001Z",
+        "size": 89874,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:31.329Z"
+    },
+    {
+      "old_key": "photo/emma/13th.jpg",
+      "new_key": "members/emma/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:27.477Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "60caaa9a89651b74295c4938beb0bfd1080aa6bca097cb6d767cd1af8f1d223c",
+      "target_sha256": "60caaa9a89651b74295c4938beb0bfd1080aa6bca097cb6d767cd1af8f1d223c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 303611,
+      "source_metadata": {
+        "key": "photo/emma/13th.jpg",
+        "etag": "a1535c689a28d24ac6dcbea3bbdcaa2a",
+        "last_modified": "2026-08-11T14:57:10.333Z",
+        "size": 303611,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/emma/official-photos/singles/13th-single/13th.jpg",
+        "etag": "a1535c689a28d24ac6dcbea3bbdcaa2a",
+        "last_modified": "2026-11-08T04:49:30.280Z",
+        "size": 303611,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:31.858Z"
+    },
+    {
+      "old_key": "photo/emma/12th.jpg",
+      "new_key": "members/emma/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:27.477Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3ba018e139c296cbe1f5fa0e5c64980e37267adb484ad6e9a7c0635f84f8707c",
+      "target_sha256": "3ba018e139c296cbe1f5fa0e5c64980e37267adb484ad6e9a7c0635f84f8707c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 188218,
+      "source_metadata": {
+        "key": "photo/emma/12th.jpg",
+        "etag": "ff548b15210411d67acb5c67b9c395b8",
+        "last_modified": "2026-08-11T14:57:12.744Z",
+        "size": 188218,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/emma/official-photos/singles/12th-single/12th.jpg",
+        "etag": "ff548b15210411d67acb5c67b9c395b8",
+        "last_modified": "2026-11-08T04:49:30.625Z",
+        "size": 188218,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:31.938Z"
+    },
+    {
+      "old_key": "photo/emma/16th.webp",
+      "new_key": "members/emma/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:31.121Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "ddf24ec020b3e2a50c149c1d3380ebb72d1f52fe750081520b0d480026d6c5a1",
+      "target_sha256": "ddf24ec020b3e2a50c149c1d3380ebb72d1f52fe750081520b0d480026d6c5a1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 106062,
+      "source_metadata": {
+        "key": "photo/emma/16th.webp",
+        "etag": "5d50b4f88047248b8db81679c4f9a189",
+        "last_modified": "2026-08-11T14:57:12.111Z",
+        "size": 106062,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/emma/official-photos/singles/16th-single/16th.webp",
+        "etag": "5d50b4f88047248b8db81679c4f9a189",
+        "last_modified": "2026-11-08T04:49:33.562Z",
+        "size": 106062,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:34.761Z"
+    },
+    {
+      "old_key": "photo/haruka/debut.webp",
+      "new_key": "members/haruka/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:31.938Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "69f7bc12b4fb8fe35a54f1ded7b3506d716e4749458d709b0e064e16924df84d",
+      "target_sha256": "69f7bc12b4fb8fe35a54f1ded7b3506d716e4749458d709b0e064e16924df84d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 100164,
+      "source_metadata": {
+        "key": "photo/haruka/debut.webp",
+        "etag": "bfbd9d688e7e42d867366a205232b9bf",
+        "last_modified": "2026-08-11T14:57:10.102Z",
+        "size": 100164,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/haruka/official-photos/other/debut.webp",
+        "etag": "bfbd9d688e7e42d867366a205232b9bf",
+        "last_modified": "2026-11-08T04:49:34.230Z",
+        "size": 100164,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:35.447Z"
+    },
+    {
+      "old_key": "photo/haruka/16th.webp",
+      "new_key": "members/haruka/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:31.858Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2d70b726ffe8dcc933e6c188a388d17cfd052d426aa77386e30b4501cccf0045",
+      "target_sha256": "2d70b726ffe8dcc933e6c188a388d17cfd052d426aa77386e30b4501cccf0045",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 92780,
+      "source_metadata": {
+        "key": "photo/haruka/16th.webp",
+        "etag": "0bb7b1e09a421a91d1922ab0c1e75426",
+        "last_modified": "2026-08-11T14:57:09.456Z",
+        "size": 92780,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/haruka/official-photos/singles/16th-single/16th.webp",
+        "etag": "0bb7b1e09a421a91d1922ab0c1e75426",
+        "last_modified": "2026-11-08T04:49:34.545Z",
+        "size": 92780,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:35.723Z"
+    },
+    {
+      "old_key": "photo/emma/3rd_album.webp",
+      "new_key": "members/emma/official-photos/albums/3rd-album/3rd-album.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:31.329Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "37753fdb93fda6a188cb2b945971957b22180f455135b12d3bb231f34b8b3da3",
+      "target_sha256": "37753fdb93fda6a188cb2b945971957b22180f455135b12d3bb231f34b8b3da3",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 203672,
+      "source_metadata": {
+        "key": "photo/emma/3rd_album.webp",
+        "etag": "059e2328473b8ea2dbcbd30f91b45158",
+        "last_modified": "2026-08-11T14:57:10.090Z",
+        "size": 203672,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/emma/official-photos/albums/3rd-album/3rd-album.webp",
+        "etag": "059e2328473b8ea2dbcbd30f91b45158",
+        "last_modified": "2026-11-08T04:49:34.333Z",
+        "size": 203672,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:35.765Z"
+    },
+    {
+      "old_key": "photo/iko/16th.webp",
+      "new_key": "members/iko/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:34.761Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "27a1670b4659622df5fe85dbb8e5745f318af801ee01c45996aba9835b41c48f",
+      "target_sha256": "27a1670b4659622df5fe85dbb8e5745f318af801ee01c45996aba9835b41c48f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 99688,
+      "source_metadata": {
+        "key": "photo/iko/16th.webp",
+        "etag": "287b2169bba45111f5e619de2b881b1d",
+        "last_modified": "2026-08-11T14:57:11.900Z",
+        "size": 99688,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/iko/official-photos/singles/16th-single/16th.webp",
+        "etag": "287b2169bba45111f5e619de2b881b1d",
+        "last_modified": "2026-11-08T04:49:37.225Z",
+        "size": 99688,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:38.547Z"
+    },
+    {
+      "old_key": "photo/iko/debut.webp",
+      "new_key": "members/iko/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B05",
+      "started_at": "2026-11-08T04:49:35.447Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "cee73efdef9259f05d25c7ecefa61ecd984b8bcf8d9c081348c5d3045d7e123f",
+      "target_sha256": "cee73efdef9259f05d25c7ecefa61ecd984b8bcf8d9c081348c5d3045d7e123f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 87636,
+      "source_metadata": {
+        "key": "photo/iko/debut.webp",
+        "etag": "d94c86807242421a05857cf485e5e23c",
+        "last_modified": "2026-08-11T14:57:11.626Z",
+        "size": 87636,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/iko/official-photos/other/debut.webp",
+        "etag": "d94c86807242421a05857cf485e5e23c",
+        "last_modified": "2026-11-08T04:49:37.999Z",
+        "size": 87636,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:49:39.417Z"
+    }
+  ]
+}

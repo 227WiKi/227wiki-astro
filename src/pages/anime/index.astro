@@ -1,4 +1,30 @@
 ---
-import SectionLanding from "@/components/wiki/common/SectionLanding.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import { AnimeWorkCard } from "@/components/wiki/anime/AnimeWorkCard";
+import { sectionPages } from "@/config/site";
+import { loadAnimeContent } from "@/lib/anime-content";
+import { sortAnimeWorks } from "@/lib/anime";
+
+const { works } = await loadAnimeContent();
+const sortedWorks = sortAnimeWorks(works);
 ---
-<SectionLanding sectionKey="anime" />
+
+<BaseLayout title="Anime" description={sectionPages.anime.description} wide>
+  <div class="flex min-w-0 flex-col gap-8">
+    <Breadcrumbs items={[{ label: "Anime", href: "/anime/" }]} />
+    <PageHeader title="Anime" />
+    {sortedWorks.length ? (
+      <div class="grid min-w-0 auto-rows-fr items-stretch gap-4 lg:grid-cols-2">
+        {sortedWorks.map((work) => (
+          <AnimeWorkCard work={work} />
+        ))}
+      </div>
+    ) : (
+      <p>
+        暂无动画作品资料。<a href="/" class="underline">返回首页</a>
+      </p>
+    )}
+  </div>
+</BaseLayout>

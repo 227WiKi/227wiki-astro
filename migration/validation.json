@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-08T02:42:33.657Z",
+  "readable_files": 38,
+  "csv_row_counts": {
+    "inventory/227wiki.csv": 13127,
+    "inventory/227wiki-res.csv": 287,
+    "mapping/object-key-mapping.csv": 13414,
+    "reports/duplicates.csv": 933,
+    "reports/empty-objects.csv": 328,
+    "reports/mime-mismatches.csv": 51,
+    "reports/extension-anomalies.csv": 6,
+    "reports/review-needed.csv": 362,
+    "reports/referenced-key-not-found.csv": 66,
+    "reports/astro-references.csv": 437,
+    "reports/external-references.csv": 2285,
+    "reports/scan-coverage.csv": 640,
+    "reports/dynamic-references.csv": 29,
+    "reports/by-extension.csv": 25,
+    "reports/by-prefix.csv": 137
+  },
+  "inventory_mapping_bijection": true,
+  "archive_keep_verified": 12749,
+  "remote_mutations_by_tool": 0,
+  "note": "Local report parsing and invariants; not a global Cloudflare audit."
+}

@@ -1,0 +1,23 @@
+---
+import type { TVAppearance } from "@/lib/tv-schema";
+import { appearanceView, type MemberEntry, type PersonEntry } from "@/lib/tv";
+interface Props { appearances: TVAppearance[]; members: MemberEntry[]; people: PersonEntry[]; compact?: boolean; }
+const { appearances, members, people, compact = false } = Astro.props;
+const ListTag = compact ? "ul" : "dl";
+const ItemTag = compact ? "li" : "div";
+const NameTag = compact ? "span" : "dt";
+---
+
+<ListTag class:list={["text-sm", compact ? "flex flex-col gap-3" : "divide-y"]}>
+  {appearances.map((appearance) => {
+    const view = appearanceView(appearance, members, people);
+    return <ItemTag class:list={["flex min-w-0 flex-wrap items-baseline gap-y-1", compact ? "flex-col" : "justify-between gap-x-4 py-3"]}>
+      <NameTag class="min-w-0 font-medium [overflow-wrap:anywhere]">
+        {view.href ? <a href={view.href} lang="ja">{view.name}</a> : <span lang="ja">{view.name}</span>}
+      </NameTag>
+      {!compact && <dd class="flex min-w-0 flex-wrap gap-x-4 gap-y-1 text-muted-foreground">
+        <span>{view.type}</span>{view.role && <span>{view.role}</span>}{view.presentation && <span>{view.presentation}</span>}
+      </dd>}
+    </ItemTag>;
+  })}
+</ListTag>

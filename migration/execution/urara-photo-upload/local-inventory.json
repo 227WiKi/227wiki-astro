@@ -1,0 +1,168 @@
+[
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/1st-album.webp",
+    "format": "WEBP",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "mode": "RGB",
+    "size": 51458,
+    "sha256": "b30b2393981b829f6e6823fe01e074ea8f195d5d8da5204246c7eb25e7053e08",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/1st.webp",
+    "format": "WEBP",
+    "dimensions": [
+      640,
+      640
+    ],
+    "mode": "RGB",
+    "size": 30920,
+    "sha256": "9ea589a69d8c13a4cdbf51193b018be90a3ec28596bb28f59becb038785f9c60",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/2nd.webp",
+    "format": "WEBP",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "mode": "RGB",
+    "size": 107912,
+    "sha256": "5a8313bad21975343dd9c65b4933085735ab80efbbf4ab2054071af3f43316f9",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "icc_profile",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/3rd.webp",
+    "format": "WEBP",
+    "dimensions": [
+      880,
+      1267
+    ],
+    "mode": "RGB",
+    "size": 70346,
+    "sha256": "e36f6e553b865ba80f15be202b29a392e941e04d8c66aea790068c53366b7f10",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/4th.webp",
+    "format": "WEBP",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "mode": "RGB",
+    "size": 59166,
+    "sha256": "9d4dc1fe204a94e35f56a75a37b5f7bcfa1e2a0b18cb3b310284f2bac060fad6",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "exif",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/5th.webp",
+    "format": "WEBP",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "mode": "RGB",
+    "size": 148650,
+    "sha256": "3a2450e9d114df4f6d7e20c364dfdf36ac203c98ec4c6ead6c1902ec59ca8e28",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "exif",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/6th.webp",
+    "format": "WEBP",
+    "dimensions": [
+      1000,
+      1500
+    ],
+    "mode": "RGB",
+    "size": 102150,
+    "sha256": "b504e8b2b0182cd80c60b6725ff88df7b27be30fec953d9725f33619975444c1",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "icc_profile",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/7th.webp",
+    "format": "WEBP",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "mode": "RGB",
+    "size": 112810,
+    "sha256": "312cf3107d081172b652c1be15e163e9f4f20ab38b7cad8f28976a8acfa20cc4",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  },
+  {
+    "original_file": "/Users/astral/Desktop/Projects/Res/Urara/8th.webp",
+    "format": "WEBP",
+    "dimensions": [
+      750,
+      1080
+    ],
+    "mode": "RGB",
+    "size": 65462,
+    "sha256": "91beedee29bd0e9317a2d32a09bd0a231fdb81fba02c77b7e44aba6127ea8ee1",
+    "metadata_keys": [
+      "loop",
+      "background",
+      "timestamp",
+      "duration"
+    ],
+    "exif": {}
+  }
+]

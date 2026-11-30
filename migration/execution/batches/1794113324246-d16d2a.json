@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/avatar/16th/julie.jpg",
+      "new_key": "members/julie/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:25.187Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "039fcd8c6516f598948c478b1f966cf9099cb7b92b545a4570a0406f18a47312",
+      "target_sha256": "039fcd8c6516f598948c478b1f966cf9099cb7b92b545a4570a0406f18a47312",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 170698,
+      "source_metadata": {
+        "key": "photo/avatar/16th/julie.jpg",
+        "etag": "5fe7f680018bbf0ff6fd9156aabb262a",
+        "last_modified": "2026-08-11T14:57:09.643Z",
+        "size": 170698,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/julie/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "5fe7f680018bbf0ff6fd9156aabb262a",
+        "last_modified": "2026-11-08T04:47:27.749Z",
+        "size": 170698,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:29.050Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/mana.jpg",
+      "new_key": "members/mana/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:25.187Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2a75185310443ad0a2666e04ce59504de4e91b538f66d7262c26c4da11a5f33a",
+      "target_sha256": "2a75185310443ad0a2666e04ce59504de4e91b538f66d7262c26c4da11a5f33a",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 162510,
+      "source_metadata": {
+        "key": "photo/avatar/16th/mana.jpg",
+        "etag": "99ecb988fb27269562b16c9686f60d11",
+        "last_modified": "2026-08-11T14:57:11.418Z",
+        "size": 162510,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mana/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "99ecb988fb27269562b16c9686f60d11",
+        "last_modified": "2026-11-08T04:47:28.024Z",
+        "size": 162510,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:29.277Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/minami.jpg",
+      "new_key": "members/minami/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:29.277Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "1e07c18de85aa7f85b4a3a9f936a96e89e00d3f6a34165759b98c3b8c247607c",
+      "target_sha256": "1e07c18de85aa7f85b4a3a9f936a96e89e00d3f6a34165759b98c3b8c247607c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 164370,
+      "source_metadata": {
+        "key": "photo/avatar/16th/minami.jpg",
+        "etag": "f7017f39b22fb7d085182377c7b47a1f",
+        "last_modified": "2026-08-11T14:57:11.762Z",
+        "size": 164370,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/minami/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "f7017f39b22fb7d085182377c7b47a1f",
+        "last_modified": "2026-11-08T04:47:32.047Z",
+        "size": 164370,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:33.393Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/mirei.jpg",
+      "new_key": "members/mirei/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:33.393Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7de3aa5a8e543649f3394e5e9a499829b36d8ae8bd5813a9c31c991e90ac1565",
+      "target_sha256": "7de3aa5a8e543649f3394e5e9a499829b36d8ae8bd5813a9c31c991e90ac1565",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 169647,
+      "source_metadata": {
+        "key": "photo/avatar/16th/mirei.jpg",
+        "etag": "3d7c4ed53645f1fac8455f9e2be73d53",
+        "last_modified": "2026-08-11T14:57:09.525Z",
+        "size": 169647,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mirei/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "3d7c4ed53645f1fac8455f9e2be73d53",
+        "last_modified": "2026-11-08T04:47:36.001Z",
+        "size": 169647,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:37.216Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/misaki.jpg",
+      "new_key": "members/misaki/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:37.216Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "bedc7acdb91265099819aa9cd4f40e5332d0397f1aa3f6ac369a50384d3b1b14",
+      "target_sha256": "bedc7acdb91265099819aa9cd4f40e5332d0397f1aa3f6ac369a50384d3b1b14",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 179174,
+      "source_metadata": {
+        "key": "photo/avatar/16th/misaki.jpg",
+        "etag": "43cb3baacfc4471e6cbdeb402f7b7b33",
+        "last_modified": "2026-08-11T14:57:11.497Z",
+        "size": 179174,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/misaki/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "43cb3baacfc4471e6cbdeb402f7b7b33",
+        "last_modified": "2026-11-08T04:47:40.860Z",
+        "size": 179174,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:42.370Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/nao.jpg",
+      "new_key": "members/nao/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:42.370Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "aaca022d94716df8ee30c5a2691c8e46ed9b30fc83743d3cdc495e4dd31ce639",
+      "target_sha256": "aaca022d94716df8ee30c5a2691c8e46ed9b30fc83743d3cdc495e4dd31ce639",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 175641,
+      "source_metadata": {
+        "key": "photo/avatar/16th/nao.jpg",
+        "etag": "b1448801be935c46d636bfe6b12b8e45",
+        "last_modified": "2026-08-11T14:57:09.670Z",
+        "size": 175641,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "b1448801be935c46d636bfe6b12b8e45",
+        "last_modified": "2026-11-08T04:47:44.908Z",
+        "size": 175641,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:46.124Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/rino.jpg",
+      "new_key": "members/rino/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:46.124Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "44e88454cce4eae2d88e442d93906baa4f095b8b6a92ff7a49d0dbd3a4ea5ed7",
+      "target_sha256": "44e88454cce4eae2d88e442d93906baa4f095b8b6a92ff7a49d0dbd3a4ea5ed7",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 175563,
+      "source_metadata": {
+        "key": "photo/avatar/16th/rino.jpg",
+        "etag": "56648dc2e531e4aedd5fbce3a9e1bae9",
+        "last_modified": "2026-08-11T14:57:11.178Z",
+        "size": 175563,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/rino/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "56648dc2e531e4aedd5fbce3a9e1bae9",
+        "last_modified": "2026-11-08T04:47:49.096Z",
+        "size": 175563,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:50.280Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/sally.jpg",
+      "new_key": "members/sally/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:50.280Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2e7a11fad728fb083c8271ce30f2a60fe1e82f135701687ed44276b0d26228a4",
+      "target_sha256": "2e7a11fad728fb083c8271ce30f2a60fe1e82f135701687ed44276b0d26228a4",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 174790,
+      "source_metadata": {
+        "key": "photo/avatar/16th/sally.jpg",
+        "etag": "e617588f7b2abd30a1280daf9f4d67b0",
+        "last_modified": "2026-08-11T14:57:10.578Z",
+        "size": 174790,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "e617588f7b2abd30a1280daf9f4d67b0",
+        "last_modified": "2026-11-08T04:47:52.632Z",
+        "size": 174790,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:53.965Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/satsuki.jpg",
+      "new_key": "members/satsuki/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:53.965Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "59009ae68ea616d17538508ff16eedca6155d753e31750eae8093cb1f6bb2a93",
+      "target_sha256": "59009ae68ea616d17538508ff16eedca6155d753e31750eae8093cb1f6bb2a93",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 176927,
+      "source_metadata": {
+        "key": "photo/avatar/16th/satsuki.jpg",
+        "etag": "848394a0a58af0cf7c0e614a25592274",
+        "last_modified": "2026-08-11T14:57:11.983Z",
+        "size": 176927,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/satsuki/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "848394a0a58af0cf7c0e614a25592274",
+        "last_modified": "2026-11-08T04:47:56.758Z",
+        "size": 176927,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:47:58.328Z"
+    },
+    {
+      "old_key": "photo/avatar/16th/mao.jpg",
+      "new_key": "members/mao/profile/avatars/sets/16th/avatar.jpg",
+      "bucket": "227wiki",
+      "batch": "B03",
+      "started_at": "2026-11-08T04:47:29.050Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "28ddb5bbe8cd14e74c3790b79066c3fbbc682eeca637ab5accf946e17cccb5c1",
+      "target_sha256": "28ddb5bbe8cd14e74c3790b79066c3fbbc682eeca637ab5accf946e17cccb5c1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 173894,
+      "source_metadata": {
+        "key": "photo/avatar/16th/mao.jpg",
+        "etag": "64b447e620d76a4b911c87ae21a39124",
+        "last_modified": "2026-08-11T14:57:10.317Z",
+        "size": 173894,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mao/profile/avatars/sets/16th/avatar.jpg",
+        "etag": "64b447e620d76a4b911c87ae21a39124",
+        "last_modified": "2026-11-08T04:48:41.905Z",
+        "size": 173894,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:48:43.823Z"
+    }
+  ]
+}

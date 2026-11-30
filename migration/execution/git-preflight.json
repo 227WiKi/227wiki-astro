@@ -1,0 +1,12 @@
+{
+  "branch": "dev",
+  "remote": "origin",
+  "remote_branch": "dev",
+  "ahead_before_migration": 2,
+  "preexisting_commits": [
+    "f922dc4 feat(release): unify audio and video content lists",
+    "27b8d26 chore(test): require minimal focused regression coverage"
+  ],
+  "push_status": "STOPPED_PER_USER_SECTION_9",
+  "reason": "Publishing dev would also publish two pre-existing commits unrelated to this R2 implementation; no push or history rewrite performed."
+}

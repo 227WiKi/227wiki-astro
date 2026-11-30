@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/live/missionparadise.jpg",
+      "new_key": "events/2021/2021-mission-paradise/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:19.241Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "3fef772f50b871ff0edcdaa74a071e4b7879775fdc96dfdd39628fd23d03851d",
+      "target_sha256": "3fef772f50b871ff0edcdaa74a071e4b7879775fdc96dfdd39628fd23d03851d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 151402,
+      "source_metadata": {
+        "key": "photo/live/missionparadise.jpg",
+        "etag": "d5cffeb61a11bbb667600254013ae2f6",
+        "last_modified": "2026-08-11T14:57:08.799Z",
+        "size": 151402,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2021/2021-mission-paradise/key-visuals/poster.jpg",
+        "etag": "d5cffeb61a11bbb667600254013ae2f6",
+        "last_modified": "2026-11-08T04:52:21.375Z",
+        "size": 151402,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:22.561Z"
+    },
+    {
+      "old_key": "photo/live/muzui2020/muzui2020.jpg",
+      "new_key": "events/2020/2020-muzui-release-special-live/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:19.241Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "621ad84080ee64a5272fd993cfd5db24e212e08a0765bb49d6ad322bfe312726",
+      "target_sha256": "621ad84080ee64a5272fd993cfd5db24e212e08a0765bb49d6ad322bfe312726",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 370678,
+      "source_metadata": {
+        "key": "photo/live/muzui2020/muzui2020.jpg",
+        "etag": "ad95c7df9645bbb258f2685924f4bb8b",
+        "last_modified": "2026-08-11T14:57:09.446Z",
+        "size": 370678,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2020/2020-muzui-release-special-live/key-visuals/poster.jpg",
+        "etag": "ad95c7df9645bbb258f2685924f4bb8b",
+        "last_modified": "2026-11-08T04:52:21.995Z",
+        "size": 370678,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:23.292Z"
+    },
+    {
+      "old_key": "photo/live/warikirenai2018/2018.jpg",
+      "new_key": "events/2018/2018-warikirenai-live-shampoo/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:19.241Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d8e1042c709bd3fe64ff12efcc1604afe54fe9542e5aaa12b8a4aaf0107e469f",
+      "target_sha256": "d8e1042c709bd3fe64ff12efcc1604afe54fe9542e5aaa12b8a4aaf0107e469f",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 362499,
+      "source_metadata": {
+        "key": "photo/live/warikirenai2018/2018.jpg",
+        "etag": "46c0a68dca80b3525d76465f806110bf",
+        "last_modified": "2026-08-11T14:57:11.215Z",
+        "size": 362499,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2018/2018-warikirenai-live-shampoo/key-visuals/poster.jpg",
+        "etag": "46c0a68dca80b3525d76465f806110bf",
+        "last_modified": "2026-11-08T04:52:22.144Z",
+        "size": 362499,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:23.330Z"
+    },
+    {
+      "old_key": "photo/live/birthdayevent2019/birthday_event.jpg",
+      "new_key": "events/2019/2019-birthday-event/key-visuals/poster.jpg",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:19.241Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "a056e70eb9d98c55e6e41d8a7d8ccda8f737aa6b1bf315e705adf50dcad79223",
+      "target_sha256": "a056e70eb9d98c55e6e41d8a7d8ccda8f737aa6b1bf315e705adf50dcad79223",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 663958,
+      "source_metadata": {
+        "key": "photo/live/birthdayevent2019/birthday_event.jpg",
+        "etag": "969cd29f71e0ec3956f4bdd478fb0481",
+        "last_modified": "2026-08-11T14:57:10.811Z",
+        "size": 663958,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "events/2019/2019-birthday-event/key-visuals/poster.jpg",
+        "etag": "969cd29f71e0ec3956f4bdd478fb0481",
+        "last_modified": "2026-11-08T04:52:22.180Z",
+        "size": 663958,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:23.778Z"
+    },
+    {
+      "old_key": "photo/luna/12th.jpg",
+      "new_key": "members/luna/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:22.561Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "28871fe1302a5672c3335f03dd5053abbe9994e603b9b02de2162d7a4276f9b1",
+      "target_sha256": "28871fe1302a5672c3335f03dd5053abbe9994e603b9b02de2162d7a4276f9b1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 187895,
+      "source_metadata": {
+        "key": "photo/luna/12th.jpg",
+        "etag": "845e5497141ed8c593ee3d002a726269",
+        "last_modified": "2026-08-11T14:57:10.126Z",
+        "size": 187895,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/luna/official-photos/singles/12th-single/12th.jpg",
+        "etag": "845e5497141ed8c593ee3d002a726269",
+        "last_modified": "2026-11-08T04:52:25.256Z",
+        "size": 187895,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:26.676Z"
+    },
+    {
+      "old_key": "photo/luna/13th.jpg",
+      "new_key": "members/luna/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:23.292Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4f273a5a154d158e6be3fa464752898b4000bfa47ac62200e6da3ad8a200ee1d",
+      "target_sha256": "4f273a5a154d158e6be3fa464752898b4000bfa47ac62200e6da3ad8a200ee1d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 240158,
+      "source_metadata": {
+        "key": "photo/luna/13th.jpg",
+        "etag": "ed385da56df09ebfacff08c595faca1d",
+        "last_modified": "2026-08-11T14:57:10.049Z",
+        "size": 240158,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/luna/official-photos/singles/13th-single/13th.jpg",
+        "etag": "ed385da56df09ebfacff08c595faca1d",
+        "last_modified": "2026-11-08T04:52:25.715Z",
+        "size": 240158,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:26.992Z"
+    },
+    {
+      "old_key": "photo/luna/14th.webp",
+      "new_key": "members/luna/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:23.330Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "773a6625c7ae4ecb82dd44b7ec960a7a400c58b5713a1cef7eb448681df3c554",
+      "target_sha256": "773a6625c7ae4ecb82dd44b7ec960a7a400c58b5713a1cef7eb448681df3c554",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 93616,
+      "source_metadata": {
+        "key": "photo/luna/14th.webp",
+        "etag": "6211b465b25806fde74d966b3d8b3071",
+        "last_modified": "2026-08-11T14:57:11.618Z",
+        "size": 93616,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/luna/official-photos/singles/14th-single/14th.webp",
+        "etag": "6211b465b25806fde74d966b3d8b3071",
+        "last_modified": "2026-11-08T04:52:25.842Z",
+        "size": 93616,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:27.022Z"
+    },
+    {
+      "old_key": "photo/luna/15th.webp",
+      "new_key": "members/luna/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:23.778Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "84f9858900b26df1ee431a90161c1392d405bebc303828fafa1c17b0d54895fd",
+      "target_sha256": "84f9858900b26df1ee431a90161c1392d405bebc303828fafa1c17b0d54895fd",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 82618,
+      "source_metadata": {
+        "key": "photo/luna/15th.webp",
+        "etag": "ca81453a89461c0cf2c95d943b6645a9",
+        "last_modified": "2026-08-11T14:57:09.356Z",
+        "size": 82618,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/luna/official-photos/singles/15th-single/15th.webp",
+        "etag": "ca81453a89461c0cf2c95d943b6645a9",
+        "last_modified": "2026-11-08T04:52:26.149Z",
+        "size": 82618,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:27.626Z"
+    },
+    {
+      "old_key": "photo/mana/16th.webp",
+      "new_key": "members/mana/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:26.676Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "0596d18637d6f5d481c7cfe40778420ebbd3cb5e98d0d2455659b093f5e013a1",
+      "target_sha256": "0596d18637d6f5d481c7cfe40778420ebbd3cb5e98d0d2455659b093f5e013a1",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 81380,
+      "source_metadata": {
+        "key": "photo/mana/16th.webp",
+        "etag": "286de1f5b3fba3af0ab75763b4afb80c",
+        "last_modified": "2026-08-11T14:57:10.152Z",
+        "size": 81380,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mana/official-photos/singles/16th-single/16th.webp",
+        "etag": "286de1f5b3fba3af0ab75763b4afb80c",
+        "last_modified": "2026-11-08T04:52:29.344Z",
+        "size": 81380,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:30.654Z"
+    },
+    {
+      "old_key": "photo/mana/debut.webp",
+      "new_key": "members/mana/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B08",
+      "started_at": "2026-11-08T04:52:26.992Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "aa4a4eeb12bc85d2ba66de248040723862278f111c4ecc83da18e778d64e0ba5",
+      "target_sha256": "aa4a4eeb12bc85d2ba66de248040723862278f111c4ecc83da18e778d64e0ba5",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 115324,
+      "source_metadata": {
+        "key": "photo/mana/debut.webp",
+        "etag": "b9fbaa93320501ff8cea946a32e747e7",
+        "last_modified": "2026-08-11T14:57:09.442Z",
+        "size": 115324,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/mana/official-photos/other/debut.webp",
+        "etag": "b9fbaa93320501ff8cea946a32e747e7",
+        "last_modified": "2026-11-08T04:52:29.572Z",
+        "size": 115324,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:52:30.794Z"
+    }
+  ]
+}

@@ -1,7 +1,16 @@
+import { blogLoader } from "../scripts/lib/blog/loader";
 import { defineCollection } from "astro:content";
-import { glob } from "astro/loaders";
+import { file, glob } from "astro/loaders";
 import { z } from "astro/zod";
 import { liveShows, livePerformer, liveReference } from "./lib/live-schema";
+import { checkSongClassification, songCoverOf, songOrigin, songVersions } from "./lib/song-schema";
+import { songLyricsSchema } from "./lib/song-lyrics";
+import { bonusMedia } from "./lib/bonus-media-schema";
+import { tvProgramSchema, tvSeasonSchema, tvEpisodeSchema, tvPersonSchema } from "./lib/tv-schema";
+import { radioProgramSchema, radioEpisodeSchema } from "./lib/radio-schema";
+import { animeWorkSchema, animeEpisodeSchema } from "./lib/anime-schema";
+
+import { webProgramSchema, webEpisodeSchema, webArchiveSchema } from "./lib/web-schema";
 
 const memberPhotoPath = z.string().min(1).regex(
   /^(?!\/)(?![a-z][a-z0-9+.-]*:)(?!.*(?:^|\/)\.\.(?:\/|$))[^\\?#]+$/i,
@@ -116,18 +125,15 @@ const releaseTrack = z.object({
   titleJa: z.string().min(1),
   titleZh: z.string().min(1).optional(),
   duration: z.string().regex(/^\d{1,2}:[0-5]\d$/, "duration must be mm:ss").optional(),
+  // A property of this track, e.g. the instrumental of a vocal recording; never a Song Version.
   variant: z.literal("off-vocal").optional(),
-});
+  // A Version ID declared on `song`; tracks without it belong to the Song's first Version.
+  version: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).optional(),
+}).refine((track) => !track.version || track.song, { path: ["version"], message: "version requires song" });
 
 const audioDisc = z.object({
   label: z.string().min(1).optional(),
   tracks: z.array(releaseTrack).min(1),
-});
-
-const bonusMedia = z.object({
-  medium: z.enum(["dvd", "bluray"]),
-  label: z.string().min(1).optional(),
-  items: z.array(z.string().min(1)).min(1),
 });
 
 const edition = z.object({
@@ -175,11 +181,23 @@ const songs = defineCollection({
       composers: z.array(z.string().min(1)).default([]),
       arrangers: z.array(z.string().min(1)).default([]),
     }).optional(),
-    listeningLinks: z.array(externalLink).default([]),
+    // URL strings only; the player helper independently whitelists official embed origins and paths.
+    listeningLinks: z.array(externalLink.extend({ embedUrl: z.string().trim().min(1).optional() })).default([]),
     videos: z.array(externalLink.extend({
       type: z.enum(["music-video", "lyric-video", "live", "other"]),
     })).default([]),
-  }),
+    references: z.array(z.object({ label: z.string().trim().min(1), url: z.url().regex(/^https?:\/\//) })).default([]),
+    // Classification and Versions are optional: absent data means no category,
+    // with one implicit Version, never a guessed Group Song.
+    origin: songOrigin.optional(),
+    coverOf: songCoverOf.optional(),
+    versions: songVersions.optional(),
+  }).superRefine(checkSongClassification),
+});
+
+const songLyrics = defineCollection({
+  loader: glob({ base: "./src/content/song-lyrics", pattern: "**/*.md" }),
+  schema: songLyricsSchema,
 });
 
 const liveEvents = defineCollection({
@@ -198,4 +216,34 @@ const liveEvents = defineCollection({
   }),
 });
 
-export const collections = { members, releases, songs, liveEvents };
+const tvPrograms = defineCollection({ loader: glob({ base: "./src/content/tv/programs", pattern: "*.md" }), schema: tvProgramSchema });
+const tvSeasons = defineCollection({ loader: glob({ base: "./src/content/tv/seasons", pattern: "*.md" }), schema: tvSeasonSchema });
+const tvEpisodes = defineCollection({ loader: glob({ base: "./src/content/tv/episodes", pattern: "*.md" }), schema: tvEpisodeSchema });
+const tvPeople = defineCollection({ loader: glob({ base: "./src/content/tv/people", pattern: "*.yaml" }), schema: tvPersonSchema });
+
+const radioPrograms = defineCollection({ loader: glob({ base: "./src/content/radio/programs", pattern: "*.md" }), schema: radioProgramSchema });
+const radioEpisodes = defineCollection({ loader: glob({ base: "./src/content/radio/episodes", pattern: "*.md" }), schema: radioEpisodeSchema });
+
+const animeWorks = defineCollection({ loader: glob({ base: "./src/content/anime/works", pattern: "*.md" }), schema: animeWorkSchema });
+const animeEpisodes = defineCollection({ loader: glob({ base: "./src/content/anime/episodes", pattern: "*.md" }), schema: animeEpisodeSchema });
+
+const webPrograms = defineCollection({ loader: file("./src/content/web/programs.json"), schema: webProgramSchema });
+const webEpisodes = defineCollection({ loader: file("./src/content/web/episodes.json"), schema: webEpisodeSchema });
+const webArchives = defineCollection({ loader: file("./src/content/web/archives.json"), schema: webArchiveSchema });
+
+const blogPosts = defineCollection({
+  loader: blogLoader,
+  schema: z.object({
+    id: z.string().regex(/^[0-9a-f]{32}$/),
+    title: z.string(),
+    date: z.iso.date(),
+    author: z.string().min(1),
+    otherAuthorNames: z.array(z.string()),
+    description: z.string().optional(),
+    cover: z.string().optional(),
+    originalHtml: z.string().min(1),
+    translatedHtml: z.string().min(1).optional(),
+  }),
+});
+
+export const collections = { blogPosts, members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople, radioPrograms, radioEpisodes, animeWorks, animeEpisodes, webPrograms, webEpisodes, webArchives };

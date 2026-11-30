@@ -20,15 +20,15 @@ birthplace: "京都府"
 heightCm: 158
 bloodType: A
 
-avatar: photo/avatar/16th/misaki.jpg
+avatar: members/misaki/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "photo/misaki/16th.webp"
+    path: "members/misaki/official-photos/16th-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/misaki/debut.webp"
+    path: "members/misaki/official-photos/debut.webp"
 
 socials:
   - platform: x

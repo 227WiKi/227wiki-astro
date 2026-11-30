@@ -1,0 +1,99 @@
+{
+  "uta-matsuri-2022": {
+    "program": "uta-matsuri",
+    "year": 2022,
+    "title": "河瀬詩を祝ってみた。",
+    "date": "2022-03-23",
+    "description": "2022年3月23日播出的河濑诗生日特别节目。",
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1nY4y1q7et",
+        "version": "CC中字",
+        "label": "河瀬詩を祝ってみた"
+      },
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1CZ4y1B7KE",
+        "version": "生肉",
+        "label": "河瀬詩を祝ってみた"
+      },
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1N94y1d7TA",
+        "label": "ピンキーフック"
+      }
+    ]
+  },
+  "uta-matsuri-2023": {
+    "program": "uta-matsuri",
+    "year": 2023,
+    "title": "河瀬詩のウタまつり♡",
+    "date": "2023-02-27",
+    "description": "2023年2月27日播出的河濑诗生日特别节目。",
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1Ys4y1f7gL",
+        "version": "CC中字",
+        "label": "河瀬詩のウタまつり♡"
+      },
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV11k4y1b7gC",
+        "label": "本当はね、"
+      }
+    ]
+  },
+  "uta-matsuri-2024": {
+    "program": "uta-matsuri",
+    "year": 2024,
+    "title": "河瀬詩の“うたっけ！” 第一期",
+    "date": "2024-02-26",
+    "description": "2024年2月26日23:30开始播出，节目跨越零点迎接河濑诗生日，是《河瀬詩の“うたっけ！”》改版后的第一回及生日回。",
+    "episode": "sitakke-utakke-utakke-01",
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1tW421P7Re",
+        "version": "生肉",
+        "label": "河瀬詩の“うたっけ！” 第一期"
+      }
+    ]
+  },
+  "uta-matsuri-2025": {
+    "program": "uta-matsuri",
+    "year": 2025,
+    "title": "河瀬詩のウタまつり♡",
+    "date": "2025-02-27",
+    "description": "2025年2月27日播出的河濑诗生日特别节目。",
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1My9wYFEqR",
+        "version": "生肉",
+        "label": "河瀬詩のウタまつり♡"
+      },
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1zk9AYJEfy",
+        "label": "adrenaline!!!"
+      }
+    ]
+  },
+  "uta-matsuri-2026": {
+    "program": "uta-matsuri",
+    "year": 2026,
+    "title": "河瀬詩のウタまつり♡",
+    "date": "2026-02-27",
+    "description": "2026年2月27日在コーチャンフォー若葉台店举办的河濑诗生日活动及公开收录。",
+    "mediaLinks": [
+      {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1YcAQzsE1c",
+        "version": "生肉",
+        "label": "河瀬詩のウタまつり♡"
+      }
+    ]
+  }
+}

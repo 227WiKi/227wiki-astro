@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/nagomi/WhiteDress.jpg",
+      "new_key": "members/nagomi/official-photos/other/debut.jpg",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:44.750Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c31f9a39ee0386b1ca48cc9107907181b22926037c9178a423ce6ec7d3eacddc",
+      "target_sha256": "c31f9a39ee0386b1ca48cc9107907181b22926037c9178a423ce6ec7d3eacddc",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 125436,
+      "source_metadata": {
+        "key": "photo/nagomi/WhiteDress.jpg",
+        "etag": "b2abeeb464fc2a913dac222340d1aeb2",
+        "last_modified": "2026-09-16T04:11:05.322Z",
+        "size": 125436,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/other/debut.jpg",
+        "etag": "b2abeeb464fc2a913dac222340d1aeb2",
+        "last_modified": "2026-11-08T04:53:46.928Z",
+        "size": 125436,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:48.377Z"
+    },
+    {
+      "old_key": "photo/nagomi/9th.jpg",
+      "new_key": "members/nagomi/official-photos/singles/9th-single/9th-v1.jpg",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:44.750Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7e23473e59a39b528866de6a106a201159475bbfa521246938c306e087b777cc",
+      "target_sha256": "7e23473e59a39b528866de6a106a201159475bbfa521246938c306e087b777cc",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 634305,
+      "source_metadata": {
+        "key": "photo/nagomi/9th.jpg",
+        "etag": "4b18cf06e7f9fd29bc8ea00e7c289766",
+        "last_modified": "2026-09-16T04:11:05.349Z",
+        "size": 634305,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/9th-single/9th-v1.jpg",
+        "etag": "4b18cf06e7f9fd29bc8ea00e7c289766",
+        "last_modified": "2026-11-08T04:53:47.124Z",
+        "size": 634305,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:48.592Z"
+    },
+    {
+      "old_key": "photo/nao/12th.jpg",
+      "new_key": "members/nao/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:44.750Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "13a78d74c75ccb85617d561121e00771e52dfa62d1e7063c9baeb6181b30dcad",
+      "target_sha256": "13a78d74c75ccb85617d561121e00771e52dfa62d1e7063c9baeb6181b30dcad",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 205871,
+      "source_metadata": {
+        "key": "photo/nao/12th.jpg",
+        "etag": "b0f238ea4de548983c81d02dd86303db",
+        "last_modified": "2026-08-11T14:57:10.704Z",
+        "size": 205871,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/official-photos/singles/12th-single/12th.jpg",
+        "etag": "b0f238ea4de548983c81d02dd86303db",
+        "last_modified": "2026-11-08T04:53:47.178Z",
+        "size": 205871,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:48.800Z"
+    },
+    {
+      "old_key": "photo/nagomi/nagomi-1st.jpg",
+      "new_key": "members/nagomi/official-photos/singles/1st-single/1st.jpg",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:44.750Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "64a75bb8db410c9d3ae5361068e3908164ad2776a80a11d069edee3aa96f5065",
+      "target_sha256": "64a75bb8db410c9d3ae5361068e3908164ad2776a80a11d069edee3aa96f5065",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 4755,
+      "source_metadata": {
+        "key": "photo/nagomi/nagomi-1st.jpg",
+        "etag": "a83dbc0024e9dbd72780a1336b0e7203",
+        "last_modified": "2026-09-16T04:11:05.496Z",
+        "size": 4755,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nagomi/official-photos/singles/1st-single/1st.jpg",
+        "etag": "a83dbc0024e9dbd72780a1336b0e7203",
+        "last_modified": "2026-11-08T04:53:47.417Z",
+        "size": 4755,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:48.819Z"
+    },
+    {
+      "old_key": "photo/nao/13th.jpg",
+      "new_key": "members/nao/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:48.377Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "64b500e92f93ee1fb09613f882bd4287461fd02fd762befc63a8043f0667d01c",
+      "target_sha256": "64b500e92f93ee1fb09613f882bd4287461fd02fd762befc63a8043f0667d01c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 276764,
+      "source_metadata": {
+        "key": "photo/nao/13th.jpg",
+        "etag": "a5dd4cfc355de4bb4f86aa1e26f83149",
+        "last_modified": "2026-08-11T14:57:10.256Z",
+        "size": 276764,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/official-photos/singles/13th-single/13th.jpg",
+        "etag": "a5dd4cfc355de4bb4f86aa1e26f83149",
+        "last_modified": "2026-11-08T04:53:50.898Z",
+        "size": 276764,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:52.168Z"
+    },
+    {
+      "old_key": "photo/nao/14th.webp",
+      "new_key": "members/nao/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:48.592Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "30e3ce88b28df41927b67215fb2553b7705cd684c6d672630b838f962ff9dfc2",
+      "target_sha256": "30e3ce88b28df41927b67215fb2553b7705cd684c6d672630b838f962ff9dfc2",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 117364,
+      "source_metadata": {
+        "key": "photo/nao/14th.webp",
+        "etag": "478efc5c94878a7f007169d327af3d7f",
+        "last_modified": "2026-08-11T14:57:11.706Z",
+        "size": 117364,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/official-photos/singles/14th-single/14th.webp",
+        "etag": "478efc5c94878a7f007169d327af3d7f",
+        "last_modified": "2026-11-08T04:53:50.965Z",
+        "size": 117364,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:52.176Z"
+    },
+    {
+      "old_key": "photo/nao/16th.webp",
+      "new_key": "members/nao/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:48.819Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8233a287351392b560cb2ed82f0779248862c650ee687bf8d255c7a77fd92f3e",
+      "target_sha256": "8233a287351392b560cb2ed82f0779248862c650ee687bf8d255c7a77fd92f3e",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 106334,
+      "source_metadata": {
+        "key": "photo/nao/16th.webp",
+        "etag": "ff241892dbf7efd7dd7912c0583041dd",
+        "last_modified": "2026-08-11T14:57:10.850Z",
+        "size": 106334,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/official-photos/singles/16th-single/16th.webp",
+        "etag": "ff241892dbf7efd7dd7912c0583041dd",
+        "last_modified": "2026-11-08T04:53:51.342Z",
+        "size": 106334,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:52.485Z"
+    },
+    {
+      "old_key": "photo/nao/15th.webp",
+      "new_key": "members/nao/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:48.800Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "751568bacd46ab8df7fd6beffcce31eab2033192a4b191844c49e8d8413ed10d",
+      "target_sha256": "751568bacd46ab8df7fd6beffcce31eab2033192a4b191844c49e8d8413ed10d",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 85080,
+      "source_metadata": {
+        "key": "photo/nao/15th.webp",
+        "etag": "310fd9857160b30e84a828b9d6a8c98d",
+        "last_modified": "2026-08-11T14:57:09.483Z",
+        "size": 85080,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/official-photos/singles/15th-single/15th.webp",
+        "etag": "310fd9857160b30e84a828b9d6a8c98d",
+        "last_modified": "2026-11-08T04:53:51.376Z",
+        "size": 85080,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:52.548Z"
+    },
+    {
+      "old_key": "photo/oto/10th.webp",
+      "new_key": "members/oto/official-photos/singles/10th-single/10th.webp",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:52.176Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "7f4666e8e15bb558927c749fb0f4f47d0609a3914096b61ddc68688cf05a98d5",
+      "target_sha256": "7f4666e8e15bb558927c749fb0f4f47d0609a3914096b61ddc68688cf05a98d5",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 69148,
+      "source_metadata": {
+        "key": "photo/oto/10th.webp",
+        "etag": "d7d4486b117b3858a672fb42bc403848",
+        "last_modified": "2026-10-08T15:26:45.333Z",
+        "size": 69148,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/oto/official-photos/singles/10th-single/10th.webp",
+        "etag": "d7d4486b117b3858a672fb42bc403848",
+        "last_modified": "2026-11-08T04:53:54.786Z",
+        "size": 69148,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:56.012Z"
+    },
+    {
+      "old_key": "photo/nao/3rd_album.webp",
+      "new_key": "members/nao/official-photos/albums/3rd-album/3rd-album.webp",
+      "bucket": "227wiki",
+      "batch": "B13",
+      "started_at": "2026-11-08T04:53:52.168Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d158c1831df35ea2560435b59f6ae947c1f2c4dd32e0c74e08078cf32574c4b0",
+      "target_sha256": "d158c1831df35ea2560435b59f6ae947c1f2c4dd32e0c74e08078cf32574c4b0",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 167940,
+      "source_metadata": {
+        "key": "photo/nao/3rd_album.webp",
+        "etag": "5b2bb4fc02759ee559896145bb8587f4",
+        "last_modified": "2026-08-11T14:57:09.761Z",
+        "size": 167940,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/nao/official-photos/albums/3rd-album/3rd-album.webp",
+        "etag": "5b2bb4fc02759ee559896145bb8587f4",
+        "last_modified": "2026-11-08T04:53:55.336Z",
+        "size": 167940,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:53:56.810Z"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/oto/11th.jpg",
+      "new_key": "members/oto/official-photos/singles/11th-single/11th.jpg",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:00.399Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c0447635dc3523da68d4505421e0f51f290eb735bd3acc8c1b6395e0a319e6cd",
+      "target_sha256": "c0447635dc3523da68d4505421e0f51f290eb735bd3acc8c1b6395e0a319e6cd",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 81497,
+      "source_metadata": {
+        "key": "photo/oto/11th.jpg",
+        "etag": "113ad4ace9ce25a4e63034c0c0640886",
+        "last_modified": "2026-10-08T15:26:45.544Z",
+        "size": 81497,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/oto/official-photos/singles/11th-single/11th.jpg",
+        "etag": "113ad4ace9ce25a4e63034c0c0640886",
+        "last_modified": "2026-11-08T04:54:03.102Z",
+        "size": 81497,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:04.439Z"
+    },
+    {
+      "old_key": "photo/oto/oto_leap.webp",
+      "new_key": "members/oto/official-photos/other/photo-1.webp",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:00.399Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "2d697c0f8edb504202c925b4e102b7c601a262cc8e1d37c10a3eb52c53046519",
+      "target_sha256": "2d697c0f8edb504202c925b4e102b7c601a262cc8e1d37c10a3eb52c53046519",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 32706,
+      "source_metadata": {
+        "key": "photo/oto/oto_leap.webp",
+        "etag": "8e7b9fadefec140d0a7d7510fea63293",
+        "last_modified": "2026-08-11T14:57:10.875Z",
+        "size": 32706,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/oto/official-photos/other/photo-1.webp",
+        "etag": "8e7b9fadefec140d0a7d7510fea63293",
+        "last_modified": "2026-11-08T04:54:03.068Z",
+        "size": 32706,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:04.458Z"
+    },
+    {
+      "old_key": "photo/oto/9th-2.jpg",
+      "new_key": "members/oto/official-photos/singles/9th-single/9th-v2.jpg",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:00.399Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "620cc189887146034fa30b44a9a19c87d73bab2f909bd74f013b79c9297fe8a6",
+      "target_sha256": "620cc189887146034fa30b44a9a19c87d73bab2f909bd74f013b79c9297fe8a6",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 774595,
+      "source_metadata": {
+        "key": "photo/oto/9th-2.jpg",
+        "etag": "1c2c1fdd9f257c2e3d52cfb902d8125d",
+        "last_modified": "2026-10-08T15:26:45.775Z",
+        "size": 774595,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/oto/official-photos/singles/9th-single/9th-v2.jpg",
+        "etag": "1c2c1fdd9f257c2e3d52cfb902d8125d",
+        "last_modified": "2026-11-08T04:54:03.302Z",
+        "size": 774595,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:05.091Z"
+    },
+    {
+      "old_key": "photo/oto/9th.jpg",
+      "new_key": "members/oto/official-photos/singles/9th-single/9th-v1.jpg",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:00.399Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8778696aeb55117376dcafd0a45353352d118e645e2303c90ef8ab4cd483024a",
+      "target_sha256": "8778696aeb55117376dcafd0a45353352d118e645e2303c90ef8ab4cd483024a",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 686808,
+      "source_metadata": {
+        "key": "photo/oto/9th.jpg",
+        "etag": "0475b445cb2e03634db0d369d8dd5425",
+        "last_modified": "2026-10-08T15:26:45.648Z",
+        "size": 686808,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/oto/official-photos/singles/9th-single/9th-v1.jpg",
+        "etag": "0475b445cb2e03634db0d369d8dd5425",
+        "last_modified": "2026-11-08T04:54:04.107Z",
+        "size": 686808,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:05.593Z"
+    },
+    {
+      "old_key": "photo/reina/11th.png",
+      "new_key": "members/reina/official-photos/singles/11th-single/11th.png",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:04.458Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "82514a853d7b24d172c8fad38321d6da4414a17dd92a3dc8eaca94d2f05153d8",
+      "target_sha256": "82514a853d7b24d172c8fad38321d6da4414a17dd92a3dc8eaca94d2f05153d8",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 507290,
+      "source_metadata": {
+        "key": "photo/reina/11th.png",
+        "etag": "6016a812f9552f6375117ca5cee12d12",
+        "last_modified": "2026-08-11T14:57:12.233Z",
+        "size": 507290,
+        "http_metadata": {
+          "contentType": "image/png"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/reina/official-photos/singles/11th-single/11th.png",
+        "etag": "6016a812f9552f6375117ca5cee12d12",
+        "last_modified": "2026-11-08T04:54:06.896Z",
+        "size": 507290,
+        "http_metadata": {
+          "contentType": "image/png"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:08.169Z"
+    },
+    {
+      "old_key": "photo/reina/10th.webp",
+      "new_key": "members/reina/official-photos/singles/10th-single/10th.webp",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:04.439Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "5ce4bd75b0a49246ee20be63917bf5c31cab44fe2cdddf139b5caf65670695f7",
+      "target_sha256": "5ce4bd75b0a49246ee20be63917bf5c31cab44fe2cdddf139b5caf65670695f7",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 66438,
+      "source_metadata": {
+        "key": "photo/reina/10th.webp",
+        "etag": "5e52c18a2bd83173b65bc8bc438dd463",
+        "last_modified": "2026-08-11T14:57:09.904Z",
+        "size": 66438,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/reina/official-photos/singles/10th-single/10th.webp",
+        "etag": "5e52c18a2bd83173b65bc8bc438dd463",
+        "last_modified": "2026-11-08T04:54:07.384Z",
+        "size": 66438,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:08.757Z"
+    },
+    {
+      "old_key": "photo/reina/1st-album.webp",
+      "new_key": "members/reina/official-photos/albums/1st-album/1st-album.webp",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:05.091Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4df5bf0cc2bdc21a7cedae89b7da53aaad259d3913036763904049cd9dc4cbae",
+      "target_sha256": "4df5bf0cc2bdc21a7cedae89b7da53aaad259d3913036763904049cd9dc4cbae",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 49496,
+      "source_metadata": {
+        "key": "photo/reina/1st-album.webp",
+        "etag": "1ca58861f8e18b68214813ee2f8e4b0c",
+        "last_modified": "2026-08-11T14:57:09.886Z",
+        "size": 49496,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/reina/official-photos/albums/1st-album/1st-album.webp",
+        "etag": "1ca58861f8e18b68214813ee2f8e4b0c",
+        "last_modified": "2026-11-08T04:54:07.806Z",
+        "size": 49496,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:09.188Z"
+    },
+    {
+      "old_key": "photo/reina/1st.jpg",
+      "new_key": "members/reina/official-photos/singles/1st-single/1st.jpg",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:05.593Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "891fad2f81bf748e9ddc812f23fe8d011575df196e793255120904c3138fead4",
+      "target_sha256": "891fad2f81bf748e9ddc812f23fe8d011575df196e793255120904c3138fead4",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 85190,
+      "source_metadata": {
+        "key": "photo/reina/1st.jpg",
+        "etag": "9319b0e616a0c297fa2a8f37a2aff970",
+        "last_modified": "2026-08-11T14:57:11.381Z",
+        "size": 85190,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/reina/official-photos/singles/1st-single/1st.jpg",
+        "etag": "9319b0e616a0c297fa2a8f37a2aff970",
+        "last_modified": "2026-11-08T04:54:07.973Z",
+        "size": 85190,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:09.348Z"
+    },
+    {
+      "old_key": "photo/reina/2nd.webp",
+      "new_key": "members/reina/official-photos/singles/2nd-single/2nd.webp",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:08.169Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "d643d277f88ab9d8eb4804946b6196462af89857053da96c12a901c41c1c35da",
+      "target_sha256": "d643d277f88ab9d8eb4804946b6196462af89857053da96c12a901c41c1c35da",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 66660,
+      "source_metadata": {
+        "key": "photo/reina/2nd.webp",
+        "etag": "b5dedd9e87cb7ff53ccc2ce8305880fa",
+        "last_modified": "2026-08-11T14:57:09.553Z",
+        "size": 66660,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/reina/official-photos/singles/2nd-single/2nd.webp",
+        "etag": "b5dedd9e87cb7ff53ccc2ce8305880fa",
+        "last_modified": "2026-11-08T04:54:10.535Z",
+        "size": 66660,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:11.730Z"
+    },
+    {
+      "old_key": "photo/reina/3rd.webp",
+      "new_key": "members/reina/official-photos/singles/3rd-single/3rd.webp",
+      "bucket": "227wiki",
+      "batch": "B14",
+      "started_at": "2026-11-08T04:54:08.757Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "e2b40ed5dfbdc36d25fd95a2e7309a16b62af6d2cfba8022ace6f56795173034",
+      "target_sha256": "e2b40ed5dfbdc36d25fd95a2e7309a16b62af6d2cfba8022ace6f56795173034",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 83244,
+      "source_metadata": {
+        "key": "photo/reina/3rd.webp",
+        "etag": "0f03b7bfdbfd05f20ee8578d859ecb6d",
+        "last_modified": "2026-08-11T14:57:11.039Z",
+        "size": 83244,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/reina/official-photos/singles/3rd-single/3rd.webp",
+        "etag": "0f03b7bfdbfd05f20ee8578d859ecb6d",
+        "last_modified": "2026-11-08T04:54:11.775Z",
+        "size": 83244,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:54:13.032Z"
+    }
+  ]
+}

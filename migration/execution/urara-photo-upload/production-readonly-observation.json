@@ -1,0 +1,46 @@
+[
+  {
+    "path": "/",
+    "legacy_resource_urls": [
+      "https://res.227wiki.eu.org/photo/avatar/graduated/kanae.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/moe.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/oto.jpg"
+    ],
+    "canonical_resource_urls": [],
+    "build_matches": []
+  },
+  {
+    "path": "/moe",
+    "legacy_resource_urls": [
+      "https://res.227wiki.eu.org/photo/avatar/graduated/kanae.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/moe.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/oto.jpg",
+      "https://res.227wiki.eu.org/photo/moe/13th.jpg"
+    ],
+    "canonical_resource_urls": [],
+    "build_matches": []
+  },
+  {
+    "path": "/kanae",
+    "legacy_resource_urls": [
+      "https://res.227wiki.eu.org/photo/avatar/graduated/kanae.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/moe.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/oto.jpg",
+      "https://res.227wiki.eu.org/photo/kanae/11th.jpeg"
+    ],
+    "canonical_resource_urls": [],
+    "build_matches": []
+  },
+  {
+    "path": "/oto",
+    "legacy_resource_urls": [
+      "https://res.227wiki.eu.org/photo/avatar/graduated/kanae.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/moe.jpg",
+      "https://res.227wiki.eu.org/photo/avatar/graduated/oto.jpg",
+      "https://res.227wiki.eu.org/photo/oto/11th.jpg",
+      "https://res.227wiki.eu.org/signature/oto-sig.svg"
+    ],
+    "canonical_resource_urls": [],
+    "build_matches": []
+  }
+]

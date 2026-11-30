@@ -1,0 +1,105 @@
+[
+  {
+    "url": "http://127.0.0.1:4329/member/",
+    "title": "Member | 22/7 WiKi",
+    "visibleImages": [
+      {
+        "src": "https://res.227wiki.eu.org/photo/avatar/graduated/kanae.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/members/misaki/profile/avatars/sets/16th/avatar.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/photo/avatar/graduated/mizuha.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/photo/avatar/graduated/chiharu.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/photo/avatar/graduated/urara.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/photo/avatar/graduated/reina.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/members/iko/profile/avatars/sets/16th/avatar.jpg",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/photo/avatar/graduated/ruri.jpg",
+        "loaded": true
+      }
+    ],
+    "audio": []
+  },
+  {
+    "url": "http://127.0.0.1:4329/discography/releases/9th-single/",
+    "title": "曇り空の向こうは晴れている | 22/7 WiKi",
+    "visibleImages": [
+      {
+        "src": "https://res.227wiki.eu.org/music/singles/9th-single/artwork/cover.webp",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/music/singles/9th-single/artwork/editions/limited-a/cover.webp",
+        "loaded": true
+      }
+    ],
+    "audio": []
+  },
+  {
+    "url": "http://127.0.0.1:4329/live/2020/2020-anniversary-live/",
+    "title": "22/7 Anniversary Live 2020 | 22/7 WiKi",
+    "visibleImages": [
+      {
+        "src": "https://res.227wiki.eu.org/events/2020/2020-anniversary-live/key-visuals/poster.png",
+        "loaded": true
+      },
+      {
+        "src": "https://res.227wiki.eu.org/photo/live/a2020/2.png",
+        "loaded": true
+      }
+    ],
+    "audio": []
+  },
+  {
+    "url": "http://127.0.0.1:4329/tv/keisanchu/",
+    "title": "22/7 計算中 | 22/7 WiKi",
+    "visibleImages": [
+      {
+        "src": "https://res.227wiki.eu.org/photo/tv/keisanchu/logo.svg",
+        "loaded": true
+      }
+    ],
+    "audio": []
+  },
+  {
+    "url": "http://127.0.0.1:4329/",
+    "title": "22/7 WiKi",
+    "visibleImages": [],
+    "audio": []
+  },
+  {
+    "url": "http://127.0.0.1:4329/member/chiharu/",
+    "title": "帆風千春 | 22/7 WiKi",
+    "visibleImages": [
+      {
+        "src": "https://res.227wiki.eu.org/members/chiharu/official-photos/other/chiharu-era.jpg",
+        "loaded": true
+      }
+    ],
+    "audio": [
+      {
+        "src": "https://res.227wiki.eu.org/members/chiharu/audio/voice-samples/hibiki/chiharu.mp3",
+        "readyState": 4,
+        "error": null
+      }
+    ]
+  }
+]

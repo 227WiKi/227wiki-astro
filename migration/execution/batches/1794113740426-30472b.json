@@ -1,0 +1,405 @@
+{
+  "bucket": "227wiki",
+  "results": [
+    {
+      "old_key": "photo/sally/9th.webp",
+      "new_key": "members/sally/official-photos/singles/9th-single/9th-v1.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:27.999Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f87c96a46d27d7750d10afdf4f8cd87d036ce9acd35aa98ad2fae4be07d02741",
+      "target_sha256": "f87c96a46d27d7750d10afdf4f8cd87d036ce9acd35aa98ad2fae4be07d02741",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 83300,
+      "source_metadata": {
+        "key": "photo/sally/9th.webp",
+        "etag": "80e3bdaba2eb467972970bb543700ff8",
+        "last_modified": "2026-09-14T04:13:36.250Z",
+        "size": 83300,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/9th-single/9th-v1.webp",
+        "etag": "80e3bdaba2eb467972970bb543700ff8",
+        "last_modified": "2026-11-08T04:55:30.683Z",
+        "size": 83300,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:31.863Z"
+    },
+    {
+      "old_key": "photo/sally/7th.webp",
+      "new_key": "members/sally/official-photos/singles/7th-single/7th.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:27.999Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "f5e91e3f39dde18b181dc1de61a770a6dcdef294fc1c9c8be0b02332cf6262b4",
+      "target_sha256": "f5e91e3f39dde18b181dc1de61a770a6dcdef294fc1c9c8be0b02332cf6262b4",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 41784,
+      "source_metadata": {
+        "key": "photo/sally/7th.webp",
+        "etag": "1b01e2933dc9e2b2c792d314187c1ed9",
+        "last_modified": "2026-09-14T04:13:33.592Z",
+        "size": 41784,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/7th-single/7th.webp",
+        "etag": "1b01e2933dc9e2b2c792d314187c1ed9",
+        "last_modified": "2026-11-08T04:55:30.492Z",
+        "size": 41784,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:31.908Z"
+    },
+    {
+      "old_key": "photo/sally/9th-2.webp",
+      "new_key": "members/sally/official-photos/singles/9th-single/9th-v2.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:27.999Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "0aca0777b985ee563e1b5956f92cc074985749f3755b159af77303601b4ce8f9",
+      "target_sha256": "0aca0777b985ee563e1b5956f92cc074985749f3755b159af77303601b4ce8f9",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 91396,
+      "source_metadata": {
+        "key": "photo/sally/9th-2.webp",
+        "etag": "86a6ac2986d7e6b2c6ef4bd86e7e25a6",
+        "last_modified": "2026-09-14T04:13:33.774Z",
+        "size": 91396,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/9th-single/9th-v2.webp",
+        "etag": "86a6ac2986d7e6b2c6ef4bd86e7e25a6",
+        "last_modified": "2026-11-08T04:55:30.510Z",
+        "size": 91396,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:32.039Z"
+    },
+    {
+      "old_key": "photo/sally/8th.webp",
+      "new_key": "members/sally/official-photos/singles/8th-single/8th.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:27.999Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "4eb06149c4812aba1b7d5e8bf27ef73ea50fa1ecf36f16f5050c096127974f07",
+      "target_sha256": "4eb06149c4812aba1b7d5e8bf27ef73ea50fa1ecf36f16f5050c096127974f07",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 27256,
+      "source_metadata": {
+        "key": "photo/sally/8th.webp",
+        "etag": "b0def9d1512ddadff60bd2187f4e88f1",
+        "last_modified": "2026-09-14T04:13:33.673Z",
+        "size": 27256,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/singles/8th-single/8th.webp",
+        "etag": "b0def9d1512ddadff60bd2187f4e88f1",
+        "last_modified": "2026-11-08T04:55:30.670Z",
+        "size": 27256,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:32.181Z"
+    },
+    {
+      "old_key": "photo/sally/WhiteDress.webp",
+      "new_key": "members/sally/official-photos/other/debut.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:31.863Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "99a756a8c2f85daad46d2d05202fd0b4f77860418ddcc17570295d4ddb7f0529",
+      "target_sha256": "99a756a8c2f85daad46d2d05202fd0b4f77860418ddcc17570295d4ddb7f0529",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 62204,
+      "source_metadata": {
+        "key": "photo/sally/WhiteDress.webp",
+        "etag": "bf1b4465213abfde97fd721e36d5eb6e",
+        "last_modified": "2026-09-14T04:13:54.566Z",
+        "size": 62204,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/sally/official-photos/other/debut.webp",
+        "etag": "bf1b4465213abfde97fd721e36d5eb6e",
+        "last_modified": "2026-11-08T04:55:34.480Z",
+        "size": 62204,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:35.771Z"
+    },
+    {
+      "old_key": "photo/satsuki/14th.webp",
+      "new_key": "members/satsuki/official-photos/singles/14th-single/14th.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:32.181Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "c6603dae1367b05cb4b2b2ded36f9f8c402a892c4aeec82a60261df55d334f52",
+      "target_sha256": "c6603dae1367b05cb4b2b2ded36f9f8c402a892c4aeec82a60261df55d334f52",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 95804,
+      "source_metadata": {
+        "key": "photo/satsuki/14th.webp",
+        "etag": "c33cea63137eb01c6ee89fa64d7718ad",
+        "last_modified": "2026-08-11T14:57:10.260Z",
+        "size": 95804,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/satsuki/official-photos/singles/14th-single/14th.webp",
+        "etag": "c33cea63137eb01c6ee89fa64d7718ad",
+        "last_modified": "2026-11-08T04:55:34.465Z",
+        "size": 95804,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:35.921Z"
+    },
+    {
+      "old_key": "photo/satsuki/12th.jpg",
+      "new_key": "members/satsuki/official-photos/singles/12th-single/12th.jpg",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:31.908Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "e5c3785dff16336310425952f23fbb9559329f8ae64ad86fb9f9c1d9caeaf454",
+      "target_sha256": "e5c3785dff16336310425952f23fbb9559329f8ae64ad86fb9f9c1d9caeaf454",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 207502,
+      "source_metadata": {
+        "key": "photo/satsuki/12th.jpg",
+        "etag": "1aa11a7928abe790b64f60686267cf9a",
+        "last_modified": "2026-08-11T14:57:10.096Z",
+        "size": 207502,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/satsuki/official-photos/singles/12th-single/12th.jpg",
+        "etag": "1aa11a7928abe790b64f60686267cf9a",
+        "last_modified": "2026-11-08T04:55:34.791Z",
+        "size": 207502,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:36.105Z"
+    },
+    {
+      "old_key": "photo/satsuki/13th.jpg",
+      "new_key": "members/satsuki/official-photos/singles/13th-single/13th.jpg",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:32.039Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "8b41888952c691b55f622e100e3d52492500b473daa8029a5474a3726c50c303",
+      "target_sha256": "8b41888952c691b55f622e100e3d52492500b473daa8029a5474a3726c50c303",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 267685,
+      "source_metadata": {
+        "key": "photo/satsuki/13th.jpg",
+        "etag": "e65a1267cbae00ba3630b6fc210161e7",
+        "last_modified": "2026-08-11T14:57:11.587Z",
+        "size": 267685,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/satsuki/official-photos/singles/13th-single/13th.jpg",
+        "etag": "e65a1267cbae00ba3630b6fc210161e7",
+        "last_modified": "2026-11-08T04:55:34.944Z",
+        "size": 267685,
+        "http_metadata": {
+          "contentType": "image/jpeg"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:36.329Z"
+    },
+    {
+      "old_key": "photo/satsuki/15th.webp",
+      "new_key": "members/satsuki/official-photos/singles/15th-single/15th.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:35.771Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "0d17f6721d1cf98ef9deae4aa77912c173ff589d111aa77d40e091b08e18110c",
+      "target_sha256": "0d17f6721d1cf98ef9deae4aa77912c173ff589d111aa77d40e091b08e18110c",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 84132,
+      "source_metadata": {
+        "key": "photo/satsuki/15th.webp",
+        "etag": "dfc79f356d9b4e1dfc9cbd3a0b49c77c",
+        "last_modified": "2026-08-11T14:57:11.603Z",
+        "size": 84132,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/satsuki/official-photos/singles/15th-single/15th.webp",
+        "etag": "dfc79f356d9b4e1dfc9cbd3a0b49c77c",
+        "last_modified": "2026-11-08T04:55:38.066Z",
+        "size": 84132,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:39.275Z"
+    },
+    {
+      "old_key": "photo/satsuki/16th.webp",
+      "new_key": "members/satsuki/official-photos/singles/16th-single/16th.webp",
+      "bucket": "227wiki",
+      "batch": "B19",
+      "started_at": "2026-11-08T04:55:35.921Z",
+      "migration_status": "COMPLETED",
+      "operation": "COPY_GET_PUT",
+      "put_attempted": true,
+      "put_performed": true,
+      "source_sha256": "0229fa3d777617aedb0c3477ccd95b0c430b2fb5e0d5c10ebfd80cfac4550468",
+      "target_sha256": "0229fa3d777617aedb0c3477ccd95b0c430b2fb5e0d5c10ebfd80cfac4550468",
+      "metadata_status": "VERIFIED_MATCH",
+      "source_preserved": true,
+      "source_size": 106008,
+      "source_metadata": {
+        "key": "photo/satsuki/16th.webp",
+        "etag": "7c2ddc1847e93703f68dab90933d7bb9",
+        "last_modified": "2026-08-11T14:57:10.584Z",
+        "size": 106008,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "target_metadata": {
+        "key": "members/satsuki/official-photos/singles/16th-single/16th.webp",
+        "etag": "7c2ddc1847e93703f68dab90933d7bb9",
+        "last_modified": "2026-11-08T04:55:38.387Z",
+        "size": 106008,
+        "http_metadata": {
+          "contentType": "image/webp"
+        },
+        "custom_metadata": {},
+        "storage_class": "Standard"
+      },
+      "error": "",
+      "finished_at": "2026-11-08T04:55:40.100Z"
+    }
+  ]
+}

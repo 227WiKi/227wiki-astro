@@ -1,0 +1,27 @@
+{
+  "built_urara_photo_keys_present": 9,
+  "astro_pages": 476,
+  "old_wiki_offline_build": "PASSED",
+  "suzuhana_build": "PASSED",
+  "suzuhana_types": "PASSED",
+  "suzuhana_homepage_canonical_avatars": 3,
+  "expected_existing_file_changes": {
+    "227wiki": [
+      "docs/member/urara.md"
+    ],
+    "227wiki-astro": [
+      "docs/migration/r2-resource-path-sync/resolved-path-mapping.json",
+      "docs/migration/r2-resource-path-sync/unresolved-references.csv",
+      "migration/reports/r2-full-bucket-cleanup-audit.md",
+      "src/content/members/urara.md"
+    ],
+    "suzuhana.moe": [
+      "README.md",
+      "data/kanae/profile.json",
+      "data/moe/profile.json"
+    ]
+  },
+  "excluded_current_execution_journal": "Still being written during baseline; independently validated by full inventory reconciliation",
+  "unrelated_existing_changes": [],
+  "original_user_work_preserved": true
+}

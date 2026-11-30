@@ -1,0 +1,490 @@
+{
+  "phase": 1,
+  "status": "COMPLETE_WITH_REVIEW",
+  "generated_at": "2026-11-08T02:42:33.181Z",
+  "transport": "Cloudflare plugin GET captures, validated offline replay",
+  "buckets": [
+    {
+      "bucket": "227wiki",
+      "count": 13127,
+      "pages": [
+        {
+          "number": 1,
+          "count": 1000,
+          "query": {
+            "per_page": 1000
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZsdW5hJTJGbW9iMjk2Y0JDLmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5ZWYxYTUwNDI1ZTcxZDMyYzFlZjNhNzIwOSUyMiU3RA==",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 2,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZsdW5hJTJGbW9iMjk2Y0JDLmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5ZWYxYTUwNDI1ZTcxZDMyYzFlZjNhNzIwOSUyMiU3RA=="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZtYW8lMkZtb2JLd1NYVHQuanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTllYjYyNmMxMGQzMmZhZDE2ODcwMzZiNWY4JTIyJTdE",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 3,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZtYW8lMkZtb2JLd1NYVHQuanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTllYjYyNmMxMGQzMmZhZDE2ODcwMzZiNWY4JTIyJTdE"
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZtb2UlMkY1MDFhOTMwMDVkYTQxOGJmZmM0OGY2OGM1ODNjYi0wMS5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWU3YzU2NWU2MTAxZTNjY2E1NzYxYmEyNDklMjIlN0Q=",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 4,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZtb2UlMkY1MDFhOTMwMDVkYTQxOGJmZmM0OGY2OGM1ODNjYi0wMS5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWU3YzU2NWU2MTAxZTNjY2E1NzYxYmEyNDklMjIlN0Q="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZuYW8lMkZtb2JnekRtTlguanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTllNDExZTcxMzk5NGYzYTA2MWQyYWVlNGQ5JTIyJTdE",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 5,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZuYW8lMkZtb2JnekRtTlguanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTllNDExZTcxMzk5NGYzYTA2MWQyYWVlNGQ5JTIyJTdE"
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZzYXRzdWtpJTJGbW9iblZjZGx4LmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5ZTA3Y2M0MDMxMDA3YTkwZTQxNTJjODBlMSUyMiU3RA==",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 6,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmJsb2clMkZzYXRzdWtpJTJGbW9iblZjZGx4LmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5ZTA3Y2M0MDMxMDA3YTkwZTQxNTJjODBlMSUyMiU3RA=="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmFzYW9rYV9tYW9fXyUyRjIwMjMtMDEtMDVfMTItMzMtMjdfVVRDXzEuanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTljZGFmNjI3OGU5Y2IxNTg2MWVkNDdkNWNiJTIyJTdE",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 7,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmFzYW9rYV9tYW9fXyUyRjIwMjMtMDEtMDVfMTItMzMtMjdfVVRDXzEuanBnJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZTljZGFmNjI3OGU5Y2IxNTg2MWVkNDdkNWNiJTIyJTdE"
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmN1cmVfcmlub2NoaSUyRjIwMjMtMDItMjNfMTItNTYtMDlfVVRDLnR4dCUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5YzliMGRmNWVlOWQ2OWMyZWU0NDVkNGE1MCUyMiU3RA==",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 8,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmN1cmVfcmlub2NoaSUyRjIwMjMtMDItMjNfMTItNTYtMDlfVVRDLnR4dCUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5YzliMGRmNWVlOWQ2OWMyZWU0NDVkNGE1MCUyMiU3RA=="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmthd2FzZV91dGElMkYyMDIxLTA1LTA2XzA5LTExLTI0X1VUQy50eHQlMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWQzY2E1ODMxMTU2MTZkOWEwZDI0ODQxZTclMjIlN0Q=",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 9,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRmthd2FzZV91dGElMkYyMDIxLTA1LTA2XzA5LTExLTI0X1VUQy50eHQlMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWQzY2E1ODMxMTU2MTZkOWEwZDI0ODQxZTclMjIlN0Q="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRnNhbGx5YW1ha2klMkYyMDE4LTA5LTA4XzAxLTE1LTEzX1VUQy5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWM1YzcyMTE5MjMxMjY5MmViZTcyNWMxYjklMjIlN0Q=",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 10,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRmluc3RhZ3JhbSUyRnNhbGx5YW1ha2klMkYyMDE4LTA5LTA4XzAxLTE1LTEzX1VUQy5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOWM1YzcyMTE5MjMxMjY5MmViZTcyNWMxYjklMjIlN0Q="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkYlNDBvdG9fYW1heWEyMjclMkZvdG9fYW1heWEyMjctMTUzNzU2MDAxMTcyMzEyNDczNi0yMDIyMDYxN18wNjE3MjctaW1nMS5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOTk0Nzc2ZjJlNGIxYzM5ZWI3YmFiNzU5ODElMjIlN0Q=",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 11,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkYlNDBvdG9fYW1heWEyMjclMkZvdG9fYW1heWEyMjctMTUzNzU2MDAxMTcyMzEyNDczNi0yMDIyMDYxN18wNjE3MjctaW1nMS5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOTk0Nzc2ZjJlNGIxYzM5ZWI3YmFiNzU5ODElMjIlN0Q="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkZtaW5hX2tpeW9pMjI3JTJGbWluYV9raXlvaTIyNy0xNTI1OTczOTc2NDY3Mzc0MDgwLTIwMjIwNTE1LTAxLmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5YTRjNGFjNmU3MzlmOTNhNTBlMzljYWFlMyUyMiU3RA==",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 12,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkZtaW5hX2tpeW9pMjI3JTJGbWluYV9raXlvaTIyNy0xNTI1OTczOTc2NDY3Mzc0MDgwLTIwMjIwNTE1LTAxLmpwZyUyMiUyQyUyMnV1aWQlMjIlM0ElMjI3ZTYwMGU5YTRjNGFjNmU3MzlmOTNhNTBlMzljYWFlMyUyMiU3RA=="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkZtb2VwaXlvXzIyNyUyRm1vZXBpeW9fMjI3XzExMTE0NTI0NjU5MjMxMjUyNTBfcGhvdG9fMV8yMDE5MDMyOC5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOTljY2Y1NDQ1ZDZiNTI2YzA4YzY4ZTA4NDclMjIlN0Q=",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 13,
+          "count": 1000,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIyYXJjaGl2ZSUyRnglMkZtb2VwaXlvXzIyNyUyRm1vZXBpeW9fMjI3XzExMTE0NTI0NjU5MjMxMjUyNTBfcGhvdG9fMV8yMDE5MDMyOC5qcGclMjIlMkMlMjJ1dWlkJTIyJTNBJTIyN2U2MDBlOTljY2Y1NDQ1ZDZiNTI2YzA4YzY4ZTA4NDclMjIlN0Q="
+          },
+          "result_info": {
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIycGhvdG8lMkZyZWluYSUyRjd0aC53ZWJwJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZWFjMmI3N2M3MjAwMDA0NjdhMjExNjk5ZjEzJTIyJTdE",
+            "is_truncated": true,
+            "per_page": 1000
+          }
+        },
+        {
+          "number": 14,
+          "count": 127,
+          "query": {
+            "per_page": 1000,
+            "cursor": "1-JTdCJTIydiUyMiUzQTElMkMlMjJzdGFydEFmdGVyJTIyJTNBJTIycGhvdG8lMkZyZWluYSUyRjd0aC53ZWJwJTIyJTJDJTIydXVpZCUyMiUzQSUyMjdlNjAwZWFjMmI3N2M3MjAwMDA0NjdhMjExNjk5ZjEzJTIyJTdE"
+          },
+          "result_info": null
+        }
+      ],
+      "termination": "MISSING_INFO_EMPTY_BOUNDARY_PROBE"
+    },
+    {
+      "bucket": "227wiki-res",
+      "count": 287,
+      "pages": [
+        {
+          "number": 1,
+          "count": 287,
+          "query": {
+            "per_page": 1000
+          },
+          "result_info": null
+        }
+      ],
+      "termination": "MISSING_INFO_EMPTY_BOUNDARY_PROBE"
+    }
+  ],
+  "repository": {
+    "repository_root": "/Users/astral/Desktop/Projects/227wiki-astro",
+    "branch": "dev",
+    "head": "f922dc48d27ecf982a1a4289df44dffccf1e7617",
+    "node": "v24.15.0",
+    "package_manager": "npm@11.12.1",
+    "lockfiles": [
+      "package-lock.json"
+    ],
+    "astro": {
+      "version_range": "^7.3.2",
+      "directories": [
+        "src/assets",
+        "src/components",
+        "src/config",
+        "src/content",
+        "src/layouts",
+        "src/lib",
+        "src/pages",
+        "src/scripts",
+        "src/styles"
+      ],
+      "output": "static (astro.config.mjs)"
+    },
+    "cloudflare_config_files": [],
+    "r2_related_scripts": [
+      "scripts/r2-inventory.mjs",
+      "scripts/r2-inventory/api.mjs",
+      "scripts/r2-inventory/csv.mjs",
+      "scripts/r2-inventory/objects.mjs",
+      "scripts/r2-inventory/references.mjs",
+      "scripts/r2-inventory/reports.mjs",
+      "scripts/r2-inventory/validate.mjs"
+    ],
+    "worktree_changes_at_run_start": "M .gitignore\n M docs/listening-embeds.md\n M docs/ui-design-audit.md\n M scripts/check-live-output.mjs\n D src/components/prototype/CossDialogProbe.tsx\n D src/components/prototype/LiveMemberCardDemo.tsx\n M src/components/wiki/article/Infobox.astro\n M src/components/wiki/article/WikiArticleLayout.astro\n M src/content.config.ts\n D src/pages/lab/[demo].astro\n D src/pages/lab/listening/[scenario].astro\n D src/pages/lab/song-index/[scenario].astro\n D src/pages/lab/ui/index.astro\n M src/pages/tv/index.astro\n M tests/ui-rules.test.mjs\n?? docs/migration/keisanchu-audit.json\n?? docs/migration/keisanchu-report.md\n?? docs/migration/keisanchu-watch-checks.json\n?? docs/tv-data-model.md\n?? docs/tv-index-ui.md\n?? migration/\n?? scripts/migrate-keisanchu.mjs\n?? scripts/r2-inventory.mjs\n?? scripts/r2-inventory/\n?? src/components/wiki/tv/\n?? src/content/tv/\n?? src/lib/tv-content.ts\n?? src/lib/tv-markdown.ts\n?? src/lib/tv-media.ts\n?? src/lib/tv-schema.ts\n?? src/lib/tv.ts\n?? src/pages/tv/[program]/\n?? tests/r2-inventory.test.mjs\n?? tests/tv.test.mjs",
+    "local_credentials_ignored": [
+      {
+        "file": ".env",
+        "ignored": true
+      },
+      {
+        "file": ".env.local",
+        "ignored": true
+      },
+      {
+        "file": ".env.production",
+        "ignored": true
+      },
+      {
+        "file": ".dev.vars",
+        "ignored": true
+      },
+      {
+        "file": ".dev.vars.local",
+        "ignored": true
+      }
+    ],
+    "credentials_in_environment": {
+      "account_id": false,
+      "api_token": false
+    }
+  },
+  "tool_sha256": {
+    "scripts/r2-inventory.mjs": "895de1056bf049f29ca3fcb6b1b8ab1463148b4f9fc3a26e482e4b42c46006e7",
+    "scripts/r2-inventory/api.mjs": "67d35df4fb2b4511b8c84be54f862ceaf66e333fd42990d5b2c3564d326275fd",
+    "scripts/r2-inventory/csv.mjs": "66d0a5d33a243043adbd5eb13fcdc3e6ab11ad8aaf30e413a259bc266a275357",
+    "scripts/r2-inventory/objects.mjs": "95bdb935c46a885044282d00bcd5fcf1441b4fa08c9659ac10f9b4587595ca45",
+    "scripts/r2-inventory/references.mjs": "582ec13a53151711a6456d3979788eb8b090d854c809b24fbe34862ddc42da7d",
+    "scripts/r2-inventory/reports.mjs": "08179ba40de4fe2d8f623e1ffb0f17003e2f57413e8b1efdc954671b0ef9b6ff",
+    "scripts/r2-inventory/validate.mjs": "32029b03aea62ae5ecfd59002848b1b4b7ab1e3fca0362bd233d137d16603ada"
+  },
+  "statistics": {
+    "total_objects": 13414,
+    "total_bytes": 7755164399,
+    "buckets": {
+      "227wiki": {
+        "count": 13127,
+        "bytes": 7470319978
+      },
+      "227wiki-res": {
+        "count": 287,
+        "bytes": 284844421
+      }
+    },
+    "categories": {
+      "Archive": 12749,
+      "Member": 362,
+      "Avatar": 83,
+      "Music": 50,
+      "Event": 21,
+      "Program": 19,
+      "Audio": 65,
+      "Branding": 18,
+      "Site": 22,
+      "Unknown": 25
+    },
+    "statuses": {
+      "KEEP": 12749,
+      "MOVE": 0,
+      "REVIEW": 362,
+      "UNUSED": 303
+    },
+    "duplicate_groups": 300,
+    "duplicate_candidate_objects": 933,
+    "within_bucket_duplicate_groups": 57,
+    "cross_bucket_duplicate_groups": 244,
+    "zero_byte_objects": 328,
+    "folder_markers": 45,
+    "zero_byte_files": 283,
+    "mime_mismatches": 0,
+    "missing_content_type": 21,
+    "generic_content_type": 29,
+    "unknown_extension_mime": 1,
+    "extension_anomalies": 6,
+    "scanned_files": 640,
+    "reference_rows": 437,
+    "confirmed_static_rows": 391,
+    "referenced_objects": 290,
+    "multiple_reference_objects": 18,
+    "no_static_reference_objects": 13124,
+    "dynamic_candidate_objects": 38,
+    "dynamic_expression_rows": 29,
+    "missing_reference_rows": 66,
+    "manual_review_objects": 362
+  },
+  "files": {
+    "README.md": {
+      "sha256": "b0f4fe0289a81b7668dbabd6e2b27b1378cec34c7f6383d9740f7cd5f8554d75",
+      "bytes": 4127
+    },
+    "project-inspection.json": {
+      "sha256": "82e5ab0391a90a8057332d7e36f83a1d09d311ab05e133e473ab50b8c9ae6427",
+      "bytes": 2436
+    },
+    "inventory/raw/227wiki-0001.json": {
+      "sha256": "6a5f75b4a686bdd0b78401664c423b49af1ecf72be0a1cb9dc159bf9c07c2457",
+      "bytes": 260940
+    },
+    "inventory/raw/227wiki-0002.json": {
+      "sha256": "682878b6379fab695b9c2ebe36bed76e089c28f07abe4b074317aba0d9e2068d",
+      "bytes": 253882
+    },
+    "inventory/raw/227wiki-0003.json": {
+      "sha256": "491910abe7a87381898a962ac7a6031028d4e502cdf891c6bab4073af3b8a2f6",
+      "bytes": 255124
+    },
+    "inventory/raw/227wiki-0004.json": {
+      "sha256": "9531f7977eb772b9cbdc626e260786b59166dee9d3bf0f41b394001851ee53b0",
+      "bytes": 269622
+    },
+    "inventory/raw/227wiki-0005.json": {
+      "sha256": "70ae5318d707394d561ccc8ad993129dbe5cf067c573e1dee63f81e148d5509c",
+      "bytes": 260105
+    },
+    "inventory/raw/227wiki-0006.json": {
+      "sha256": "b004ed2979982c4d6b000b26318e7ba57025c4597124d3cba760152876d57cdc",
+      "bytes": 281863
+    },
+    "inventory/raw/227wiki-0007.json": {
+      "sha256": "ea8048f3d17d99434d5a071ec93ebe063979526d58b36030b798811f7bee58bd",
+      "bytes": 285245
+    },
+    "inventory/raw/227wiki-0008.json": {
+      "sha256": "c2233b649234529a45649be56fa46668d80d8271ca3410085a4ec7dda47e47d5",
+      "bytes": 285615
+    },
+    "inventory/raw/227wiki-0009.json": {
+      "sha256": "749e579ca3cf0cbdb07151c148c49d7081de5b3a9d77fd6c7dfafe1f0607e17e",
+      "bytes": 284700
+    },
+    "inventory/raw/227wiki-0010.json": {
+      "sha256": "835f6a5313ccecb911fb301df963564a4d78f59ed0ccef22649030fad7f67b25",
+      "bytes": 287811
+    },
+    "inventory/raw/227wiki-0011.json": {
+      "sha256": "e59de8de64e0ff114c4d6eb3b96c8778958442acbccf1f6ffdcae8d9e936ca5d",
+      "bytes": 303192
+    },
+    "inventory/raw/227wiki-0012.json": {
+      "sha256": "9678d8cc29432db948af2246579246119b99d0efe03cc4d126ab4a824c17a418",
+      "bytes": 295024
+    },
+    "inventory/raw/227wiki-0013.json": {
+      "sha256": "10a962d7d746a9cb347327fbb369fb078b03698a87fee46090de78cf8a255de7",
+      "bytes": 278642
+    },
+    "inventory/raw/227wiki-0014.json": {
+      "sha256": "8eff86a66b8803d517741de177383dfdbead6a88b39f658bffe48e1f97e1079e",
+      "bytes": 28872
+    },
+    "inventory/raw/227wiki-end-probe.json": {
+      "sha256": "be4d86c15339abe6c5c0f010041c708cc0018d12655fae80b1ade4dfce8b0956",
+      "bytes": 54
+    },
+    "inventory/raw/227wiki-res-0001.json": {
+      "sha256": "79160f49823c0e719695d71745c3c26329a0e1c3c1ac0eeb66aa19bc36ea73fb",
+      "bytes": 64037
+    },
+    "inventory/raw/227wiki-res-end-probe.json": {
+      "sha256": "be4d86c15339abe6c5c0f010041c708cc0018d12655fae80b1ade4dfce8b0956",
+      "bytes": 54
+    },
+    "inventory/raw/domains.json": {
+      "sha256": "bb75d9558c8bc2394edfa79de8566b17315d47739829c87463e82235d79d4cea",
+      "bytes": 565
+    },
+    "inventory/227wiki.csv": {
+      "sha256": "d234b140dab444bfc2de78ca774e3e68f34d07d1c8782f7652a68b607e913467",
+      "bytes": 4381276
+    },
+    "inventory/227wiki-res.csv": {
+      "sha256": "7b8819f6f32c465f63d912480012e9000950f01add186502208d9161cb475e75",
+      "bytes": 79853
+    },
+    "mapping/object-key-mapping.csv": {
+      "sha256": "f4485b583e02fd7b13fd672315686d8965f5a3bfb3f3dfe23b5413d84951e365",
+      "bytes": 3086804
+    },
+    "reports/duplicates.csv": {
+      "sha256": "0b7928411f7be3938c0dcb858ae81323ec1cedf17e2334286b14a4204084b21d",
+      "bytes": 207327
+    },
+    "reports/empty-objects.csv": {
+      "sha256": "07c49483853577b0a0a3e3acd65e743fdad64f3d500acfc6587f71237a0aab6c",
+      "bytes": 37791
+    },
+    "reports/mime-mismatches.csv": {
+      "sha256": "d3d0c0db9f9004776a3d49465349f89755e47c818a945755e4de2936f1e0827c",
+      "bytes": 3791
+    },
+    "reports/extension-anomalies.csv": {
+      "sha256": "132858490602042b94f1a1fad32f49bc6225105ec468a769454164743dddb87b",
+      "bytes": 729
+    },
+    "reports/review-needed.csv": {
+      "sha256": "be9878f683ca4cd2776f66ea72c49ae90f784fc1485f6d3b0b903a7fe0f7c63c",
+      "bytes": 97126
+    },
+    "reports/referenced-key-not-found.csv": {
+      "sha256": "5a54a46d91c809d86f73a7e9458aee7505b3354092dd2b676550a399cc710e41",
+      "bytes": 8378
+    },
+    "reports/astro-references.csv": {
+      "sha256": "ee03ad88812f23c999debf9e0a459596f55a9e585d59bf363b9d65cee7996509",
+      "bytes": 61915
+    },
+    "reports/external-references.csv": {
+      "sha256": "6e37dc7f7aee848a4fb8c2c7aa8f0dca49ab2718acf136fb9c54ef3bc0268009",
+      "bytes": 357612
+    },
+    "reports/scan-coverage.csv": {
+      "sha256": "12e821b79663a6172f9ec20a905825c7cbda19e60cde3a6c223120118c0fc03e",
+      "bytes": 82251
+    },
+    "reports/dynamic-references.csv": {
+      "sha256": "7f374672e4e6afc0feb69dfaca904abcd32f5b3815dcb0b104c56163b176295b",
+      "bytes": 6048
+    },
+    "reports/statistics.json": {
+      "sha256": "594ca9a475f43bc9360fac6247117b332e7f6006de931c7ecce071465c8fb881",
+      "bytes": 1204
+    },
+    "reports/by-extension.csv": {
+      "sha256": "5ea23758e0b8a00373baf711ab7e330755430c9c5dcb5f07e03586a831c9cc2d",
+      "bytes": 708
+    },
+    "reports/by-prefix.csv": {
+      "sha256": "d72e56b5535c3f5829c65e054102ab8fbac8c6daeca8caad602208eac6549354",
+      "bytes": 5570
+    },
+    "reports/migration-summary.md": {
+      "sha256": "ce5ceb34401d895cdb306f04b2e64dfbdf4b23894ce7ff3cbd4eb57879559fee",
+      "bytes": 15400
+    },
+    "inventory/raw/requests.json": {
+      "sha256": "1c135b429fdcf26f156ca86bd85fc6587286691e689136610ab5074c6d8bb3da",
+      "bytes": 6033
+    },
+    "validation.json": {
+      "sha256": "1a0f876fe5d7f70d55dec9e0789051b2ac8fdce10926ab07ed05c3b869c81b30",
+      "bytes": 899
+    }
+  }
+}

@@ -2,7 +2,7 @@
 titleJa: "22/7 Anniversary Live 2020"
 kind: "live"
 officialUrl: "https://www.sonymusic.co.jp/artist/nanabunnonijyuuni/info/520327"
-poster: "photo/live/a2020/1.png"
+poster: "events/2020-anniversary-live-poster.png"
 shows:
   - id: show-2020-09-20-1
     date: "2020-09-20"
@@ -160,7 +160,7 @@ referenceNotes:
 
 22/7 Anniversary Live 2020 是22/7于2020年9月20日在LINE CUBE SHIBUYA举办的演唱会，总共有昼场和夜场两个场次，有线下观看和线上直播两种观看模式。演唱会的BD视频分别收录在[僕が持ってるものなら](/discography/releases/7th-single/)的完全生产限定版A/B中，Making收录在初回生产限定版中。
 
-![](https://res.227wiki.eu.org/photo/live/a2020/2.png)
+![](https://res.227wiki.eu.org/events/2020-anniversary-live-image-2.png)
 
 <b>场次:</b> 昼场/夜场
 

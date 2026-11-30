@@ -1,0 +1,121 @@
+---
+import { Card, CardPanel } from "@/components/ui/card";
+import { animeCastView, type AnimeMemberEntry } from "@/lib/anime";
+import type { AnimeCastItem, AnimeStaffGroup } from "@/lib/anime-schema";
+
+interface Props {
+  staff: AnimeStaffGroup[];
+  cast: AnimeCastItem[];
+  members: AnimeMemberEntry[];
+}
+
+const { staff, cast, members } = Astro.props;
+const castViews = cast.map((item) => animeCastView(item, members));
+---
+
+{staff.length > 0 && (
+  <section aria-labelledby="staff">
+    <h2 id="staff">制作人员</h2>
+    <Card className="min-w-0">
+      <CardPanel className="p-4">
+        <dl class="anime-staff-list divide-y text-sm leading-5">
+          {staff.map(({ role, names }) => (
+            <div class="grid min-w-0 grid-cols-1 gap-1 py-3 first:pt-0 last:pb-0 sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-4">
+              <dt class="text-muted-foreground">{role}</dt>
+              <dd lang="ja" class="min-w-0 font-medium [overflow-wrap:anywhere]">
+                {names.join("、")}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </CardPanel>
+    </Card>
+  </section>
+)}
+
+{castViews.length > 0 && (
+  <section aria-labelledby="cast">
+    <h2 id="cast">配音</h2>
+    <div class="anime-cast-grid grid min-w-0 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {castViews.map((item) => {
+        const Wrapper = item.href ? "a" : "div";
+        return (
+          <Wrapper
+            href={item.href}
+            class:list={[
+              "anime-cast-card block min-w-0 rounded-xl",
+              item.href &&
+                "group outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+            ]}
+          >
+            <Card
+              className={
+                item.href
+                  ? "h-full min-w-0 rounded-xl before:rounded-[calc(var(--radius-xl)-1px)] transition-colors group-hover:border-foreground/20 motion-reduce:transition-none"
+                  : "h-full min-w-0 rounded-xl before:rounded-[calc(var(--radius-xl)-1px)]"
+              }
+            >
+              <CardPanel className="flex min-w-0 items-center gap-3 p-2 pe-4">
+                {item.avatar ? (
+                  <img
+                    src={item.avatar}
+                    alt=""
+                    width={64}
+                    height={64}
+                    loading="lazy"
+                    decoding="async"
+                    class="size-16 shrink-0 rounded-[max(0px,calc(var(--radius-xl)-var(--spacing)*2-1px))] bg-muted object-cover"
+                  />
+                ) : (
+                  <span
+                    aria-hidden="true"
+                    class="flex size-16 shrink-0 items-center justify-center rounded-[max(0px,calc(var(--radius-xl)-var(--spacing)*2-1px))] bg-muted text-sm font-medium text-muted-foreground"
+                  >
+                    {item.actorName.slice(0, 1)}
+                  </span>
+                )}
+                <div class="flex min-w-0 flex-1 flex-col gap-1">
+                  <span
+                    lang="ja"
+                    class="anime-cast-actor truncate text-base font-medium leading-5"
+                    title={item.actorName}
+                  >
+                    {item.actorName}
+                  </span>
+                  <span
+                    lang="ja"
+                    class="anime-cast-character truncate text-sm leading-5 text-muted-foreground"
+                    title={item.character}
+                  >
+                    {item.character}
+                  </span>
+                </div>
+              </CardPanel>
+            </Card>
+          </Wrapper>
+        );
+      })}
+    </div>
+  </section>
+)}
+
+<style>
+  .anime-staff-list,
+  .anime-staff-list dd {
+    margin: 0;
+  }
+  a.anime-cast-card {
+    color: var(--card-foreground);
+    text-decoration: none;
+  }
+  a.anime-cast-card:focus-visible {
+    outline: none;
+  }
+  a.anime-cast-card .anime-cast-actor {
+    color: var(--wiki-brand);
+    text-underline-offset: 0.2em;
+  }
+  a.anime-cast-card:hover .anime-cast-actor {
+    text-decoration: underline;
+  }
+</style>

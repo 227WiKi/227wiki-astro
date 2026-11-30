@@ -1,0 +1,24 @@
+---
+import type { RadioEpisodeEntry, RadioMember } from "@/lib/radio";
+import EpisodeGrid from "@/components/wiki/program/EpisodeGrid.astro";
+import RadioEpisodeCard from "./RadioEpisodeCard.astro";
+
+interface Props { episodes: RadioEpisodeEntry[]; members?: RadioMember[]; headingLevel?: 2 | 3; groupByYear?: boolean; }
+const { episodes, members = [], headingLevel = 3, groupByYear = false } = Astro.props;
+const grouped = new Map<string, RadioEpisodeEntry[]>();
+for (const episode of episodes) {
+  const year = groupByYear ? episode.data.airDate.slice(0, 4) : "all";
+  if (!grouped.has(year)) grouped.set(year, []);
+  grouped.get(year)!.push(episode);
+}
+---
+<div data-episode-list class="flex min-w-0 flex-col gap-6">
+  {[...grouped].map(([year, entries]) => <EpisodeGrid
+    group={year}
+    label={groupByYear ? `${year} 年` : "历史分期"}
+    heading={groupByYear && grouped.size > 1}
+    headingLevel={headingLevel}
+  >
+    {entries.map((episode) => <RadioEpisodeCard episode={episode} members={members} />)}
+  </EpisodeGrid>)}
+</div>

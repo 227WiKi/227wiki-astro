@@ -12,7 +12,7 @@ signature: kanae-sign.svg
 characterRole:
   name: 丸山あかね
 
-avatar: photo/avatar/graduated/kanae.jpg
+avatar: members/kanae/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -42,46 +42,46 @@ bloodType: O
 officialPhotos:
   - id: "11th"
     label: "十一单"
-    path: "photo/kanae/11th.jpeg"
+    path: "members/kanae/official-photos/11th-single.jpeg"
   - id: "10th"
     label: "十单"
-    path: "photo/kanae/10th.jpeg"
+    path: "members/kanae/official-photos/10th-single.jpeg"
   - id: "9th-v2"
     label: "九单(v2)"
-    path: "photo/kanae/9th-2.jpg"
+    path: "members/kanae/official-photos/9th-single-v2.jpg"
   - id: "9th-v1"
     label: "九单(v1)"
-    path: "photo/kanae/9th.jpg"
+    path: "members/kanae/official-photos/9th-single-v1.jpg"
   - id: "8th"
     label: "八单"
-    path: "photo/kanae/8th.webp"
+    path: "members/kanae/official-photos/8th-single.webp"
   - id: "1st-album"
     label: "一专"
-    path: "photo/kanae/1st-album.webp"
+    path: "members/kanae/official-photos/1st-album.webp"
   - id: "7th"
     label: "七单"
-    path: "photo/kanae/7th.webp"
+    path: "members/kanae/official-photos/7th-single.webp"
   - id: "6th"
     label: "六单"
-    path: "photo/kanae/6th.webp"
+    path: "members/kanae/official-photos/6th-single.webp"
   - id: "5th"
     label: "五单"
-    path: "photo/kanae/5th.webp"
+    path: "members/kanae/official-photos/5th-single.webp"
   - id: "4th"
     label: "四单"
-    path: "photo/kanae/4th.webp"
+    path: "members/kanae/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "photo/kanae/3rd.webp"
+    path: "members/kanae/official-photos/3rd-single.webp"
   - id: "2nd"
     label: "二单"
-    path: "photo/kanae/2nd.webp"
+    path: "members/kanae/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "photo/kanae/kanae-1st.webp"
+    path: "members/kanae/official-photos/1st-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/kanae/WhiteDress.webp"
+    path: "members/kanae/official-photos/debut.webp"
 
 ---
 
@@ -101,7 +101,7 @@ officialPhotos:
 
 ## FREE TALK
 
-<video controls preload="metadata" src="https://res.227wiki.eu.org/video/freetalk/kanae.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
+<video controls preload="metadata" src="https://res.227wiki.eu.org/members/kanae/free-talk.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
 
 ## 毕业歌单
 

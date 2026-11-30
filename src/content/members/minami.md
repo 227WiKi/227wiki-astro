@@ -20,15 +20,15 @@ birthplace: "東京都"
 heightCm: 163
 bloodType: A
 
-avatar: photo/avatar/16th/minami.jpg
+avatar: members/minami/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "photo/minami/16th.webp"
+    path: "members/minami/official-photos/16th-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/minami/debut.webp"
+    path: "members/minami/official-photos/debut.webp"
 
 socials:
   - platform: x

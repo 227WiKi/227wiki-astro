@@ -12,7 +12,7 @@ signature: ruri-sign.svg
 characterRole:
   name: 戸田ジュン
 
-avatar: photo/avatar/graduated/ruri.jpg
+avatar: members/ruri/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -46,34 +46,34 @@ bloodType: A
 officialPhotos:
   - id: "photo-1"
     label: "吉宫瑠织时期"
-    path: "photo/ruri/ruri.jpeg"
+    path: "members/ruri/official-photos/photo-1.jpeg"
   - id: "8th"
     label: "八单"
-    path: "photo/ruri/8th.webp"
+    path: "members/ruri/official-photos/8th-single.webp"
   - id: "7th"
     label: "七单"
-    path: "photo/ruri/7th.webp"
+    path: "members/ruri/official-photos/7th-single.webp"
   - id: "6th"
     label: "六单"
-    path: "photo/ruri/6th.webp"
+    path: "members/ruri/official-photos/6th-single.webp"
   - id: "5th"
     label: "五单"
-    path: "photo/ruri/5th.webp"
+    path: "members/ruri/official-photos/5th-single.webp"
   - id: "4th"
     label: "四单"
-    path: "photo/ruri/4th.webp"
+    path: "members/ruri/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "photo/ruri/3rd.webp"
+    path: "members/ruri/official-photos/3rd-single.webp"
   - id: "2nd"
     label: "二单"
-    path: "photo/ruri/2nd.webp"
+    path: "members/ruri/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "photo/ruri/ruri-1st.webp"
+    path: "members/ruri/official-photos/ruri-1st.jpg"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/ruri/WhiteDress.webp"
+    path: "members/ruri/official-photos/debut.webp"
 
 socials:
   - platform: x

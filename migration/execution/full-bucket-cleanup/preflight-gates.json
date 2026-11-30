@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-08T08:32:56.301337+00:00",
+  "initial_object_count": 13432,
+  "guard_object_count": 13432,
+  "all_inventory_metadata_unchanged": true,
+  "verified_candidate_count": 312,
+  "canonical_targets": 333,
+  "protected_hash_objects": 39,
+  "active_dependencies": 0,
+  "historical_target_collisions_resolved": 260,
+  "workspace_files_unchanged": true,
+  "delete_allowlist_sha256": "e5fd99f53fb0aa2512079dec5a9944e7348cb7af8a7f24c76e25f11a7eff720d",
+  "user_authorization": "Execute R2 Full-Bucket Cleanup \u2014 227wiki; explicit exact candidate cleanup and deletion authorized",
+  "versioning_assumption": "Permanent deletion; no version-based rollback asserted"
+}

@@ -6,12 +6,12 @@ releaseNumber: 3
 releaseDate: "2018-08-22"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/3rd-2.jpg
+cover: music/singles/3rd-single-cover.jpg
 editions:
   - id: type-a
     name: 初回仕様限定盤 Type-A
     catalogNumber: SRCL-9891〜9892
-    cover: photo/songs/single/3rd-1.jpg
+    cover: music/singles/3rd-single-type-a-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -35,13 +35,15 @@ editions:
             variant: off-vocal
     bonusMedia:
       - medium: dvd
-        items:
-          - 理解者 -music video-
-          - 理解者 -music video making-
+        contents:
+          - number: 1
+            title: 理解者 -music video-
+          - number: 2
+            title: 理解者 -music video making-
   - id: type-b
     name: 初回仕様限定盤 Type-B
     catalogNumber: SRCL-9893〜9894
-    cover: photo/songs/single/3rd-2.jpg
+    cover: music/singles/3rd-single-cover.jpg
     audioDiscs:
       - label: CD
         tracks:
@@ -65,13 +67,15 @@ editions:
             variant: off-vocal
     bonusMedia:
       - medium: dvd
-        items:
-          - 22/7 割り切れないライブ ～シャンプーの匂いがした～ @ディファ有明 (2018.2.27)
-          - 22/7 割り切れないライブ ～シャンプーの匂いがした～ making
+        contents:
+          - number: 1
+            title: 22/7 割り切れないライブ ～シャンプーの匂いがした～ @ディファ有明 (2018.2.27)
+          - number: 2
+            title: 22/7 割り切れないライブ ～シャンプーの匂いがした～ making
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-9895
-    cover: photo/songs/single/3rd-3.jpg
+    cover: music/singles/3rd-single-regular-cover.jpg
     audioDiscs:
       - label: CD
         tracks:

@@ -1,0 +1,158 @@
+[
+  {
+    "member": "luna",
+    "file": "src/content/members/luna.md",
+    "old_key": "photo/luna/10th.webp",
+    "canonical_key": "members/luna/official-photos/10th-single.webp"
+  },
+  {
+    "member": "luna",
+    "file": "src/content/members/luna.md",
+    "old_key": "photo/luna/11th.jpg",
+    "canonical_key": "members/luna/official-photos/11th-single.jpg"
+  },
+  {
+    "member": "luna",
+    "file": "src/content/members/luna.md",
+    "old_key": "photo/luna/2nd-album.jpg",
+    "canonical_key": "members/luna/official-photos/2nd-album.jpg"
+  },
+  {
+    "member": "luna",
+    "file": "src/content/members/luna.md",
+    "old_key": "photo/luna/9th.jpg",
+    "canonical_key": "members/luna/official-photos/9th-single.jpg"
+  },
+  {
+    "member": "luna",
+    "file": "src/content/members/luna.md",
+    "old_key": "photo/luna/9th-2.jpg",
+    "canonical_key": "members/luna/official-photos/9th-single-v2.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/10th.webp",
+    "canonical_key": "members/moe/official-photos/10th-single.webp"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/11th.jpg",
+    "canonical_key": "members/moe/official-photos/11th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/1st.jpg",
+    "canonical_key": "members/moe/official-photos/1st-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/1st-album.jpg",
+    "canonical_key": "members/moe/official-photos/1st-album.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/2nd-album.jpg",
+    "canonical_key": "members/moe/official-photos/2nd-album.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/2nd.jpg",
+    "canonical_key": "members/moe/official-photos/2nd-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/3rd.jpg",
+    "canonical_key": "members/moe/official-photos/3rd-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/4th.jpg",
+    "canonical_key": "members/moe/official-photos/4th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/5th.jpg",
+    "canonical_key": "members/moe/official-photos/5th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/6th.jpg",
+    "canonical_key": "members/moe/official-photos/6th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/7th.jpg",
+    "canonical_key": "members/moe/official-photos/7th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/8th.jpg",
+    "canonical_key": "members/moe/official-photos/8th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/9th.jpg",
+    "canonical_key": "members/moe/official-photos/9th-single.jpg"
+  },
+  {
+    "member": "moe",
+    "file": "src/content/members/moe.md",
+    "old_key": "photo/moe/9th-2.jpg",
+    "canonical_key": "members/moe/official-photos/9th-single-v2.jpg"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/1st.webp",
+    "canonical_key": "members/mei/official-photos/1st-single.webp"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/2nd.webp",
+    "canonical_key": "members/mei/official-photos/2nd-single.webp"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/3rd.webp",
+    "canonical_key": "members/mei/official-photos/3rd-single.webp"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/4th.webp",
+    "canonical_key": "members/mei/official-photos/4th-single.webp"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/first.webp",
+    "canonical_key": "members/mei/official-photos/debut.webp"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/hikari.jpg",
+    "canonical_key": "members/mei/official-photos/hikari.jpg"
+  },
+  {
+    "member": "mei",
+    "file": "src/content/members/mei.md",
+    "old_key": "photo/mei/yui.jpg",
+    "canonical_key": "members/mei/official-photos/yui.jpg"
+  }
+]

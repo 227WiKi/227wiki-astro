@@ -1,0 +1,12 @@
+{
+  "members": [
+    "src/content/members/luna.md",
+    "src/content/members/moe.md",
+    "src/content/members/mei.md"
+  ],
+  "canonical_references": 26,
+  "old_photo_references": 0,
+  "resolved_unresolved_rows": 26,
+  "original_hashes_unchanged": true,
+  "normalized_hashes_unchanged": true
+}

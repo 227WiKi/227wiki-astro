@@ -1,0 +1,149 @@
+[
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/1st.jpg",
+    "new": "members/urara/official-photos/1st-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/2nd.jpg",
+    "new": "members/urara/official-photos/2nd-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/3rd.jpg",
+    "new": "members/urara/official-photos/3rd-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/4th.jpg",
+    "new": "members/urara/official-photos/4th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/5th.jpg",
+    "new": "members/urara/official-photos/5th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/6th.jpg",
+    "new": "members/urara/official-photos/6th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/7th.jpg",
+    "new": "members/urara/official-photos/7th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "photo/urara/8th.jpg",
+    "new": "members/urara/official-photos/8th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki-astro",
+    "file": "src/content/members/urara.md",
+    "old": "",
+    "new": "members/urara/official-photos/1st-album.webp",
+    "kind": "NEW_ALBUM_PHOTO"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/1st.jpg",
+    "new": "members/urara/official-photos/1st-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/2nd.jpg",
+    "new": "members/urara/official-photos/2nd-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/3rd.jpg",
+    "new": "members/urara/official-photos/3rd-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/4th.jpg",
+    "new": "members/urara/official-photos/4th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/5th.jpg",
+    "new": "members/urara/official-photos/5th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/6th.jpg",
+    "new": "members/urara/official-photos/6th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/7th.jpg",
+    "new": "members/urara/official-photos/7th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "photo/urara/8th.jpg",
+    "new": "members/urara/official-photos/8th-single.webp",
+    "kind": "PATH_REPLACEMENT"
+  },
+  {
+    "repository": "227wiki",
+    "file": "docs/member/urara.md",
+    "old": "",
+    "new": "members/urara/official-photos/1st-album.webp",
+    "kind": "NEW_ALBUM_PHOTO"
+  },
+  {
+    "repository": "suzuhana.moe",
+    "file": "data/moe/profile.json",
+    "old": "/images/signature/moe-sig.svg",
+    "new": "https://res.227wiki.eu.org/members/moe/profile/signature.svg",
+    "kind": "VERIFIED_CANONICAL_SIGNATURE"
+  },
+  {
+    "repository": "suzuhana.moe",
+    "file": "data/kanae/profile.json",
+    "old": "/images/signature/kanae-sig.svg",
+    "new": "https://res.227wiki.eu.org/members/kanae/profile/signature.svg",
+    "kind": "VERIFIED_CANONICAL_SIGNATURE"
+  },
+  {
+    "repository": "suzuhana.moe",
+    "file": "README.md",
+    "old": "/images/signature/kanae-sig.svg",
+    "new": "https://res.227wiki.eu.org/members/kanae/profile/signature.svg",
+    "kind": "VERIFIED_CANONICAL_SIGNATURE"
+  }
+]

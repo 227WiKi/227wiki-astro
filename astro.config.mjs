@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { checkBlogBuildMode } from './scripts/lib/blog/mode.mjs';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 import { siteUrl } from './src/config/site.ts';
@@ -8,7 +9,15 @@ export default defineConfig({
   site: siteUrl,
   output: 'static',
   trailingSlash: 'always',
-  integrations: [react()],
+  integrations: [
+    react(),
+    {
+      name: 'blog-source-mode',
+      hooks: {
+        'astro:config:setup': ({ command }) => checkBlogBuildMode(command),
+      },
+    },
+  ],
   vite: {
     plugins: [tailwindcss()],
     // Pre-bundle every npm module that src/**/*.ts(x) imports. Vite's scan of .astro
@@ -19,11 +28,13 @@ export default defineConfig({
     optimizeDeps: {
       include: [
         '@base-ui/react/dialog',
+        '@base-ui/react/input',
         '@base-ui/react/menu',
         '@base-ui/react/merge-props',
         '@base-ui/react/popover',
         '@base-ui/react/preview-card',
         '@base-ui/react/scroll-area',
+        '@base-ui/react/select',
         '@base-ui/react/tabs',
         '@base-ui/react/use-render',
         '@vidstack/react',

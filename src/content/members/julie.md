@@ -20,15 +20,15 @@ birthplace: "千叶县"
 heightCm: 155
 bloodType: A
 
-avatar: photo/avatar/16th/julie.jpg
+avatar: members/julie/profile/avatars/16th.jpg
 
 officialPhotos:
   - id: "16th"
     label: "十六单"
-    path: "photo/julie/16th.webp"
+    path: "members/julie/official-photos/16th-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/julie/debut.webp"
+    path: "members/julie/official-photos/debut.webp"
 
 socials:
   - platform: x

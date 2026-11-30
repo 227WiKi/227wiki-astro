@@ -1,0 +1,60 @@
+{
+  "completed_at": "2026-11-09T04:25:17.403543+00:00",
+  "final_inventory_at": "2026-11-09T04:23:50.405Z",
+  "bucket": "227wiki",
+  "expected": {
+    "luna": 5,
+    "moe": 14,
+    "mei": 7
+  },
+  "verified_by_member": {
+    "luna": 5,
+    "moe": 14,
+    "mei": 7
+  },
+  "uploaded": 26,
+  "skipped_identical": 0,
+  "conflicts": 0,
+  "failed": 0,
+  "added_bytes": 9646585,
+  "before_objects": 13120,
+  "after_objects": 13146,
+  "existing_object_metadata_unchanged": true,
+  "old_objects_deleted": 0,
+  "old_objects_overwritten": 0,
+  "new_keys_match_allowlist": true,
+  "source_original_sha256_unchanged": true,
+  "normalized_dimensions_preserved": true,
+  "real_format_conversions": 18,
+  "byte_preserving_copies": 8,
+  "jpeg_alpha_white_matte": 2,
+  "metadata_policy": "Content-Type only; custom metadata empty; Standard; no new cache policy",
+  "astro_reference_updates": 26,
+  "astro_other_content_unchanged": true,
+  "astro_check": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 4
+  },
+  "build": {
+    "status": "PASSED",
+    "html_pages": 476,
+    "content_schema": "PASSED"
+  },
+  "three_members_old_photo_references": 0,
+  "resolved_unresolved_rows": 26,
+  "remaining_original_missing_astro_keys": 34,
+  "unprocessed_out_of_scope_images": 9,
+  "unexpected_workspace_changes": [],
+  "changed_existing_files": [
+    "src/content/members/mei.md",
+    "src/content/members/luna.md",
+    "src/content/members/moe.md",
+    "migration/reports/r2-full-bucket-cleanup-audit.md",
+    "docs/migration/r2-resource-path-sync/unresolved-references.csv",
+    "docs/migration/r2-resource-path-sync/resolved-path-mapping.json"
+  ],
+  "r2_deletions": 0,
+  "production_deploy": false,
+  "commit_push": false
+}

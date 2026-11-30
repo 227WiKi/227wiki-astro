@@ -1,0 +1,6 @@
+{
+  "user_message": "批准",
+  "approval_scope": "275 exact old_key entries in migration/reports/r2-photo-prefix-cleanup-mapping.csv, bucket 227wiki, prefix photo/",
+  "constraints": "Reverify bytes/SHA256/Metadata before delete, retain canonical objects, verify after delete",
+  "approved_at_recorded": "2026-11-08T08:02:17.641958+00:00"
+}

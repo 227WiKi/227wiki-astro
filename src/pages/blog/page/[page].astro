@@ -1,0 +1,54 @@
+---
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogPagination from "@/components/blog/BlogPagination.astro";
+import BlogPostGrid from "@/components/blog/BlogPostGrid.astro";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+export async function getStaticPaths() {
+  const blog = await getBlogService();
+  const firstPage = blog.page(1);
+  const totalPages = firstPage?.totalPages ?? 0;
+  if (totalPages <= 1) return [];
+  return Array.from({ length: totalPages - 1 }, (_, index) => {
+    const pageNumber = index + 2;
+    return {
+      params: { page: String(pageNumber) },
+      props: { pageNumber },
+    };
+  });
+}
+
+interface Props {
+  pageNumber: number;
+}
+
+const { pageNumber } = Astro.props;
+const blog = await getBlogService();
+const pageData = blog.page(pageNumber);
+if (!pageData) {
+  throw new Error(`Blog posts page ${pageNumber} does not exist`);
+}
+---
+
+<BlogLayout
+  title={`全部博文 第 ${pageNumber} 页 - Blog`}
+  description={`按发布日期浏览全部 22/7 成员官方博客文章，第 ${pageNumber} 页。`}
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: `第 ${pageNumber} 页`, href: blogUrls.home(pageNumber) },
+  ]}
+  activeNav="home"
+  urls={blogUrls}
+>
+  <h1 class="sr-only">全部博文 第 {pageNumber} 页</h1>
+  <div class="flex min-w-0 flex-col gap-6">
+    <BlogPostGrid posts={pageData.posts} urls={blogUrls} headingLevel="h2" />
+    <BlogPagination
+      currentPage={pageData.currentPage}
+      totalPages={pageData.totalPages}
+      hrefForPage={(page) => blogUrls.home(page)}
+      label="全部博文分页"
+    />
+  </div>
+</BlogLayout>

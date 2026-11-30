@@ -12,7 +12,7 @@ signature: chiharu-sign.svg
 characterRole:
   name: 佐藤麗華
 
-avatar: photo/avatar/graduated/chiharu.jpg
+avatar: members/chiharu/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -52,38 +52,38 @@ bloodType: O
 officialPhotos:
   - id: "chiharu-era"
     label: "千春时期"
-    path: "photo/chiharu/chiharu.jpg"
+    path: "members/chiharu/official-photos/chiharu-era.jpg"
   - id: "7th"
     label: "七单"
-    path: "photo/chiharu/7th.webp"
+    path: "members/chiharu/official-photos/7th-single.webp"
   - id: "6th"
     label: "六单"
-    path: "photo/chiharu/6th.webp"
+    path: "members/chiharu/official-photos/6th-single.webp"
   - id: "5th"
     label: "五单"
-    path: "photo/chiharu/5th.webp"
+    path: "members/chiharu/official-photos/5th-single.webp"
   - id: "4th"
     label: "四单"
-    path: "photo/chiharu/4th.webp"
+    path: "members/chiharu/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "photo/chiharu/3rd.jpg"
+    path: "members/chiharu/official-photos/3rd-single.jpg"
   - id: "2nd"
     label: "二单"
-    path: "photo/chiharu/2nd.jpg"
+    path: "members/chiharu/official-photos/2nd-single.jpg"
   - id: "1st"
     label: "一单"
-    path: "photo/chiharu/1st.jpg"
+    path: "members/chiharu/official-photos/1st-single.jpg"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/chiharu/ChiharuWhiteDress.webp"
+    path: "members/chiharu/official-photos/debut.webp"
 
 voiceSampleSets:
   - id: "hibiki"
     label: "响社时期"
     samples:
       - title: "Voice Sample"
-        src: "https://res.227wiki.eu.org/audio/voicesample/chiharu/chiharu.mp3"
+        src: "https://res.227wiki.eu.org/members/chiharu/voice-samples/hibiki.mp3"
 
 socials:
   - platform: x

@@ -1,0 +1,20 @@
+---
+import EpisodeBrowser from "@/components/wiki/program/EpisodeBrowser.astro";
+import { radioEpisodeFilters, radioEpisodeIndexHref, radioEpisodeKey, radioProgramHref, type RadioEpisodeEntry, type RadioMember } from "@/lib/radio";
+import RadioEpisodeCards from "./RadioEpisodeCards.astro";
+
+interface Props { program: string; episodes: RadioEpisodeEntry[]; members: RadioMember[]; }
+const { program, episodes, members } = Astro.props;
+---
+<EpisodeBrowser
+  base={radioEpisodeIndexHref(program)}
+  parentHref={radioProgramHref(program)}
+  keys={episodes.map((episode) => radioEpisodeKey(episode, members))}
+  filters={radioEpisodeFilters(episodes, members)}
+  groupFilter="year"
+  placeholder="搜索回数、标题、日期或人物"
+  noun="分期"
+  unit="期"
+>
+  <RadioEpisodeCards episodes={episodes} members={members} headingLevel={2} groupByYear />
+</EpisodeBrowser>

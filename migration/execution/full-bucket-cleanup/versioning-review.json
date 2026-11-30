@@ -1,0 +1,19 @@
+{
+  "checked_document": "https://developers.cloudflare.com/r2/api/s3/api/",
+  "get_bucket_versioning": "Not implemented in current official R2 S3 compatibility table; no REST versioning endpoint exposed",
+  "rollback_assumption": "No recoverable object versions assumed; deletion is permanent. Canonical retained; not a backup guarantee.",
+  "live_lock_rules": [],
+  "live_lifecycle_rules": [
+    {
+      "id": "Default Multipart Abort Rule",
+      "enabled": true,
+      "conditions": {},
+      "abortMultipartUploadsTransition": {
+        "condition": {
+          "type": "Age",
+          "maxAge": 604800
+        }
+      }
+    }
+  ]
+}

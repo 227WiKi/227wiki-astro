@@ -36,11 +36,6 @@ export function liveKindLabel(kind: LiveEventData["kind"]): string {
   }[kind];
 }
 
-const dateOnlyUTC = (date: string): Date => new Date(`${date}T00:00:00Z`);
-const weekdayFormatter = new Intl.DateTimeFormat("en-US", {
-  weekday: "short",
-  timeZone: "UTC",
-});
 const monthDay = (date: string): string => date.slice(5).replace("-", ".");
 
 export function formatLiveDateRange(startDate: string, endDate: string): string {
@@ -50,23 +45,6 @@ export function formatLiveDateRange(startDate: string, endDate: string): string 
     ? monthDay(endDate)
     : endDate.replaceAll("-", ".");
   return `${start} – ${end}`;
-}
-
-export function formatTicketDate(
-  { startDate, endDate }: Pick<LiveEventSummary, "startDate" | "endDate">,
-) {
-  const startYear = startDate.slice(0, 4);
-  const endYear = endDate.slice(0, 4);
-  const isSingleDay = startDate === endDate;
-  const spanDays = (dateOnlyUTC(endDate).getTime() - dateOnlyUTC(startDate).getTime()) / 86_400_000;
-  return {
-    year: startYear === endYear ? startYear : `${startYear}–${endYear.slice(2)}`,
-    primary: monthDay(startDate),
-    secondary: !isSingleDay ? `–${monthDay(endDate)}` : undefined,
-    weekday: isSingleDay ? weekdayFormatter.format(dateOnlyUTC(startDate)).toUpperCase() : undefined,
-    rangeLabel: formatLiveDateRange(startDate, endDate),
-    showRangeInBody: spanDays >= 28 || startYear !== endYear,
-  };
 }
 
 export function liveVenueMetadata({ venues, venueCount }: LiveEventSummary): string {

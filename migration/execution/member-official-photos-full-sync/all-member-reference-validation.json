@@ -1,0 +1,18 @@
+{
+  "members_checked": 28,
+  "official_photo_references": 250,
+  "updated_member_count": 5,
+  "17th_count": 5,
+  "17th_first_in_array": true,
+  "historical_photos_preserved": true,
+  "duplicate_keys": 0,
+  "duplicate_photo_ids": 0,
+  "other_member_fields_unchanged": true,
+  "remaining_missing": [
+    {
+      "member": "urara",
+      "id": "photo-1",
+      "key": "photo/urara/urara.jpg"
+    }
+  ]
+}

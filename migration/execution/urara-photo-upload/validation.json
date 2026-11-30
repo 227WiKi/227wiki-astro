@@ -1,0 +1,47 @@
+{
+  "completed_at": "2026-11-09T04:39:46.569819+00:00",
+  "final_inventory_at": "2026-11-09T04:38:05.204Z",
+  "urara_expected": 9,
+  "uploaded_verified": 9,
+  "skipped": 0,
+  "failed": 0,
+  "conflicts": 0,
+  "added_bytes": 748874,
+  "initial_objects": 13146,
+  "final_objects": 13155,
+  "old_objects_unchanged": true,
+  "deletions": 0,
+  "original_bytes_preserved": true,
+  "normalized_dimensions_preserved": true,
+  "duplicates": 0,
+  "astro": {
+    "old_paths_replaced": 8,
+    "new_album_photo_added": 1,
+    "errors": 0,
+    "warnings": 0,
+    "build": "PASSED",
+    "pages": 476
+  },
+  "old_wiki": {
+    "old_paths_replaced": 8,
+    "new_album_photo_added": 1,
+    "offline_build": "PASSED"
+  },
+  "suzuhana_moe": {
+    "additional_canonical_signatures": 3,
+    "previous_uncommitted_canonical_updates_preserved": 9,
+    "typecheck": "PASSED",
+    "build": "PASSED",
+    "legacy_nonarchive_paths_remaining_locally": 0,
+    "distinct_r2_urls_scanned": 2756,
+    "missing_archive_media": 33,
+    "production_still_serves_old_urls": true,
+    "production_observation": "production-readonly-observation.json"
+  },
+  "urara_post_graduation_portrait_missing": true,
+  "original_66_astro_missing_photos_remaining": 26,
+  "unexpected_workspace_changes": [],
+  "deployed": false,
+  "committed": false,
+  "pushed": false
+}

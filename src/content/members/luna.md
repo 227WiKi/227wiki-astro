@@ -12,7 +12,7 @@ signature: luna-sign.svg
 characterRole:
   name: 一之瀬蛍
 
-avatar: photo/avatar/graduated/luna.jpg
+avatar: members/luna/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2021"
@@ -34,31 +34,31 @@ bloodType: B
 officialPhotos:
   - id: "15th"
     label: "十五单"
-    path: "photo/luna/15th.webp"
+    path: "members/luna/official-photos/15th-single.webp"
   - id: "14th"
     label: "十四单"
-    path: "photo/luna/14th.webp"
+    path: "members/luna/official-photos/14th-single.webp"
   - id: "13th"
     label: "十三单"
-    path: "photo/luna/13th.jpg"
+    path: "members/luna/official-photos/13th-single.jpg"
   - id: "12th"
     label: "十二单"
-    path: "photo/luna/12th.jpg"
+    path: "members/luna/official-photos/12th-single.jpg"
   - id: "2nd-album"
     label: "二专"
-    path: "photo/luna/2nd-album.jpg"
+    path: "members/luna/official-photos/2nd-album.jpg"
   - id: "11th"
     label: "十一单"
-    path: "photo/luna/11th.jpg"
+    path: "members/luna/official-photos/11th-single.jpg"
   - id: "10th"
     label: "十单"
-    path: "photo/luna/10th.webp"
+    path: "members/luna/official-photos/10th-single.webp"
   - id: "9th-v2"
     label: "九单(v2)"
-    path: "photo/luna/9th-2.jpg"
+    path: "members/luna/official-photos/9th-single-v2.jpg"
   - id: "9th-v1"
     label: "九单(v1)"
-    path: "photo/luna/9th.jpg"
+    path: "members/luna/official-photos/9th-single.jpg"
 
 socials:
   - platform: x

@@ -1,0 +1,40 @@
+---
+import Infobox from "@/components/wiki/article/Infobox.astro";
+import MetadataList from "@/components/wiki/common/MetadataList.astro";
+import MetadataRow from "@/components/wiki/common/MetadataRow.astro";
+import { resourceUrl } from "@/lib/assets";
+import { radioPeriodStatus, radioStatusLabels, radioProgramHref, type RadioProgramEntry } from "@/lib/radio";
+interface Props { program: RadioProgramEntry; related: RadioProgramEntry[]; }
+const { program: { data }, related } = Astro.props;
+const days = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
+const scheduled = new Set(data.broadcastSchedules.flatMap((s) => s.broadcasters));
+const otherBroadcasters = data.broadcasters.filter((b) => !scheduled.has(b));
+---
+<Infobox label={`${data.titleJa} 节目资料`} scroll="page">
+  <div id="program-details" tabindex="-1" class="radio-details flex min-w-0 scroll-mt-24 flex-col gap-5 rounded-lg focus-visible:outline-2 focus-visible:outline-ring">
+    {data.image && <div class="wiki-inset-media"><img src={resourceUrl(data.image)} alt={`${data.titleJa} 节目封面`} loading="eager" decoding="async" class="block w-full rounded-[var(--wiki-media-radius)] object-contain" /></div>}
+    <MetadataList>
+      {data.titleZh && <MetadataRow label="中文名">{data.titleZh}</MetadataRow>}
+      <MetadataRow label="首播"><time datetime={data.startDate}>{data.startDate}</time></MetadataRow>
+      {data.endDate && <MetadataRow label="常规完结"><time datetime={data.endDate}>{data.endDate}</time></MetadataRow>}
+      <MetadataRow label="播出状态">{radioStatusLabels[data.status]}</MetadataRow>
+      {otherBroadcasters.length > 0 && <MetadataRow label="播出平台">{otherBroadcasters.join("、")}</MetadataRow>}
+    </MetadataList>
+    {data.broadcastSchedules.length > 0 && <section class="space-y-3 border-t pt-4" aria-labelledby="broadcast-schedule">
+      <h2 id="broadcast-schedule" class="text-base font-medium leading-5">{data.status === "ended" ? "历史播出安排" : "播出安排"}</h2>
+      <ul class="space-y-3 text-sm">{data.broadcastSchedules.map((s) => <li class="space-y-1">
+        <p class="font-medium">{s.broadcasters.join("、")}</p>
+        <p>{days[s.weekday - 1]} <time>{s.startTime}</time>{s.endTime && <>–<time>{s.endTime}</time></>}</p>
+        <p class="text-muted-foreground">{s.timeZone === "Asia/Tokyo" ? "日本时间" : s.timeZone}</p>
+        {s.startDate && <p class="text-muted-foreground">首播 <time datetime={s.startDate}>{s.startDate}</time></p>}
+        {radioPeriodStatus(s.endDate, data.status === "airing" ? "播出中" : undefined) && <p class="text-muted-foreground">{radioPeriodStatus(s.endDate, data.status === "airing" ? "播出中" : undefined)}</p>}
+      </li>)}</ul>
+    </section>}
+    {related.length > 0 && <section class="space-y-3 border-t pt-4" aria-labelledby="related-programs"><h2 id="related-programs" class="text-base font-medium leading-5">相关节目</h2><ul class="space-y-2 text-sm">{related.map(({ id, data }) => <li><a href={radioProgramHref(id)} lang="ja">{data.titleJa}</a></li>)}</ul></section>}
+  </div>
+</Infobox>
+<style>
+  .radio-details :global(dl) { border-block-start: 0; padding-block-start: 0; }
+  .radio-details :global(a) { color: var(--wiki-brand); text-decoration: underline; text-underline-offset: 0.2em; }
+  .radio-details :global(a:focus-visible) { outline: 2px solid var(--ring); outline-offset: 2px; }
+</style>

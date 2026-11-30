@@ -12,7 +12,7 @@ signature: mizuha-sign.svg
 characterRole:
   name: 河野都
 
-avatar: photo/avatar/graduated/mizuha.jpg
+avatar: members/mizuha/profile/avatars/graduated.jpg
 
 timeline:
   - date: "2016-12-24"
@@ -50,34 +50,34 @@ bloodType: O
 officialPhotos:
   - id: "photo-1"
     label: "仓丸莉子时期"
-    path: "photo/mizuha/riko.jpg"
+    path: "members/mizuha/official-photos/photo-1.jpg"
   - id: "8th"
     label: "八单"
-    path: "photo/mizuha/8th.webp"
+    path: "members/mizuha/official-photos/8th-single.webp"
   - id: "7th"
     label: "七单"
-    path: "photo/mizuha/7th.webp"
+    path: "members/mizuha/official-photos/7th-single.webp"
   - id: "6th"
     label: "六单"
-    path: "photo/mizuha/6th.webp"
+    path: "members/mizuha/official-photos/6th-single.webp"
   - id: "5th"
     label: "五单"
-    path: "photo/mizuha/5th.webp"
+    path: "members/mizuha/official-photos/5th-single.webp"
   - id: "4th"
     label: "四单"
-    path: "photo/mizuha/4th.webp"
+    path: "members/mizuha/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "photo/mizuha/3rd.webp"
+    path: "members/mizuha/official-photos/3rd-single.webp"
   - id: "2nd"
     label: "二单"
-    path: "photo/mizuha/2nd.webp"
+    path: "members/mizuha/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "photo/mizuha/1st.jpg"
+    path: "members/mizuha/official-photos/1st-single.jpg"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/mizuha/MizuhaWhiteDress.webp"
+    path: "members/mizuha/official-photos/debut.webp"
 
 socials:
   - platform: x

@@ -6,12 +6,12 @@ releaseNumber: 8
 releaseDate: "2021-11-24"
 label: Sony Music Records
 producer: 秋元康
-cover: photo/songs/single/8th-1.webp
+cover: music/singles/8th-single-cover.webp
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-11957〜11959
-    cover: photo/songs/single/8th-1.webp
+    cover: music/singles/8th-single-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -39,7 +39,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-11960〜11962
-    cover: photo/songs/single/8th-2.webp
+    cover: music/singles/8th-single-limited-b-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -67,7 +67,7 @@ editions:
   - id: first-press
     name: 初回生産限定盤
     catalogNumber: SRCL-11963〜11964
-    cover: photo/songs/single/8th-3.webp
+    cover: music/singles/8th-single-first-press-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -94,7 +94,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-11965
-    cover: photo/songs/single/8th-4.webp
+    cover: music/singles/8th-single-regular-cover.webp
     audioDiscs:
       - label: CD
         tracks:

@@ -30,24 +30,24 @@ birthplace: "神奈川県"
 heightCm: 149
 bloodType: A
 
-avatar: photo/avatar/graduated/mina.jpg
+avatar: members/mina/profile/avatars/graduated.jpg
 
 officialPhotos:
   - id: "2nd-album"
     label: "二专"
-    path: "photo/mina/2nd-album.jpg"
+    path: "members/mina/official-photos/2nd-album.jpg"
   - id: "11th"
     label: "十一单"
-    path: "photo/mina/11th.jpg"
+    path: "members/mina/official-photos/11th-single.jpg"
   - id: "10th"
     label: "十单"
-    path: "photo/mina/10th.webp"
+    path: "members/mina/official-photos/10th-single.webp"
   - id: "9th-v2"
     label: "九单(v2)"
-    path: "photo/mina/9th-2.jpg"
+    path: "members/mina/official-photos/9th-single-v2.jpg"
   - id: "9th-v1"
     label: "九单(v1)"
-    path: "photo/mina/9th.jpg"
+    path: "members/mina/official-photos/9th-single.jpg"
 
 ---
 
@@ -67,7 +67,7 @@ officialPhotos:
 
 ## FREE TALK
 
-<video controls preload="metadata" src="https://res.227wiki.eu.org/video/freetalk/mina.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
+<video controls preload="metadata" src="https://res.227wiki.eu.org/members/mina/free-talk.mp4" class="aspect-video w-full rounded-xl bg-black"></video>
 
 [^1]: https://nanabunnonijyuuni.com/s/n129/news/detail/10943?ima=3258
 [^2]: https://blog.227wiki.eu.org/2023/11/30/0cd3197c7426f21e83e06ab1f1ce9432/

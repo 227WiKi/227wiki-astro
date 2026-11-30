@@ -1,0 +1,65 @@
+---
+import { render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
+import ContextNav from "@/components/wiki/article/ContextNav.astro";
+import FloatingTOC from "@/components/wiki/article/FloatingTOC.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import WikiArticle from "@/components/wiki/WikiArticle.astro";
+import ProgramHeader from "@/components/wiki/tv/ProgramHeader.astro";
+import ProgramInfobox from "@/components/wiki/tv/ProgramInfobox.astro";
+import EpisodeCards from "@/components/wiki/tv/EpisodeCards.astro";
+import SeasonCards from "@/components/wiki/tv/SeasonCards.astro";
+import TVReferences from "@/components/wiki/tv/TVReferences.astro";
+import { buttonVariants } from "@/components/ui/button";
+import { loadTVContent } from "@/lib/tv-content";
+import { programHref, programEpisodeListing, programSeasons, episodeIndexHref } from "@/lib/tv";
+interface Props { program: CollectionEntry<"tvPrograms">; }
+export async function getStaticPaths() {
+  const { programs } = await loadTVContent();
+  return programs.map((program) => ({ params: { program: program.id }, props: { program } }));
+}
+const { program } = Astro.props;
+const { data } = program;
+const content = await loadTVContent();
+const { programs, episodes, members, people } = content;
+const ownEpisodes = programEpisodeListing(episodes, program.id, content.seasons);
+const ownSeasons = programSeasons(content.seasons, program.id);
+const showSeasons = ownSeasons.length > 1;
+const episodesHeading = showSeasons ? "季" : "剧集";
+const related = programs.filter(({ id }) => data.relatedPrograms.includes(id));
+const { Content, headings } = await render(program);
+const toc = [
+  { slug: "overview", text: "节目简介", depth: 2 }, ...headings,
+  { slug: "episodes", text: episodesHeading, depth: 2 },
+  ...(data.references.length || data.officialUrl ? [{ slug: "references", text: "参考资料与官方链接", depth: 2 }] : []),
+  { slug: "program-details", text: "节目资料", depth: 2 },
+];
+---
+
+<BaseLayout title={data.titleJa} description={data.summary} wide>
+  <WikiArticleLayout infoboxPlacement="after-content">
+    <ContextNav slot="context" title="电视节目" collapsedLabel="浏览其他节目" items={programs.map(({ id, data }) => ({ label: data.titleJa, href: programHref(id), current: id === program.id }))} />
+    <Fragment slot="header">
+      <Breadcrumbs items={[{ label: "TV", href: "/tv/" }, { label: data.titleJa }]} />
+      <ProgramHeader title={data.titleJa} logo={data.logo} />
+    </Fragment>
+    <ProgramInfobox slot="infobox" program={program} related={related} members={members} people={people} />
+    <WikiArticle>
+      <section aria-labelledby="overview"><h2 id="overview">节目简介</h2><p>{data.summary}</p><Content /></section>
+      <section aria-labelledby="episodes">
+        <h2 id="episodes">{episodesHeading}</h2>
+        {showSeasons ? <SeasonCards seasons={ownSeasons} episodes={ownEpisodes} status={data.status} /> : ownEpisodes.length > 0 ? <EpisodeCards episodes={ownEpisodes.slice(0, 4)} content={content} /> : <p>暂无剧集资料。</p>}
+        <p><a data-slot="button" class={buttonVariants({ variant: "outline" })} href={episodeIndexHref(program.id)}>浏览全部剧集</a></p>
+      </section>
+      <TVReferences references={data.references} officialUrl={data.officialUrl} />
+    </WikiArticle>
+    <FloatingTOC slot="toc" headings={toc} />
+  </WikiArticleLayout>
+</BaseLayout>
+
+<style>
+  #overview { margin-block-start: 0; }
+  section[aria-labelledby="episodes"] a[data-slot="button"] { color: var(--foreground); text-decoration: none; }
+  section[aria-labelledby="episodes"] a[data-slot="button"]:focus-visible { outline: none; }
+</style>

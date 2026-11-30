@@ -1,0 +1,2873 @@
+{
+  "oto": {
+    "nameJa": "雨夜音",
+    "nameZh": "雨夜音",
+    "nameKana": "あまやおと",
+    "nameRomanized": "Oto Amaya",
+    "themeColor": "#68A4D9",
+    "status": "graduated",
+    "hitokoto": "分からない事ばかりの未熟者ですが全力で頑張ります。よろしくお願い致します。",
+    "signature": "oto-sign.svg",
+    "characterRole": {
+      "name": "八神叶愛"
+    },
+    "avatar": "members/oto/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为八神叶爱配音"
+      },
+      {
+        "date": "2023-08-25",
+        "text": "因为难以兼顾偶像事业与学业，加上母亲患病，决定在八月底停止22/7的活动，9月7日关停博客和sns。[^1]"
+      },
+      {
+        "date": "2026-02-23",
+        "text": "在推特上宣布通过了声优偶像组合LEAP!Project的最终甄选，艺名为蒼乃音，是主要组合LEAP中的一员"
+      }
+    ],
+    "birthday": {
+      "month": 8,
+      "day": 31
+    },
+    "birthplace": "東京都",
+    "heightCm": 162,
+    "bloodType": "O",
+    "officialPhotos": [
+      {
+        "id": "photo-1",
+        "label": "LEAP!Project时期",
+        "path": "members/oto/official-photos/photo-1.webp"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/oto/official-photos/11th-single.jpg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/oto/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/oto/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/oto/official-photos/9th-single-v1.jpg"
+      }
+    ]
+  },
+  "urara": {
+    "nameJa": "高辻麗",
+    "nameZh": "高辻丽",
+    "nameKana": "たかつじうらら",
+    "nameRomanized": "Urara Takatsuji",
+    "themeColor": "#800080",
+    "status": "graduated",
+    "hitokoto": "目指すは一人前の声優さん！好きなことに一直線に、頑張ります。",
+    "signature": "urara-sign.svg",
+    "characterRole": {
+      "name": "東条悠希"
+    },
+    "avatar": "members/urara/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为17号"
+      },
+      {
+        "date": "2018-09-20",
+        "text": "加入22/7企划培训一段时间后，正式确定为东条悠希的配音。"
+      },
+      {
+        "date": "2020-02-05",
+        "text": "宣布因身体健康问题将休养一段时间，期间将暂停活动，各种SNS平台的更新也将暂停。"
+      },
+      {
+        "date": "2020-05-15",
+        "text": "在ZOOM直播中回归活动，结束休养。"
+      },
+      {
+        "date": "2021-11-01",
+        "text": "由于本人没有继续进行活动的意愿，官方宣布从22/7企划解约，个人Twitter、Instagram、SHOWROOM、BLOG相关也将依次关闭[^1]。"
+      },
+      {
+        "date": "2021-12-26",
+        "text": "东条悠希从22/7中毕业。[^2]"
+      },
+      {
+        "date": "2022-04-09",
+        "text": "宣布以日永麗名义复出。[^3]"
+      }
+    ],
+    "birthday": {
+      "month": 4,
+      "day": 9
+    },
+    "birthplace": "日本千叶县",
+    "heightCm": 161,
+    "bloodType": "A",
+    "officialPhotos": [
+      {
+        "id": "photo-1",
+        "label": "日永廲时期",
+        "path": "photo/urara/urara.jpg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/urara/official-photos/8th-single.webp"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/urara/official-photos/1st-album.webp"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/urara/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/urara/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/urara/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/urara/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/urara/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/urara/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/urara/official-photos/1st-single.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/hinagaurara"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/hinagaurara/"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCpljjuJjgvUubfeasgw4PBA"
+      }
+    ]
+  },
+  "nagomi": {
+    "nameJa": "西條和",
+    "nameZh": "西条和",
+    "nameKana": "さいじょうなごみ",
+    "nameRomanized": "Nagomi Saijo",
+    "themeColor": "#AAAAB8",
+    "status": "graduated",
+    "hitokoto": "無口な関西人です。なにもできませんが自分を変えれるように全力で頑張ります。見ていてくれたら嬉しいです。",
+    "signature": "nagomi-sign.svg",
+    "characterRole": {
+      "name": "滝川みう"
+    },
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为22号。"
+      },
+      {
+        "date": "2017-03",
+        "text": "在「私たちの名付け親になってください」 SHOWROOM，招募艺名。并在之后的SHOWROOM中宣布了艺名西條和"
+      },
+      {
+        "date": "2017-05",
+        "text": "确认为角色泷川美羽配音"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "一单「僕は存在していなかった」发布，正式亮相"
+      },
+      {
+        "date": "2025-05-10",
+        "text": "宣布将在22/7第十五张单曲「あなたでなくちゃ」活动结束之后毕业"
+      },
+      {
+        "date": "2025-08-28",
+        "text": "在Zepp Haneda举办了毕业演唱会「西條和 卒業コンサート ～存在の証明～」"
+      }
+    ],
+    "birthday": {
+      "month": 7,
+      "day": 25
+    },
+    "birthplace": "兵库县",
+    "heightCm": 157,
+    "bloodType": "B",
+    "avatar": "members/nagomi/profile/avatars/graduated.jpg",
+    "officialPhotos": [
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/nagomi/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/nagomi/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/nagomi/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/nagomi/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/nagomi/official-photos/2nd-album.jpg"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/nagomi/official-photos/11th-single.jpg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/nagomi/official-photos/10th-single.jpg"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/nagomi/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/nagomi/official-photos/9th-single-v1.jpg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/nagomi/official-photos/8th-single.jpg"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/nagomi/official-photos/1st-album.jpg"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/nagomi/official-photos/7th-single.jpg"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/nagomi/official-photos/6th-single.jpg"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/nagomi/official-photos/5th-single.jpg"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/nagomi/official-photos/4th-single.jpg"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/nagomi/official-photos/3rd-single.jpg"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/nagomi/official-photos/2nd-single.jpg"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/nagomi/official-photos/1st-single.jpg"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/nagomi/official-photos/debut.jpg"
+      }
+    ],
+    "voiceSampleSets": [
+      {
+        "id": "general",
+        "label": "声音样本",
+        "samples": [
+          {
+            "title": "Sample 1",
+            "src": "https://files.zzzhxxx.top/voicesample/nagomi.mp3"
+          }
+        ]
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/nagomi_saijo"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@nagomi_saijo"
+      }
+    ]
+  },
+  "nao": {
+    "nameJa": "相川奈央",
+    "nameZh": "相川奈央",
+    "nameKana": "あいかわなお",
+    "nameRomanized": "Nao Aikawa",
+    "themeColor": "#00A2CE",
+    "status": "active",
+    "hitokoto": "夢は皆さんを笑顔にすること、あざとく愛嬌を振りまきます♡ 応援よろしくお願いします！",
+    "signature": "nao-sign.svg",
+    "characterRole": {
+      "name": "西浦そら"
+    },
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为西浦そら配音"
+      }
+    ],
+    "birthday": {
+      "month": 7,
+      "day": 6
+    },
+    "birthplace": "東京都",
+    "heightCm": 158,
+    "bloodType": "O",
+    "avatar": "members/nao/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "17th",
+        "label": "17单",
+        "path": "members/nao/official-photos/17th-single.jpg"
+      },
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/nao/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/nao/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/nao/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/nao/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/nao/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/nao/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/nao/official-photos/2nd-album.webp"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/nao/official-photos/11th-single.webp"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/nao/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/nao/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/nao/official-photos/9th-single.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/nao_aikawa227"
+      }
+    ]
+  },
+  "mei": {
+    "nameJa": "花川芽衣",
+    "nameZh": "花川芽衣",
+    "nameKana": "はなかわめい",
+    "nameRomanized": "Mei Hanakawa",
+    "themeColor": "#FFB6C1",
+    "status": "graduated",
+    "hitokoto": "可愛いものが大好きです。皆さんに最高の声をお届けできるように頑張ります！よろしくお願いします♪",
+    "characterRole": {
+      "name": "斎藤ニコル"
+    },
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为7号。"
+      },
+      {
+        "date": "2017-03-01",
+        "text": "在「私たちの名付け親になってください」 SHOWROOM，招募艺名，在此之前因为其编号为7号，故皆以“七酱（ななちゃん）”称呼。并在3月4日的SHOWROOM中宣布了艺名花川芽衣"
+      },
+      {
+        "date": "2017-05-09",
+        "text": "确认为角色斋藤妮可露配音"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "一单「僕は存在していなかった」发布，正式亮相"
+      },
+      {
+        "date": "2018",
+        "text": "担任静岡朝日电视台节目『コピンクス2020 港と僕とトリロジー』的旁白[^1]"
+      },
+      {
+        "date": "2019-10-01",
+        "text": "在官方网站上宣布，因身体抱恙而修养。"
+      },
+      {
+        "date": "2019-12-11",
+        "text": "因为身体没有好转的迹象，宣布年内从22/7毕业。"
+      },
+      {
+        "date": "2019-12-24",
+        "text": "在三周年Live上正式从22/7毕业，在22/7的活动于12月28日结束。角色由[河濑诗](https://227wiki.eu.org/member/uta/)接替[^2]"
+      },
+      {
+        "date": "2021-01-05",
+        "text": "以新艺名“浅仓唯”（浅倉 唯）加入事务所LIBERA。"
+      },
+      {
+        "date": "2021-09-05",
+        "text": "参与饰演反派阿基蕾拉的《假面骑士Revice》开播"
+      },
+      {
+        "date": "2022-08-31",
+        "text": "于LIBERA退所"
+      },
+      {
+        "date": "2022-12-30",
+        "text": "成为ACROSS ENTERTAINMENT所属，并将艺名由“浅仓唯”改为“椛岛光”。"
+      }
+    ],
+    "birthday": {
+      "month": 6,
+      "day": 8
+    },
+    "birthplace": "青森県",
+    "heightCm": 157,
+    "bloodType": "O",
+    "avatar": "members/mei/profile/avatars/graduated.jpg",
+    "officialPhotos": [
+      {
+        "id": "photo-1",
+        "label": "椛島光时期",
+        "path": "members/mei/official-photos/hikari.jpg"
+      },
+      {
+        "id": "yui-era",
+        "label": "浅仓唯时期",
+        "path": "members/mei/official-photos/yui.jpg"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/mei/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/mei/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/mei/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/mei/official-photos/1st-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/mei/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/hikari_kabashima/"
+      }
+    ]
+  },
+  "mana": {
+    "nameJa": "橘茉奈",
+    "nameZh": "橘茉奈",
+    "nameKana": "たちばなまな",
+    "nameRomanized": "Mana Tachibana",
+    "themeColor": "#F47983",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 1,
+      "day": 21
+    },
+    "birthplace": "東京都",
+    "heightCm": 158,
+    "bloodType": "O",
+    "avatar": "members/mana/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/mana/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/mana/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/mana__tachibana"
+      }
+    ]
+  },
+  "haruka": {
+    "nameJa": "三雲遥加",
+    "nameZh": "三云遥加",
+    "nameKana": "みくもはるか",
+    "nameRomanized": "Haruka Mikumo",
+    "themeColor": "#FCC800",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 8,
+      "day": 31
+    },
+    "birthplace": "埼玉县",
+    "heightCm": 150,
+    "bloodType": "O",
+    "avatar": "members/haruka/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/haruka/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/haruka/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/haruka_mikumo"
+      }
+    ]
+  },
+  "aina": {
+    "nameJa": "武田愛奈",
+    "nameZh": "武田爱奈",
+    "nameKana": "たけだあいな",
+    "nameRomanized": "Aina Takeda",
+    "themeColor": "#B39DDB",
+    "status": "graduated",
+    "hitokoto": "夢はたくさんの人に笑顔と元気を与えることです♪何事にも全力で頑張ります！",
+    "signature": "aina-sign.svg",
+    "characterRole": {
+      "name": "柊つぼみ"
+    },
+    "avatar": "members/aina/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为13号。"
+      },
+      {
+        "date": "2018-09-20",
+        "text": "加入22/7企划培训一段时间后，正式确定为柊蕾配音。"
+      },
+      {
+        "date": "2020-12-01",
+        "text": "宣布因专注于学业而暂时停止参加22/7企划活动。"
+      },
+      {
+        "date": "2021-04-10",
+        "text": "一专发售纪念活动上回归。"
+      },
+      {
+        "date": "2021-09-30",
+        "text": "宣布将于12月末从22/7中毕业。"
+      },
+      {
+        "date": "2021-12-26",
+        "text": "角色柊蕾从22/7中毕业。"
+      },
+      {
+        "date": "2022-04-15",
+        "text": "开通一年限定的Twitter[^1]。"
+      },
+      {
+        "date": "2023-08-01",
+        "text": "开通Twitter，Youtube。"
+      },
+      {
+        "date": "2023-10-08",
+        "text": "开通了coconala，电话聊天活动。[^12]"
+      }
+    ],
+    "birthday": {
+      "month": 3,
+      "day": 5
+    },
+    "birthplace": "日本千叶县",
+    "heightCm": 162,
+    "bloodType": "A",
+    "officialPhotos": [
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/aina/official-photos/8th-single.jpeg"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/aina/official-photos/1st-album.jpeg"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/aina/official-photos/7th-single.jpeg"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/aina/official-photos/6th-single.jpeg"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/aina/official-photos/5th-single.jpeg"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/aina/official-photos/4th-single.jpeg"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/aina/official-photos/3rd-single.jpeg"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/aina/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/aina/official-photos/1st-single.jpg"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/ainacchi_35"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@ainacchi-channel"
+      }
+    ]
+  },
+  "kanae": {
+    "nameJa": "白沢かなえ",
+    "nameZh": "白泽加奈惠",
+    "nameKana": "しろさわかなえ",
+    "nameRomanized": "Kanae Shirosawa",
+    "themeColor": "#C2C3D9",
+    "status": "graduated",
+    "hitokoto": "土踏まずがないことが密かな悩みです。よろしくお願いします！",
+    "signature": "kanae-sign.svg",
+    "characterRole": {
+      "name": "丸山あかね"
+    },
+    "avatar": "members/kanae/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为18号。"
+      },
+      {
+        "date": "2017-03",
+        "text": "在「私たちの名付け親になってください」 SHOWROOM，招募艺名。并在之后的SHOWROOM中宣布了艺名白泽加奈惠"
+      },
+      {
+        "date": "2017-05",
+        "text": "确认为角色丸山茜配音"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "一单「僕は存在していなかった」发布，正式亮相"
+      },
+      {
+        "date": "2021-03-14",
+        "text": "开通Twitter"
+      },
+      {
+        "date": "2023-06-04",
+        "text": "发表博客，宣布将在7月底毕业并隐退[^3][^4]"
+      },
+      {
+        "date": "2023-07-31",
+        "text": "正式从22/7毕业"
+      }
+    ],
+    "birthday": {
+      "month": 7,
+      "day": 18
+    },
+    "birthplace": "佐贺县",
+    "heightCm": 162,
+    "bloodType": "O",
+    "officialPhotos": [
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/kanae/official-photos/11th-single.jpeg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/kanae/official-photos/10th-single.jpeg"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/kanae/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/kanae/official-photos/9th-single-v1.jpg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/kanae/official-photos/8th-single.webp"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/kanae/official-photos/1st-album.webp"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/kanae/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/kanae/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/kanae/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/kanae/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/kanae/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/kanae/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/kanae/official-photos/1st-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/kanae/official-photos/debut.webp"
+      }
+    ]
+  },
+  "minami": {
+    "nameJa": "南伊織",
+    "nameZh": "南伊织",
+    "nameKana": "みなみいおり",
+    "nameRomanized": "Iori Minami",
+    "themeColor": "#727171",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 12,
+      "day": 21
+    },
+    "birthplace": "東京都",
+    "heightCm": 163,
+    "bloodType": "A",
+    "avatar": "members/minami/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/minami/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/minami/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/minami__iori"
+      }
+    ]
+  },
+  "luna": {
+    "nameJa": "四条月",
+    "nameZh": "四条月",
+    "nameKana": "しじょうるな",
+    "nameRomanized": "Luna Shijo",
+    "themeColor": "#FFF352",
+    "status": "graduated",
+    "hitokoto": "お月様のように皆さんを照らせる存在でありたいです",
+    "signature": "luna-sign.svg",
+    "characterRole": {
+      "name": "一之瀬蛍"
+    },
+    "avatar": "members/luna/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为一之濑莹配音"
+      }
+    ],
+    "birthday": {
+      "month": 6,
+      "day": 2
+    },
+    "birthplace": "巴厘岛",
+    "heightCm": 163,
+    "bloodType": "B",
+    "officialPhotos": [
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/luna/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/luna/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/luna/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/luna/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/luna/official-photos/2nd-album.jpg"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/luna/official-photos/11th-single.jpg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/luna/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/luna/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/luna/official-photos/9th-single.jpg"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/luna_shijo227"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@luna_shijo"
+      }
+    ]
+  },
+  "misaki": {
+    "nameJa": "北原実咲",
+    "nameZh": "北原实咲",
+    "nameKana": "きたはらみさき",
+    "nameRomanized": "Misaki Kitahara",
+    "themeColor": "#1B4D3E",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 6,
+      "day": 5
+    },
+    "birthplace": "京都府",
+    "heightCm": 158,
+    "bloodType": "A",
+    "avatar": "members/misaki/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/misaki/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/misaki/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/kitahara_misaki"
+      }
+    ]
+  },
+  "julie": {
+    "nameJa": "吉沢珠璃",
+    "nameZh": "吉泽珠璃",
+    "nameKana": "よしざわじゅり",
+    "nameRomanized": "Juri Yoshizawa",
+    "themeColor": "#C70039",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 12,
+      "day": 1
+    },
+    "birthplace": "千叶县",
+    "heightCm": 155,
+    "bloodType": "A",
+    "avatar": "members/julie/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/julie/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/julie/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/julie_yoshizawa"
+      }
+    ]
+  },
+  "chiharu": {
+    "nameJa": "帆風千春",
+    "nameZh": "帆风千春",
+    "nameKana": "ほかぜちはる",
+    "nameRomanized": "Chiharu Hokaze",
+    "themeColor": "#E60033",
+    "status": "graduated",
+    "hitokoto": "ちはるんです。笑う門には福来たる！",
+    "signature": "chiharu-sign.svg",
+    "characterRole": {
+      "name": "佐藤麗華"
+    },
+    "avatar": "members/chiharu/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为2号。"
+      },
+      {
+        "date": "2017-02-28",
+        "text": "在「私たちの名付け親になってください」 SHOWROOM，招募艺名。"
+      },
+      {
+        "date": "2017-03-04",
+        "text": "在SHOWROOM中宣布了艺名帆风千春。"
+      },
+      {
+        "date": "2017-05-12",
+        "text": "确认为22/7的角色佐藤丽华配音，随后也公开了角色形象。"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "在22/7的首张单曲「僕は存在していなかった」中首次亮相。"
+      },
+      {
+        "date": "2017-10-03",
+        "text": "定期出演FM-FUJI 播出的「タイムマシーン3号の俺たちの穴!」 助手。"
+      },
+      {
+        "date": "2018-07-22",
+        "text": "举办在DiverCity 东京 Plaza 节日广场的“22/7之日‘理解者’初次发表！Free Live”上正式宣布成为22/7的队长。[^1]"
+      },
+      {
+        "date": "2018-09-20",
+        "text": "角色佐藤丽华以虚拟YouTuber身份首次亮相。"
+      },
+      {
+        "date": "2020-12-23",
+        "text": "宣布2021年2月底从22/7毕业。[^2]"
+      },
+      {
+        "date": "2021-02-28",
+        "text": "最后一次活动「僕が持ってるものなら」发售纪念LIVE”。"
+      },
+      {
+        "date": "2021-09-01",
+        "text": "以「千春」为艺名加入声优事务所响HiBiKi。"
+      },
+      {
+        "date": "2021-12-26",
+        "text": "所饰演的佐藤丽华正式从22/7中毕业。"
+      }
+    ],
+    "birthday": {
+      "month": 4,
+      "day": 10
+    },
+    "birthplace": "日本兵库县神户市",
+    "heightCm": 158,
+    "bloodType": "O",
+    "officialPhotos": [
+      {
+        "id": "chiharu-era",
+        "label": "千春时期",
+        "path": "members/chiharu/official-photos/chiharu-era.jpg"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/chiharu/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/chiharu/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/chiharu/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/chiharu/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/chiharu/official-photos/3rd-single.jpg"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/chiharu/official-photos/2nd-single.jpg"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/chiharu/official-photos/1st-single.jpg"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/chiharu/official-photos/debut.webp"
+      }
+    ],
+    "voiceSampleSets": [
+      {
+        "id": "hibiki",
+        "label": "响社时期",
+        "samples": [
+          {
+            "title": "Voice Sample",
+            "src": "https://res.227wiki.eu.org/members/chiharu/voice-samples/hibiki.mp3"
+          }
+        ]
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/chiharu_okr"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/chiharu_okr"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@chiharu_channel"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@aimichiharu"
+      }
+    ]
+  },
+  "sally": {
+    "nameJa": "天城サリー",
+    "nameZh": "天城莎莉",
+    "nameKana": "あまきさりー",
+    "nameRomanized": "Sally Amaki",
+    "themeColor": "#FFFF00",
+    "status": "active",
+    "hitokoto": "根暗な明るいオタク、天城サリーです！食も笑顔もアメリカンサイズで頑張ります！",
+    "signature": "sally-sign.svg",
+    "characterRole": {
+      "name": "藤間桜"
+    },
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为11号。"
+      },
+      {
+        "date": "2017-03-03",
+        "text": "在「私たちの名付け親になってください」 SHOWROOM，招募艺名。"
+      },
+      {
+        "date": "2017-03-04",
+        "text": "在SHOWROOM中宣布了艺名天城莎莉。"
+      },
+      {
+        "date": "2017-05-11",
+        "text": "确认为22/7的角色藤间樱配音，随后也公开了角色形象。"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "在22/7的首张单曲「僕は存在していなかった」中首次亮相。"
+      },
+      {
+        "date": "2020-05-18",
+        "text": "开设自己的油管频道。"
+      }
+    ],
+    "birthday": {
+      "month": 4,
+      "day": 26
+    },
+    "birthplace": "洛杉矶",
+    "heightCm": 165.9,
+    "bloodType": "B",
+    "avatar": "members/sally/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "16单",
+        "path": "members/sally/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/sally/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "15单",
+        "path": "members/sally/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "14单",
+        "path": "members/sally/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "13单",
+        "path": "members/sally/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "12单",
+        "path": "members/sally/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/sally/official-photos/2nd-album.webp"
+      },
+      {
+        "id": "11th",
+        "label": "11单",
+        "path": "members/sally/official-photos/11th-single.webp"
+      },
+      {
+        "id": "10th",
+        "label": "10单",
+        "path": "members/sally/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "9单 v2",
+        "path": "members/sally/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "9单 v1",
+        "path": "members/sally/official-photos/9th-single-v1.webp"
+      },
+      {
+        "id": "8th",
+        "label": "8单",
+        "path": "members/sally/official-photos/8th-single.webp"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/sally/official-photos/1st-album.webp"
+      },
+      {
+        "id": "7th",
+        "label": "7单",
+        "path": "members/sally/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "6单",
+        "path": "members/sally/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "5单",
+        "path": "members/sally/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "4单",
+        "path": "members/sally/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "3单",
+        "path": "members/sally/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "2单",
+        "path": "members/sally/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "1单",
+        "path": "members/sally/official-photos/1st-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/sally/official-photos/debut.webp"
+      }
+    ],
+    "officialProfileUrl": "https://nanabunnonijyuuni-mobile.com/s/n110/artist/a1",
+    "voiceSampleSets": [
+      {
+        "id": "current",
+        "label": "新版",
+        "samples": [
+          {
+            "title": "少女(Jealousy〜女社会〜)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-1.m4a"
+          },
+          {
+            "title": "女子高校生は見た",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-2.m4a"
+          },
+          {
+            "title": "女子高校生2 (Blue Spring〜おこがましい気遣い〜)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-3.m4a"
+          },
+          {
+            "title": "犯人 (Revenge~最後のお願い〜)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-4.m4a"
+          },
+          {
+            "title": "大人女性 (社畜と犬)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-5.m4a"
+          },
+          {
+            "title": "泣き (百合の嘘)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-6.m4a"
+          },
+          {
+            "title": "幼稚園児「Dreamer～平和の世界を夢見て～)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-7.m4a"
+          },
+          {
+            "title": "ナレーション1「Focus～世界一醜い(？)～」",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-8.m4a"
+          },
+          {
+            "title": "ナレーション2(Only You〜愛の為なら〜)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-9.m4a"
+          },
+          {
+            "title": "外画 (凹凹バディ)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-10.m4a"
+          },
+          {
+            "title": "ENG1 Adult(英語1 大人)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-ENG1.m4a"
+          },
+          {
+            "title": "ENG2 Teen ager(英語2 10代)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-ENG2.m4a"
+          },
+          {
+            "title": "ENG3 preschooler(英語3 幼児)",
+            "src": "https://res.227wiki.eu.org/members/sally/voice-samples/current-ENG3.m4a"
+          }
+        ]
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/sally_amaki"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/sallyamaki/"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCi4UjmN8HSi16sAhh_iEb6w"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@sally_amaki"
+      }
+    ]
+  },
+  "ruri": {
+    "nameJa": "海乃るり",
+    "nameZh": "海乃琉璃",
+    "nameKana": "うみのるり",
+    "nameRomanized": "Ruri Umino",
+    "themeColor": "#DEBAB0",
+    "status": "graduated",
+    "hitokoto": "100年後も記憶に残る人になれるように頑張ります。よろしくお願いします。",
+    "signature": "ruri-sign.svg",
+    "characterRole": {
+      "name": "戸田ジュン"
+    },
+    "avatar": "members/ruri/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为4号。"
+      },
+      {
+        "date": "2017-03-02",
+        "text": "在「私たちの名付け親になってください」 SHOWROOM，招募艺名。"
+      },
+      {
+        "date": "2017-03-04",
+        "text": "于SHOWROOM中宣布了艺名海乃るり。"
+      },
+      {
+        "date": "2017-05",
+        "text": "确认为22/7的角色户田纯配音，随后也公开了角色形象。"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "在22/7的首张单曲「僕は存在していなかった」中首次亮相。"
+      },
+      {
+        "date": "2018-09-20",
+        "text": "户田纯以虚拟YouTuber身份首次亮相。"
+      },
+      {
+        "date": "2021-09-30",
+        "text": "宣布将于11月底从22/7毕业。[^1]"
+      },
+      {
+        "date": "2021-11-30",
+        "text": "从22/7毕业。"
+      },
+      {
+        "date": "2021-12-24",
+        "text": "以“吉宮瑠織”的名义复出。[^2]"
+      }
+    ],
+    "birthday": {
+      "month": 8,
+      "day": 8
+    },
+    "birthplace": "日本东京都",
+    "heightCm": 167,
+    "bloodType": "A",
+    "officialPhotos": [
+      {
+        "id": "photo-1",
+        "label": "吉宫瑠织时期",
+        "path": "members/ruri/official-photos/photo-1.jpeg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/ruri/official-photos/8th-single.webp"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/ruri/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/ruri/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/ruri/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/ruri/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/ruri/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/ruri/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/ruri/official-photos/ruri-1st.jpg"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/ruri/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/ru_ri0808"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@yoshimiya0808"
+      }
+    ]
+  },
+  "mizuha": {
+    "nameJa": "倉岡水巴",
+    "nameZh": "仓冈水巴",
+    "nameKana": "くらおかみずは",
+    "nameRomanized": "Mizuha Kuraoka",
+    "themeColor": "#EDA956",
+    "status": "graduated",
+    "hitokoto": "22/7(ナナブンノニジュウニ)の関西代表として頑張ります!!!!",
+    "signature": "mizuha-sign.svg",
+    "characterRole": {
+      "name": "河野都"
+    },
+    "avatar": "members/mizuha/profile/avatars/graduated.jpg",
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为21号。"
+      },
+      {
+        "date": "2017-03-03",
+        "text": "在「私たちの名付け親になってください」SHOWROOM招募艺名。"
+      },
+      {
+        "date": "2017-03-04",
+        "text": "在SHOWROOM中宣布了艺名仓冈水巴。"
+      },
+      {
+        "date": "2017-05-15",
+        "text": "确认为22/7的角色河野都配音，随后也公开了角色形象。"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "在22/7的首张单曲「僕は存在していなかった」中首次亮相。"
+      },
+      {
+        "date": "2018-09-20",
+        "text": "河野都以虚拟YouTuber身份首次亮相。"
+      },
+      {
+        "date": "2020-02-24",
+        "text": "在官网上宣布因病（旧病恶化）将休养一段时间。"
+      },
+      {
+        "date": "2020-09-01",
+        "text": "在官网上宣布结束休养复归。"
+      },
+      {
+        "date": "2021-01",
+        "text": "成为广播节目 \"鹫崎健のヨルナイト×ヨルナイト\"的助理。"
+      },
+      {
+        "date": "2021-09-30",
+        "text": "宣布将于当年11月底毕业。[^1]"
+      },
+      {
+        "date": "2022-01-05",
+        "text": "成为舞梦Pro所属，同时宣布将艺名更改为仓丸莉子。[^2]"
+      }
+    ],
+    "birthday": {
+      "month": 6,
+      "day": 21
+    },
+    "birthplace": "日本滋贺县",
+    "heightCm": 159,
+    "bloodType": "O",
+    "officialPhotos": [
+      {
+        "id": "photo-1",
+        "label": "仓丸莉子时期",
+        "path": "members/mizuha/official-photos/photo-1.jpg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/mizuha/official-photos/8th-single.webp"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/mizuha/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/mizuha/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/mizuha/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/mizuha/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/mizuha/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/mizuha/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/mizuha/official-photos/1st-single.jpg"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/mizuha/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/kura_maru_maru"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCBH4oSYLD7KLfd3NpHUNrEA?app=desktop"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@kurakuramarumaru"
+      }
+    ]
+  },
+  "reina": {
+    "nameJa": "宮瀬玲奈",
+    "nameZh": "宫濑玲奈",
+    "nameKana": "みやせれいな",
+    "nameRomanized": "Reina Miyase",
+    "themeColor": "#FF77FF",
+    "status": "graduated",
+    "hitokoto": "感謝×笑顔×挑戦。一生懸命頑張ります！",
+    "signature": "reina-sign.svg",
+    "characterRole": {
+      "name": "立川絢香"
+    },
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为9号。"
+      },
+      {
+        "date": "2017-03",
+        "text": "在「私たちの名付け親になってください」SHOWROOM，招募艺名。并在之后的SHOWROOM中宣布了艺名宫濑玲奈。"
+      },
+      {
+        "date": "2017-05",
+        "text": "确认为22/7的角色立川绚香配音，随后也公开了角色形象。"
+      },
+      {
+        "date": "2017-09-20",
+        "text": "在22/7的首张单曲「僕は存在していなかった」中首次亮相。"
+      },
+      {
+        "date": "2018-05-18",
+        "text": "开设个人Twitter和Instagram账号。"
+      },
+      {
+        "date": "2023-01-25",
+        "text": "宣布将于11th发售活动后从22/7毕业[^1]，并将于5月25日在Zepp DiverCity(TOKYO)举办毕业音乐会[^2]。"
+      },
+      {
+        "date": "2023-05-18",
+        "text": "宣布将于6月7日23:59关闭艺人Twitter、Instagram、SHOWROOM、官网内博客。[^3]"
+      },
+      {
+        "date": "2023-06-17",
+        "text": "以“佐仓初”名义回归,并开设粉丝俱乐部。[^4]"
+      }
+    ],
+    "birthday": {
+      "month": 5,
+      "day": 26
+    },
+    "birthplace": "日本福冈县",
+    "heightCm": 155,
+    "bloodType": "A",
+    "avatar": "members/reina/profile/avatars/graduated.jpg",
+    "officialPhotos": [
+      {
+        "id": "photo-1",
+        "label": "佐仓初时期",
+        "path": "members/reina/official-photos/photo-1.jpeg"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/reina/official-photos/11th-single.png"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/reina/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/reina/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/reina/official-photos/9th-single-v1.webp"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/reina/official-photos/8th-single.webp"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/reina/official-photos/1st-album.webp"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/reina/official-photos/7th-single.webp"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/reina/official-photos/6th-single.webp"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/reina/official-photos/5th-single.webp"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/reina/official-photos/4th-single.webp"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/reina/official-photos/3rd-single.webp"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/reina/official-photos/2nd-single.webp"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/reina/official-photos/1st-single.jpg"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/reina/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/ui_sakura_0526"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/ui_sakura_0526?igshid=ZWQyN2ExYTkwZQ%3D%3D"
+      }
+    ]
+  },
+  "moe": {
+    "nameJa": "涼花萌",
+    "nameZh": "凉花萌",
+    "nameKana": "すずはなもえ",
+    "nameRomanized": "Moe Suzuhana",
+    "themeColor": "#F5BCCE",
+    "status": "graduated",
+    "hitokoto": "みなさんにお会いできるのを楽しみに頑張ります！",
+    "signature": "moe-sign.svg",
+    "characterRole": {
+      "name": "神木みかみ"
+    },
+    "timeline": [
+      {
+        "date": "2016-12-24",
+        "text": "从10,325名中通过了22/7的最终审核。报名号为20号。"
+      },
+      {
+        "date": "2018-06",
+        "text": "开通Twitter。"
+      },
+      {
+        "date": "2018-09-20",
+        "text": "加入22/7企划培训一段时间后，正式确定为神木御神配音。"
+      },
+      {
+        "date": "2021-02-08",
+        "text": "开通Instagram"
+      },
+      {
+        "date": "2021-05",
+        "text": "感染新冠，暂时停止活动"
+      },
+      {
+        "date": "2021-08-16",
+        "text": "恢复活动"
+      },
+      {
+        "date": "2024-06-17",
+        "text": "宣布将在8月的Summer Live结束后毕业[^12]"
+      },
+      {
+        "date": "2024-08-31",
+        "text": "在毕业演唱会后正式从22/7毕业,不会回归演艺圈"
+      }
+    ],
+    "birthday": {
+      "month": 12,
+      "day": 29
+    },
+    "birthplace": "京都府",
+    "heightCm": 160,
+    "bloodType": "A",
+    "avatar": "members/moe/profile/avatars/graduated.jpg",
+    "officialPhotos": [
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/moe/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/moe/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/moe/official-photos/2nd-album.jpg"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/moe/official-photos/11th-single.jpg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/moe/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/moe/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/moe/official-photos/9th-single.jpg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/moe/official-photos/8th-single.jpg"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/moe/official-photos/1st-album.jpg"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/moe/official-photos/7th-single.jpg"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/moe/official-photos/6th-single.jpg"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/moe/official-photos/5th-single.jpg"
+      },
+      {
+        "id": "4th",
+        "label": "四单",
+        "path": "members/moe/official-photos/4th-single.jpg"
+      },
+      {
+        "id": "3rd",
+        "label": "三单",
+        "path": "members/moe/official-photos/3rd-single.jpg"
+      },
+      {
+        "id": "2nd",
+        "label": "二单",
+        "path": "members/moe/official-photos/2nd-single.jpg"
+      },
+      {
+        "id": "1st",
+        "label": "一单",
+        "path": "members/moe/official-photos/1st-single.jpg"
+      }
+    ],
+    "voiceSampleSets": [
+      {
+        "id": "general",
+        "label": "声音样本",
+        "samples": [
+          {
+            "title": "Sample 1",
+            "src": "https://res.227wiki.eu.org/members/moe/voice-samples/moe-1.mp4"
+          }
+        ]
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/moepiyo_227"
+      }
+    ]
+  },
+  "iko": {
+    "nameJa": "桧山依子",
+    "nameZh": "桧山依子",
+    "nameKana": "ひやまいこ",
+    "nameRomanized": "Iko Hiyama",
+    "themeColor": "#EB6101",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 1,
+      "day": 8
+    },
+    "birthplace": "冲绳县",
+    "heightCm": 149.2,
+    "bloodType": "B",
+    "avatar": "members/iko/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/iko/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/iko/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/iko_hiyama"
+      }
+    ]
+  },
+  "satsuki": {
+    "nameJa": "椎名桜月",
+    "nameZh": "椎名樱月",
+    "nameKana": "しいなさつき",
+    "nameRomanized": "Satsuki Shiina",
+    "themeColor": "#7FFFD4",
+    "status": "active",
+    "hitokoto": "椎名桜月です！ハムスターを飼ってます。これから沢山成長していきたいです。 よろしくお願いします！",
+    "signature": "satsuki-sign.svg",
+    "characterRole": {
+      "name": "織原純佳"
+    },
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为织原纯佳配音"
+      }
+    ],
+    "birthday": {
+      "month": 3,
+      "day": 27
+    },
+    "birthplace": "山梨県",
+    "heightCm": 158,
+    "bloodType": "O",
+    "avatar": "members/satsuki/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "17th",
+        "label": "17单",
+        "path": "members/satsuki/official-photos/17th-single.jpg"
+      },
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/satsuki/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/satsuki/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/satsuki/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/satsuki/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/satsuki/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/satsuki/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/satsuki/official-photos/2nd-album.webp"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/satsuki/official-photos/11th-single.webp"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/satsuki/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/satsuki/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/satsuki/official-photos/9th-single.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/satsuki_shiina"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com/shiina_satsuki227"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@satsuki_shiina"
+      }
+    ]
+  },
+  "mina": {
+    "nameJa": "清井美那",
+    "nameZh": "清井美那",
+    "nameKana": "きよいみな",
+    "nameRomanized": "Mina Kiyoi",
+    "themeColor": "#80C269",
+    "status": "graduated",
+    "hitokoto": "登山部リケジョの平和主義者、清井美那です！小柄だけどダイナミックに頑張ります！",
+    "signature": "mina-sign.svg",
+    "characterRole": {
+      "name": "永峰楓"
+    },
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为永峰枫配音"
+      },
+      {
+        "date": "2023-11-27",
+        "text": "由于身体原因,难以进行活动,宣布从22/7毕业,SNS账户于12月7日关闭[^1][^2]"
+      }
+    ],
+    "birthday": {
+      "month": 9,
+      "day": 23
+    },
+    "birthplace": "神奈川県",
+    "heightCm": 149,
+    "bloodType": "A",
+    "avatar": "members/mina/profile/avatars/graduated.jpg",
+    "officialPhotos": [
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/mina/official-photos/2nd-album.jpg"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/mina/official-photos/11th-single.jpg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/mina/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/mina/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/mina/official-photos/9th-single.jpg"
+      }
+    ]
+  },
+  "uta": {
+    "nameJa": "河瀬詩",
+    "nameZh": "河濑诗",
+    "nameKana": "かわせうた",
+    "nameRomanized": "Uta Kawase",
+    "themeColor": "#5880CB",
+    "status": "active",
+    "hitokoto": "日々成長して、自分らしく輝ける人になれるよう頑張ります。応援してくださったら嬉しいです！",
+    "signature": "uta-sign.svg",
+    "characterRole": {
+      "name": "斎藤ニコル"
+    },
+    "timeline": [
+      {
+        "date": "2019-12-24",
+        "text": "由于[花川芽衣](/member/mei)毕业，加入22/7，接替其担任斋藤妮可露的声优。"
+      },
+      {
+        "date": "2020-01-11",
+        "text": "开通Twitter账户"
+      },
+      {
+        "date": "2021-03-08",
+        "text": "开通Instagram账户"
+      },
+      {
+        "date": "2023-06-22",
+        "text": "通过官网宣布，自 6 月中旬以来，在自家和事务所附近遭遇了跟踪狂，向警察报告了此事，虽然没有造成人身伤害，但鉴于精神上的巨大打击，决定暂停一段时间活动。"
+      },
+      {
+        "date": "2023-07-20",
+        "text": "嫌疑人桦岛隆介已被逮捕[^1]"
+      }
+    ],
+    "birthday": {
+      "month": 2,
+      "day": 27
+    },
+    "birthplace": "北海道",
+    "bloodType": "O",
+    "avatar": "members/uta/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/uta/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/uta/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/uta/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/uta/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/uta/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/uta/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/uta/official-photos/11th-single.jpg"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/uta/official-photos/10th-single.webp"
+      },
+      {
+        "id": "photo-9",
+        "label": "九单v2",
+        "path": "members/uta/official-photos/9th-single-v2.jpg"
+      },
+      {
+        "id": "9th",
+        "label": "九单",
+        "path": "members/uta/official-photos/9th-single.jpg"
+      },
+      {
+        "id": "8th",
+        "label": "八单",
+        "path": "members/uta/official-photos/8th-single.jpg"
+      },
+      {
+        "id": "1st-album",
+        "label": "一专",
+        "path": "members/uta/official-photos/1st-album.jpg"
+      },
+      {
+        "id": "7th",
+        "label": "七单",
+        "path": "members/uta/official-photos/7th-single.jpg"
+      },
+      {
+        "id": "6th",
+        "label": "六单",
+        "path": "members/uta/official-photos/6th-single.jpg"
+      },
+      {
+        "id": "5th",
+        "label": "五单",
+        "path": "members/uta/official-photos/5th-single.jpg"
+      }
+    ],
+    "voiceSampleSets": [
+      {
+        "id": "dialogue",
+        "label": "台词",
+        "samples": [
+          {
+            "title": "台词1",
+            "src": "https://res.227wiki.eu.org/members/uta/voice-samples/dialogue-1.mp4"
+          },
+          {
+            "title": "台词2",
+            "src": "https://res.227wiki.eu.org/members/uta/voice-samples/dialogue-2.mp4"
+          },
+          {
+            "title": "台词3",
+            "src": "https://res.227wiki.eu.org/members/uta/voice-samples/dialogue-3.mp4"
+          }
+        ]
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/kawase_uta_0227"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com/kawase_uta"
+      }
+    ]
+  },
+  "alice": {
+    "nameJa": "黒崎ありす",
+    "nameZh": "黑崎爱丽丝",
+    "nameKana": "くろさきありす",
+    "nameRomanized": "Alice Kurosaki",
+    "themeColor": "#165E83",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 4,
+      "day": 1
+    },
+    "birthplace": "埼玉县",
+    "heightCm": 158,
+    "bloodType": "A",
+    "avatar": "members/alice/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/alice/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/alice/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/alice__kurosaki"
+      }
+    ]
+  },
+  "rino": {
+    "nameJa": "望月りの",
+    "nameZh": "望月莉乃",
+    "nameKana": "もちづきりの",
+    "nameRomanized": "Rino Mochizuki",
+    "themeColor": "#FFA500",
+    "status": "active",
+    "hitokoto": "チアスマイル全開で皆様の心に猛突進！不器用だけど全力で頑張ります。",
+    "signature": "rino-sign.svg",
+    "characterRole": {
+      "name": "瀬良穂乃花"
+    },
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为濑良穂乃花配音"
+      },
+      {
+        "date": "2023-03-07",
+        "text": "因为身体问题，暂停活动"
+      },
+      {
+        "date": "2023-05-25",
+        "text": "在宫濑玲奈毕业演唱会上恢复活动"
+      }
+    ],
+    "birthday": {
+      "month": 3,
+      "day": 29
+    },
+    "birthplace": "神奈川県",
+    "heightCm": 157,
+    "bloodType": "O",
+    "avatar": "members/rino/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "17th",
+        "label": "17单",
+        "path": "members/rino/official-photos/17th-single.jpg"
+      },
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/rino/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/rino/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/rino/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/rino/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/rino/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/rino/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/rino/official-photos/2nd-album.webp"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/rino/official-photos/11th-single.webp"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/rino/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/rino/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/rino/official-photos/9th-single.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/rino_mochizuki"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://twitter.com/cure_rinochi"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@cure_rinochi"
+      }
+    ]
+  },
+  "mirei": {
+    "nameJa": "折本美玲",
+    "nameZh": "折本美玲",
+    "nameKana": "おりもとみれい",
+    "nameRomanized": "Mirei Orimoto",
+    "themeColor": "#89729E",
+    "status": "active",
+    "timeline": [
+      {
+        "date": "2025-12-13",
+        "text": "在「22/7計算外！s2」第37集中作为22/7三期生合格者首次亮相，并开通个人X账号。"
+      }
+    ],
+    "birthday": {
+      "month": 11,
+      "day": 3
+    },
+    "birthplace": "東京都",
+    "heightCm": 170,
+    "bloodType": "A",
+    "avatar": "members/mirei/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/mirei/official-photos/16th-single.webp"
+      },
+      {
+        "id": "debut",
+        "label": "初次亮相",
+        "path": "members/mirei/official-photos/debut.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://x.com/mirei_orimoto"
+      }
+    ]
+  },
+  "mao": {
+    "nameJa": "麻丘真央",
+    "nameZh": "麻丘真央",
+    "nameKana": "あさおかまお",
+    "nameRomanized": "Mao Asaoka",
+    "themeColor": "#FF9E9E",
+    "status": "active",
+    "hitokoto": "家族には宇宙から旅行しに来ている妖精ちゃんと言われています。言い回しが少し変わっていて不思議らしいです。  ナナニジファミリーとして皆さんと一緒に幸せになりたいです！応援よろしくお願いします！",
+    "signature": "mao-sign.svg",
+    "characterRole": {
+      "name": "桐生塔子"
+    },
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "获得JOC女子佩剑cadet组冠军[^1]"
+      },
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为桐生塔子配音"
+      },
+      {
+        "date": "2023-03-29",
+        "text": "成为富士电视台「めざましテレビ」的イマドキガール"
+      }
+    ],
+    "birthday": {
+      "month": 10,
+      "day": 6
+    },
+    "birthplace": "東京都",
+    "heightCm": 156,
+    "bloodType": "O",
+    "avatar": "members/mao/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "17th",
+        "label": "17单",
+        "path": "members/mao/official-photos/17th-single.jpg"
+      },
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/mao/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/mao/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/mao/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/mao/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/mao/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/mao/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/mao/official-photos/2nd-album.webp"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/mao/official-photos/11th-single.webp"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/mao/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/mao/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/mao/official-photos/9th-single.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/mao_asaoka227"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com/asaoka_mao__"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@mao_asaoka"
+      }
+    ]
+  },
+  "emma": {
+    "nameJa": "月城咲舞",
+    "nameZh": "月城咲舞",
+    "nameKana": "つきしろえま",
+    "nameRomanized": "Emma Tsukishiro",
+    "themeColor": "#4169E1",
+    "status": "active",
+    "hitokoto": "電撃担当月城咲舞です！必殺ナナニジクラッシュ！",
+    "signature": "emma-sign.svg",
+    "characterRole": {
+      "name": "氷室みず姫"
+    },
+    "timeline": [
+      {
+        "date": "2021",
+        "text": "报名参加22/7二期生甄选并合格"
+      },
+      {
+        "date": "2022-02-27",
+        "text": "在ナナニジ House中初次亮相"
+      },
+      {
+        "date": "2022-04-20",
+        "text": "在“14”东京追加公演上宣布为氷室みず姫配音"
+      }
+    ],
+    "birthday": {
+      "month": 5,
+      "day": 22
+    },
+    "birthplace": "福岡県",
+    "heightCm": 156,
+    "bloodType": "O",
+    "avatar": "members/emma/profile/avatars/16th.jpg",
+    "officialPhotos": [
+      {
+        "id": "17th",
+        "label": "17单",
+        "path": "members/emma/official-photos/17th-single.jpg"
+      },
+      {
+        "id": "16th",
+        "label": "十六单",
+        "path": "members/emma/official-photos/16th-single.webp"
+      },
+      {
+        "id": "3rd-album",
+        "label": "三专",
+        "path": "members/emma/official-photos/3rd-album.webp"
+      },
+      {
+        "id": "15th",
+        "label": "十五单",
+        "path": "members/emma/official-photos/15th-single.webp"
+      },
+      {
+        "id": "14th",
+        "label": "十四单",
+        "path": "members/emma/official-photos/14th-single.webp"
+      },
+      {
+        "id": "13th",
+        "label": "十三单",
+        "path": "members/emma/official-photos/13th-single.jpg"
+      },
+      {
+        "id": "12th",
+        "label": "十二单",
+        "path": "members/emma/official-photos/12th-single.jpg"
+      },
+      {
+        "id": "2nd-album",
+        "label": "二专",
+        "path": "members/emma/official-photos/2nd-album.webp"
+      },
+      {
+        "id": "11th",
+        "label": "十一单",
+        "path": "members/emma/official-photos/11th-single.webp"
+      },
+      {
+        "id": "10th",
+        "label": "十单",
+        "path": "members/emma/official-photos/10th-single.webp"
+      },
+      {
+        "id": "9th-v2",
+        "label": "九单(v2)",
+        "path": "members/emma/official-photos/9th-single-v2.webp"
+      },
+      {
+        "id": "9th-v1",
+        "label": "九单(v1)",
+        "path": "members/emma/official-photos/9th-single.webp"
+      }
+    ],
+    "socials": [
+      {
+        "platform": "x",
+        "label": "X",
+        "url": "https://twitter.com/emma_tsukishiro"
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@emma_tsukishiro"
+      }
+    ]
+  }
+}

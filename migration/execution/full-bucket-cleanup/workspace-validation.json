@@ -1,0 +1,10 @@
+{
+  "baseline_file_count": 2583,
+  "intentional_existing_file_changes": [
+    "migration/reorganization/rollback-plan.md",
+    "migration/execution/rollback-plan.md"
+  ],
+  "unrelated_existing_file_changes": [],
+  "historical_mapping_and_copy_logs_unchanged": true,
+  "astro_content_unchanged": true
+}

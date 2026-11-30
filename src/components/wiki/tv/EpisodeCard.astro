@@ -1,0 +1,20 @@
+---
+import SharedEpisodeCard from "@/components/wiki/program/EpisodeCard.astro";
+import { episodeNumber, extraLegacyAnchor, seasonLabel, type SeasonEntry, type EpisodeListingEntry } from "@/lib/tv";
+import { episodeMediaLinks } from "@/lib/tv-media";
+interface Props { episode: EpisodeListingEntry; season?: SeasonEntry; titleTag?: "h3" | "h4"; }
+const { episode, season, titleTag } = Astro.props;
+const { data } = episode;
+const number = episodeNumber(data);
+---
+<SharedEpisodeCard
+  id={episode.id}
+  number={number}
+  label={season && seasonLabel(season)}
+  title={data.titleJa ?? data.titleZh}
+  titleLanguage={data.titleJa ? "ja" : "zh"}
+  airDate={data.airDate}
+  titleTag={titleTag}
+  media={episodeMediaLinks(data.media, number)}
+  legacyAnchor={data.kind === "extra" && data.season ? extraLegacyAnchor(data.season, episode.id) : undefined}
+/>

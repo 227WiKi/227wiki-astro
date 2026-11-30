@@ -1,4 +1,41 @@
 ---
-import SectionLanding from "@/components/wiki/common/SectionLanding.astro";
+import { CalendarDays, Layers, RadioTower, UserRound } from "lucide-react";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/wiki/common/Breadcrumbs.astro";
+import PageHeader from "@/components/wiki/common/PageHeader.astro";
+import ProgramIndex from "@/components/wiki/program/ProgramIndex.astro";
+import { ProgramCard } from "@/components/wiki/program/ProgramCard";
+import { sectionPages } from "@/config/site";
+import { resourceUrl } from "@/lib/assets";
+import { loadWebContent } from "@/lib/web-content";
+import { webHref } from "@/lib/web";
+const { programs, episodes, archives } = await loadWebContent();
+const sections = [{ kind: "program", label: "个人节目" }, { kind: "archive", label: "特别活动" }] as const;
 ---
-<SectionLanding sectionKey="web" />
+<BaseLayout title="Web" description={sectionPages.web.description} wide>
+  <div class="flex min-w-0 flex-col gap-8">
+    <Breadcrumbs items={[{ label: "Web", href: "/web/" }]} />
+    <PageHeader title="Web" />
+    {sections.map(({ kind, label }) => {
+      const group = programs.filter(({ data }) => data.kind === kind);
+      return group.length > 0 && <section class="flex min-w-0 flex-col gap-4" aria-labelledby={`web-${kind}`}>
+        <h2 class="font-heading text-xl font-semibold" id={`web-${kind}`}>{label}</h2>
+        <ProgramIndex columns={2}>
+          {group.map(({ id, data }) => {
+            const rows = (kind === "archive" ? archives : episodes).filter((entry) => entry.data.program === id);
+            const years = rows.flatMap(({ data }) => data.date ? [data.date.slice(0, 4)] : []).sort();
+            const first = years[0] ?? data.startDate?.slice(0, 4);
+            const last = years.at(-1);
+            const period = first && last && first !== last ? `${first} 至 ${last}` : first;
+            return <ProgramCard href={webHref(id)} title={data.title} lang={data.lang} image={data.image && resourceUrl(data.image)} fields={[
+              ...(data.member ? [{ icon: UserRound, label: "成员", value: data.member.name }] : []),
+              ...(period ? [{ icon: CalendarDays, label: "收录年份", value: period }] : []),
+              { icon: Layers, label: "数量", value: kind === "archive" ? `${rows.length} 年` : `${rows.length} 期` },
+              ...(data.platforms.length ? [{ icon: RadioTower, label: "播出平台", value: data.platforms.join("、") }] : []),
+            ]} />;
+          })}
+        </ProgramIndex>
+      </section>;
+    })}
+  </div>
+</BaseLayout>

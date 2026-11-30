@@ -1,0 +1,49 @@
+---
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+import BlogEmptyState from "./BlogEmptyState.astro";
+import BlogMemberCard from "./BlogMemberCard.astro";
+
+interface BlogMemberCardItem {
+  id: string;
+  nameJa: string;
+  nameZh?: string;
+  status: "active" | "graduated";
+  count: number;
+  photoUrl?: string;
+}
+
+interface Props {
+  members: readonly BlogMemberCardItem[];
+  urls?: BlogUrls;
+}
+
+const { members, urls = blogUrls } = Astro.props;
+
+const groups = [
+  { id: "blog-members-active", title: "在籍成员", items: members.filter((member) => member.status === "active") },
+  { id: "blog-members-graduated", title: "毕业成员", items: members.filter((member) => member.status === "graduated") },
+].filter((group) => group.items.length > 0);
+---
+
+{groups.length === 0 ? (
+  <BlogEmptyState message="目前还没有包含公开博客文章的成员。" urls={urls} />
+) : (
+  <div class="flex min-w-0 flex-col gap-10">
+    {groups.map((group) => (
+      <section aria-labelledby={group.id} class="flex min-w-0 flex-col gap-4">
+        <h2
+          id={group.id}
+          class="flex items-baseline gap-3 font-heading text-xl font-semibold tracking-tight sm:text-2xl"
+        >
+          <span>{group.title}</span>
+          <span class="font-sans text-sm font-normal tabular-nums text-muted-foreground">
+            {group.items.length}
+          </span>
+        </h2>
+        <div class="grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {group.items.map((member) => <BlogMemberCard {...member} href={urls.member(member.id)} />)}
+        </div>
+      </section>
+    ))}
+  </div>
+)}

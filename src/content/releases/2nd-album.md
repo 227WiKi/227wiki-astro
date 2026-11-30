@@ -5,12 +5,12 @@ releaseType: album
 releaseNumber: 2
 releaseDate: "2023-11-22"
 label: Sony Music Records
-cover: photo/songs/album/2nd.webp
+cover: music/albums/2nd-album-cover.webp
 editions:
   - id: limited-a
     name: 完全生産限定盤A
     catalogNumber: SRCL-12630〜12633
-    cover: photo/songs/album/2nd.webp
+    cover: music/albums/2nd-album-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -45,7 +45,7 @@ editions:
   - id: limited-b
     name: 完全生産限定盤B
     catalogNumber: SRCL-12634〜12637
-    cover: photo/songs/album/2nd.webp
+    cover: music/albums/2nd-album-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -80,7 +80,7 @@ editions:
   - id: limited-c
     name: 完全生産限定盤C
     catalogNumber: SRCL-12638〜12641
-    cover: photo/songs/album/2nd.webp
+    cover: music/albums/2nd-album-cover.webp
     audioDiscs:
       - label: CD
         tracks:
@@ -115,7 +115,7 @@ editions:
   - id: regular
     name: 通常盤
     catalogNumber: SRCL-12642
-    cover: photo/songs/album/2nd.webp
+    cover: music/albums/2nd-album-cover.webp
     audioDiscs:
       - label: CD
         tracks:

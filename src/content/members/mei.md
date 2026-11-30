@@ -45,31 +45,31 @@ birthplace: "青森県"
 heightCm: 157
 bloodType: O
 
-avatar: photo/avatar/graduated/mei.jpg
+avatar: members/mei/profile/avatars/graduated.jpg
 
 
 officialPhotos:
   - id: "photo-1"
     label: "椛島光时期"
-    path: "photo/mei/hikari.jpg"
+    path: "members/mei/official-photos/hikari.jpg"
   - id: "yui-era"
     label: "浅仓唯时期"
-    path: "photo/mei/yui.jpg"
+    path: "members/mei/official-photos/yui.jpg"
   - id: "4th"
     label: "四单"
-    path: "photo/mei/4th.webp"
+    path: "members/mei/official-photos/4th-single.webp"
   - id: "3rd"
     label: "三单"
-    path: "photo/mei/3rd.webp"
+    path: "members/mei/official-photos/3rd-single.webp"
   - id: "2nd"
     label: "二单"
-    path: "photo/mei/2nd.webp"
+    path: "members/mei/official-photos/2nd-single.webp"
   - id: "1st"
     label: "一单"
-    path: "photo/mei/1st.webp"
+    path: "members/mei/official-photos/1st-single.webp"
   - id: "debut"
     label: "初次亮相"
-    path: "photo/mei/first.webp"
+    path: "members/mei/official-photos/debut.webp"
 
 socials:
   - platform: instagram

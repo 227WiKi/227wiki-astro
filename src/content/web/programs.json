@@ -1,0 +1,67 @@
+{
+  "sitakke-utakke": {
+    "title": "河瀬詩の“したっけ、これから家（うち）きちゃう？” / 河瀬詩の“うたっけ！”",
+    "titleZh": "河濑诗的家 / 河濑诗的“うたっけ！”",
+    "kind": "program",
+    "member": {
+      "name": "河濑诗",
+      "ref": "uta"
+    },
+    "startDate": "2022-07-21",
+    "platforms": [
+      "ニコニコチャンネル＋"
+    ],
+    "statusLabel": "放送中",
+    "image": "programs/web/kawase-uta-utakke.webp",
+    "runs": [
+      {
+        "id": "sitakke",
+        "title": "河瀬詩の“したっけ、これから家（うち）きちゃう？”",
+        "shortTitle": "したっけ、これから家（うち）きちゃう？",
+        "startDate": "2022-07-21"
+      },
+      {
+        "id": "special",
+        "title": "特别篇",
+        "shortTitle": "特别篇",
+        "kind": "special",
+        "startDate": "2024-02-08"
+      },
+      {
+        "id": "utakke",
+        "title": "河瀬詩の“うたっけ！”",
+        "shortTitle": "うたっけ！",
+        "startDate": "2024-02-26"
+      }
+    ]
+  },
+  "utakata-radio": {
+    "title": "河瀬詩の泡沫らじお-UTAKATA RADIO-",
+    "titleZh": "河濑诗的泡沫广播",
+    "kind": "program",
+    "member": {
+      "name": "河濑诗",
+      "ref": "uta"
+    },
+    "startDate": "2025-09-06",
+    "platforms": [
+      "ラジオ関西",
+      "OPENREC.tv",
+      "YouTube"
+    ],
+    "schedule": "周六 25:15-25:30(UTC+9)",
+    "statusLabel": "放送中",
+    "image": "programs/web/kawase-uta-utakata-radio.webp",
+    "runs": []
+  },
+  "uta-matsuri": {
+    "title": "河濑诗生日活动",
+    "lang": "zh",
+    "kind": "archive",
+    "member": {
+      "name": "河濑诗",
+      "ref": "uta"
+    },
+    "summary": "按年份浏览河濑诗生日相关活动及特别节目的影像。"
+  }
+}
