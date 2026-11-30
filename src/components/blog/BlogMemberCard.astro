@@ -1,0 +1,70 @@
+---
+import { FileText } from "lucide-react";
+import { Card, CardPanel } from "@/components/ui/card";
+
+interface Props {
+  id: string;
+  nameJa: string;
+  nameZh?: string;
+  photoUrl?: string;
+  count: number;
+  href: string;
+  headingLevel?: "h2" | "h3";
+}
+
+const {
+  id,
+  nameJa,
+  nameZh,
+  photoUrl,
+  count,
+  href,
+  headingLevel = "h3",
+} = Astro.props;
+
+const Heading = headingLevel;
+const hasAltZh = Boolean(nameZh && nameZh !== nameJa);
+---
+
+<article data-member-id={id} class="flex min-w-0">
+  <a
+    href={href}
+    class="group flex w-full min-w-0 rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+  >
+    <Card className="w-full min-w-0 transition-colors group-hover:border-foreground/20 motion-reduce:transition-none">
+      <CardPanel className="flex min-w-0 flex-1 items-stretch gap-2 p-2">
+        {photoUrl && (
+          <div class="relative w-22 min-h-22 shrink-0 self-stretch overflow-hidden rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*2-1px))] bg-muted">
+            <img
+              src={photoUrl}
+              alt=""
+              width={176}
+              height={176}
+              loading="lazy"
+              decoding="async"
+              class="absolute inset-0 size-full object-cover object-top"
+            />
+          </div>
+        )}
+        <div class="flex min-w-0 flex-1 flex-col justify-center gap-1 p-2">
+          <Heading
+            lang="ja"
+            title={nameJa}
+            class="truncate font-heading text-base leading-5 font-medium text-(--wiki-brand) underline-offset-4 group-hover:underline"
+          >
+            {nameJa}
+          </Heading>
+          {hasAltZh && (
+            <p class="truncate text-sm leading-5 text-muted-foreground" title={nameZh}>
+              {nameZh}
+            </p>
+          )}
+          <div class="flex min-w-0 items-center gap-2 text-sm leading-5 text-muted-foreground tabular-nums">
+            <FileText aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+            <span>{count} 篇</span>
+          </div>
+        </div>
+      </CardPanel>
+    </Card>
+  </a>
+</article>

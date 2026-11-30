@@ -1,0 +1,23 @@
+---
+import BlogArchivesView from "@/components/blog/BlogArchivesView.astro";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+const blog = await getBlogService();
+const archives = blog.archives();
+---
+
+<BlogLayout
+  title="归档 - Blog"
+  description="按年份和月份浏览 22/7 成员官方博客归档。"
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: "归档", href: blogUrls.archives() },
+  ]}
+  heading="博客归档"
+  activeNav="archives"
+  urls={blogUrls}
+>
+  <BlogArchivesView archives={archives} urls={blogUrls} />
+</BlogLayout>

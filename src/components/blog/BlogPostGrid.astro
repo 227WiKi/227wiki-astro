@@ -1,0 +1,41 @@
+---
+import type { BlogPostMetadata } from "@/lib/blog";
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+import { cn } from "@/lib/utils";
+import { BlogPostCard } from "./BlogPostCard";
+
+interface Props {
+  posts: readonly BlogPostMetadata[];
+  urls?: BlogUrls;
+  columns?: 2 | 3;
+  headingLevel?: "h2" | "h3";
+  showDescription?: boolean;
+  className?: string;
+}
+
+const {
+  posts,
+  urls = blogUrls,
+  columns = 3,
+  headingLevel = "h3",
+  showDescription = true,
+  className,
+} = Astro.props;
+---
+
+<div
+  class={cn(
+    "grid min-w-0 gap-4 sm:grid-cols-2",
+    columns === 3 && "lg:grid-cols-3",
+    className,
+  )}
+>
+  {posts.map((post) => (
+    <BlogPostCard
+      post={post}
+      urls={urls}
+      headingLevel={headingLevel}
+      showDescription={showDescription}
+    />
+  ))}
+</div>

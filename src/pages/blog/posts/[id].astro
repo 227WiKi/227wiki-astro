@@ -1,0 +1,75 @@
+---
+import { getCollection } from "astro:content";
+import type { BlogAuthorProfile } from "@/components/blog/BlogAuthorCard.astro";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogPostDetailView from "@/components/blog/BlogPostDetailView.astro";
+import type { BreadcrumbItem } from "@/components/wiki/common/Breadcrumbs.astro";
+import { resourceUrl } from "@/lib/assets";
+import type { BlogPost, BlogPostMetadata } from "@/lib/blog";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+interface Props {
+  post: BlogPost;
+  adjacent: { older: BlogPostMetadata | null; newer: BlogPostMetadata | null };
+  authorProfile?: BlogAuthorProfile;
+}
+
+export async function getStaticPaths() {
+  const [blog, members] = await Promise.all([getBlogService(), getCollection("members")]);
+  const authorCounts = new Map(blog.members().map(({ id, count }) => [id, count]));
+  const authorProfiles = new Map(members.map(({ id, data }) => {
+    const avatar = data.avatar ?? data.officialPhotos[0]?.path;
+    const profile: BlogAuthorProfile = {
+      author: data.nameJa,
+      memberId: id,
+      nameJa: data.nameJa,
+      nameZh: data.nameZh,
+      status: data.status,
+      avatarUrl: avatar ? resourceUrl(avatar) : undefined,
+      postCount: authorCounts.get(id),
+    };
+    return [id, profile];
+  }));
+
+  return blog.all().flatMap(({ id }) => {
+    const post = blog.post(id);
+    if (!post) return [];
+    return [{
+      params: { id },
+      props: {
+        post,
+        adjacent: blog.adjacent(id),
+        authorProfile: post.memberId ? authorProfiles.get(post.memberId) : undefined,
+      },
+    }];
+  });
+}
+
+const { post, adjacent, authorProfile } = Astro.props;
+const pageTitle = post.title ? `${post.title} | Blog` : `${post.author} ${post.date} | Blog`;
+const pageDescription = post.description || `${post.author}于 ${post.date} 发布的博客文章。`;
+const breadcrumbs: BreadcrumbItem[] = [
+  { label: "Blog", href: blogUrls.home() },
+  ...(post.memberId ? [{ label: post.author, href: blogUrls.member(post.memberId) }] : []),
+  { label: post.title || post.date },
+];
+const memberProfileHref = post.memberId ? `/member/${post.memberId}/` : undefined;
+---
+
+<BlogLayout
+  title={pageTitle}
+  description={pageDescription}
+  breadcrumbs={breadcrumbs}
+  canonicalUrl={blogUrls.canonical(post.id)}
+  urls={blogUrls}
+  wide
+>
+  <BlogPostDetailView
+    post={post}
+    adjacent={adjacent}
+    urls={blogUrls}
+    authorProfile={authorProfile}
+    memberProfileHref={memberProfileHref}
+  />
+</BlogLayout>

@@ -1,0 +1,45 @@
+---
+import { buttonVariants } from "@/components/ui/button";
+import { blogUrls, type BlogUrls } from "@/lib/blog-urls";
+import { cn } from "@/lib/utils";
+
+export type BlogNavSection = "home" | "members" | "archives";
+
+interface Props {
+  active?: BlogNavSection;
+  urls?: BlogUrls;
+}
+
+const { active, urls = blogUrls } = Astro.props;
+
+const items: readonly { key: BlogNavSection; label: string; href: string }[] = [
+  { key: "home", label: "首页", href: urls.home() },
+  { key: "members", label: "成员", href: urls.members() },
+  { key: "archives", label: "归档", href: urls.archives() },
+];
+---
+
+<nav aria-label="博客导航" class="border-b pb-3">
+  <ul class="flex flex-wrap items-center gap-2">
+    {items.map((item) => {
+      const isCurrent = active === item.key;
+      return (
+        <li>
+          <a
+            href={item.href}
+            aria-current={isCurrent ? "page" : undefined}
+            class={cn(
+              buttonVariants({
+                variant: isCurrent ? "outline" : "ghost",
+                size: "sm",
+              }),
+              isCurrent ? "font-semibold" : "text-muted-foreground hover:text-foreground",
+            )}
+          >
+            {item.label}
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</nav>

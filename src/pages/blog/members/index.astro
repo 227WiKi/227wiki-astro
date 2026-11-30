@@ -1,0 +1,37 @@
+---
+import { getCollection } from "astro:content";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogMembersView from "@/components/blog/BlogMembersView.astro";
+import { resourceUrl } from "@/lib/assets";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+const [blog, memberEntries] = await Promise.all([
+  getBlogService(),
+  getCollection("members"),
+]);
+
+const memberById = new Map(memberEntries.map((entry) => [entry.id, entry.data]));
+const members = blog.members().map((member) => {
+  const data = memberById.get(member.id);
+  const photoPath = data?.avatar ?? data?.officialPhotos[0]?.path;
+  return {
+    ...member,
+    photoUrl: photoPath ? resourceUrl(photoPath) : undefined,
+  };
+});
+---
+
+<BlogLayout
+  title="成员博客 - Blog"
+  description="按在籍与毕业成员浏览 22/7 官方博客。"
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: "成员", href: blogUrls.members() },
+  ]}
+  heading="成员博客"
+  activeNav="members"
+  urls={blogUrls}
+>
+  <BlogMembersView members={members} urls={blogUrls} />
+</BlogLayout>

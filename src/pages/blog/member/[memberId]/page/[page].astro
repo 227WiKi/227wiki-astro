@@ -1,0 +1,83 @@
+---
+import { getCollection } from "astro:content";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogMemberHeader from "@/components/blog/BlogMemberHeader.astro";
+import BlogPagination from "@/components/blog/BlogPagination.astro";
+import BlogPostGrid from "@/components/blog/BlogPostGrid.astro";
+import { resourceUrl } from "@/lib/assets";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+export async function getStaticPaths() {
+  const blog = await getBlogService();
+  const paths: { params: { memberId: string; page: string }; props: { pageNumber: number } }[] = [];
+  for (const memberId of blog.knownMemberIds()) {
+    const firstPage = blog.memberPage(memberId, 1);
+    const totalPages = firstPage?.totalPages ?? 0;
+    for (let pageNumber = 2; pageNumber <= totalPages; pageNumber++) {
+      paths.push({
+        params: { memberId, page: String(pageNumber) },
+        props: { pageNumber },
+      });
+    }
+  }
+  return paths;
+}
+
+const memberId = Astro.params.memberId;
+if (!memberId) {
+  throw new Error("Missing memberId parameter");
+}
+
+const { pageNumber } = Astro.props;
+const [blog, memberEntries] = await Promise.all([
+  getBlogService(),
+  getCollection("members"),
+]);
+
+const memberEntry = memberEntries.find((entry) => entry.id === memberId);
+const memberName = memberEntry?.data.nameJa ?? memberId;
+const nameZh = memberEntry?.data.nameZh;
+const memberStatus = memberEntry?.data.status;
+const photoPath = memberEntry?.data.avatar ?? memberEntry?.data.officialPhotos[0]?.path;
+const photoUrl = photoPath ? resourceUrl(photoPath) : undefined;
+
+const pageData = blog.memberPage(memberId, pageNumber);
+if (!pageData) {
+  throw new Error(`Blog page ${pageNumber} for member ${memberId} does not exist`);
+}
+---
+
+<BlogLayout
+  title={`${memberName} 博客 第 ${pageNumber} 页 - Blog`}
+  description={`浏览 ${memberName} 的 22/7 官方博客文章，第 ${pageNumber} 页。`}
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: "成员", href: blogUrls.members() },
+    { label: memberName, href: blogUrls.member(memberId) },
+    { label: `第 ${pageNumber} 页`, href: blogUrls.member(memberId, pageNumber) },
+  ]}
+  activeNav="members"
+  urls={blogUrls}
+>
+  <BlogMemberHeader
+    slot="header"
+    memberName={memberName}
+    nameZh={nameZh}
+    memberStatus={memberStatus}
+    photoUrl={photoUrl}
+    totalPosts={pageData.totalPosts}
+    pageNumber={pageNumber}
+    memberProfileHref={`/member/${memberId}/`}
+  />
+
+  <div class="flex min-w-0 flex-col gap-6">
+    <BlogPostGrid posts={pageData.posts} urls={blogUrls} headingLevel="h2" />
+    <BlogPagination
+      currentPage={pageData.currentPage}
+      totalPages={pageData.totalPages}
+      hrefForPage={(page) => blogUrls.member(memberId, page)}
+      label={`${memberName} 博客分页`}
+    />
+  </div>
+</BlogLayout>

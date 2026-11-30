@@ -76,6 +76,35 @@ export const RULED_FILES = [
   "src/components/wiki/song/SongIndex.astro",
   "src/components/wiki/song/SongIndexItem.astro",
   "src/pages/discography/songs/index.astro",
+  "src/styles/blog-prose.css",
+  "src/components/blog/BlogArchivesView.astro",
+  "src/components/blog/BlogAuthorCard.astro",
+  "src/components/blog/BlogEmptyState.astro",
+  "src/components/blog/BlogHeader.astro",
+  "src/components/blog/BlogHomeView.astro",
+  "src/components/blog/BlogLayout.astro",
+  "src/components/blog/BlogMemberCard.astro",
+  "src/components/blog/BlogMemberHeader.astro",
+  "src/components/blog/BlogMembersView.astro",
+  "src/components/blog/BlogPagination.astro",
+  "src/components/blog/BlogPostAdjacent.astro",
+  "src/components/blog/BlogPostBody.astro",
+  "src/components/blog/BlogPostCard.tsx",
+  "src/components/blog/BlogPostDetailView.astro",
+  "src/components/blog/BlogPostGrid.astro",
+  "src/components/blog/BlogReaderFab.astro",
+  "src/components/blog/BlogSubnav.astro",
+  "src/pages/blog/index.astro",
+  "src/pages/blog/page/[page].astro",
+  "src/pages/blog/posts/[id].astro",
+  "src/pages/blog/members/index.astro",
+  "src/pages/blog/member/[memberId]/index.astro",
+  "src/pages/blog/member/[memberId]/page/[page].astro",
+  "src/pages/blog/archives/index.astro",
+  "src/pages/blog/archives/[year]/index.astro",
+  "src/pages/blog/archives/[year]/page/[page].astro",
+  "src/pages/blog/archives/[year]/[month]/index.astro",
+  "src/pages/blog/archives/[year]/[month]/page/[page].astro",
 ];
 
 const sources = RULED_FILES.map((file) => ({ file, text: fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8") }));
@@ -83,7 +112,10 @@ const styleBlocks = (text) => [...text.matchAll(/<style[^>]*>([\s\S]*?)<\/style>
 const withoutComments = (text) => text.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:])\/\/.*$/gm, "$1").replace(/\{\/\*[\s\S]*?\*\/\}/g, "");
 
 function eachFile(check) {
-  for (const { file, text } of sources) check(file, withoutComments(text), styleBlocks(withoutComments(text)));
+  for (const { file, text } of sources) {
+    const clean = withoutComments(text);
+    check(file, clean, file.endsWith(".css") ? clean : styleBlocks(clean));
+  }
 }
 
 test("no capitals or wide letter spacing", () => {

@@ -1,0 +1,151 @@
+---
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+import { ArrowUp, Languages } from "lucide-react";
+
+interface Props {
+  hasTranslation?: boolean;
+}
+
+const { hasTranslation = false } = Astro.props;
+const fabButtonClass = cn(
+  buttonVariants({ variant: "ghost", size: "icon" }),
+  "rounded-full before:rounded-full",
+);
+---
+
+<div
+  role="region"
+  aria-label="阅读快捷操作"
+  data-blog-reader-fab
+  data-visible="false"
+  aria-hidden="true"
+  inert
+  class="fixed right-[calc(var(--spacing)*4+env(safe-area-inset-right,0px))] bottom-[calc(var(--spacing)*6+env(safe-area-inset-bottom,0px))] z-30 flex flex-col items-center gap-1 rounded-full border border-border bg-card p-1 text-card-foreground shadow-xs/5 transition-[opacity,transform] duration-(--duration-panel) ease-(--ease-out-subtle) data-[visible=false]:pointer-events-none data-[visible=false]:translate-y-2 data-[visible=false]:opacity-0 data-[visible=true]:translate-y-0 data-[visible=true]:opacity-100 motion-reduce:transition-none motion-reduce:data-[visible=false]:translate-y-0 sm:right-[calc(var(--spacing)*6+env(safe-area-inset-right,0px))] sm:bottom-[calc(var(--spacing)*8+env(safe-area-inset-bottom,0px))]"
+>
+  {
+    hasTranslation && (
+      <>
+        <button
+          type="button"
+          data-blog-lang-toggle
+          data-blog-lang-fab
+          aria-pressed="false"
+          aria-label="查看中文译文"
+          title="查看中文译文"
+          class={cn(fabButtonClass, "aria-pressed:bg-accent aria-pressed:text-foreground")}
+        >
+          <Languages aria-hidden="true" className="size-4 shrink-0" />
+        </button>
+        <span aria-hidden="true" class="w-4 border-t border-border" />
+      </>
+    )
+  }
+
+  <button
+    type="button"
+    data-blog-scroll-top
+    aria-label="回到顶部"
+    title="回到顶部"
+    class={fabButtonClass}
+  >
+    <ArrowUp aria-hidden="true" className="size-4 shrink-0" />
+  </button>
+</div>
+
+<script>
+  let cleanupFab: (() => void) | undefined;
+
+  function setupBlogReaderFab() {
+    cleanupFab?.();
+    cleanupFab = undefined;
+
+    const fab = document.querySelector<HTMLElement>("[data-blog-reader-fab]");
+    if (!fab) return;
+
+    const cleanups: Array<() => void> = [];
+
+    const scrollTopButton = fab.querySelector<HTMLButtonElement>("[data-blog-scroll-top]");
+    if (scrollTopButton) {
+      const onScrollTop = () => {
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({
+          top: 0,
+          behavior: reduceMotion ? "auto" : "smooth",
+        });
+      };
+      scrollTopButton.addEventListener("click", onScrollTop);
+      cleanups.push(() => scrollTopButton.removeEventListener("click", onScrollTop));
+    }
+
+    const article = fab.closest<HTMLElement>("[data-blog-article]") ?? document;
+    const langBar = article.querySelector<HTMLElement>("[data-blog-lang-bar]");
+
+    const setVisible = (visible: boolean) => {
+      const next = String(visible);
+      if (fab.dataset.visible === next && fab.inert === !visible) return;
+      if (
+        !visible &&
+        fab.contains(document.activeElement) &&
+        document.activeElement instanceof HTMLElement
+      ) {
+        document.activeElement.blur();
+      }
+      fab.dataset.visible = next;
+      fab.inert = !visible;
+      fab.setAttribute("aria-hidden", String(!visible));
+    };
+
+    const computeVisible = () => {
+      if (window.scrollY < 40) return false;
+      if (langBar) {
+        return langBar.getBoundingClientRect().bottom <= 64;
+      }
+      return window.scrollY >= 240;
+    };
+
+    let rafId = 0;
+    const scheduleUpdate = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
+        setVisible(computeVisible());
+      });
+    };
+
+    if (langBar && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        () => {
+          setVisible(computeVisible());
+        },
+        { rootMargin: "-64px 0px 0px 0px", threshold: 0 },
+      );
+      observer.observe(langBar);
+      cleanups.push(() => observer.disconnect());
+    }
+
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate, { passive: true });
+    cleanups.push(() => {
+      window.removeEventListener("scroll", scheduleUpdate);
+      window.removeEventListener("resize", scheduleUpdate);
+      if (rafId) {
+        window.cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+    });
+
+    setVisible(computeVisible());
+
+    cleanupFab = () => {
+      for (const fn of cleanups) fn();
+    };
+  }
+
+  setupBlogReaderFab();
+  document.addEventListener("astro:page-load", setupBlogReaderFab);
+  document.addEventListener("astro:before-swap", () => {
+    cleanupFab?.();
+    cleanupFab = undefined;
+  });
+</script>

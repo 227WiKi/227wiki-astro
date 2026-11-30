@@ -1,0 +1,83 @@
+---
+import { ArrowLeft, FileText } from "lucide-react";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogPagination from "@/components/blog/BlogPagination.astro";
+import BlogPostGrid from "@/components/blog/BlogPostGrid.astro";
+import { buttonVariants } from "@/components/ui/button";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+export async function getStaticPaths() {
+  const blog = await getBlogService();
+  const paths: {
+    params: { year: string; month: string; page: string };
+    props: { pageNumber: number };
+  }[] = [];
+  for (const { year, months } of blog.archives()) {
+    for (const { month } of months) {
+      const firstPage = blog.archivePage(year, month, 1);
+      const totalPages = firstPage?.totalPages ?? 0;
+      for (let pageNumber = 2; pageNumber <= totalPages; pageNumber++) {
+        paths.push({
+          params: { year, month, page: String(pageNumber) },
+          props: { pageNumber },
+        });
+      }
+    }
+  }
+  return paths;
+}
+
+const year = Astro.params.year;
+const month = Astro.params.month;
+if (!year || !month) {
+  throw new Error("Missing year or month parameter");
+}
+
+const { pageNumber } = Astro.props;
+const blog = await getBlogService();
+const pageData = blog.archivePage(year, month, pageNumber);
+if (!pageData) {
+  throw new Error(`Blog archive ${year}-${month} page ${pageNumber} does not exist`);
+}
+
+const monthNumber = Number(month);
+---
+
+<BlogLayout
+  title={`${year} 年 ${monthNumber} 月归档 第 ${pageNumber} 页 - Blog`}
+  description={`浏览 ${year} 年 ${monthNumber} 月发布的 22/7 成员官方博客文章，第 ${pageNumber} 页。`}
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: "归档", href: blogUrls.archives() },
+    { label: `${year} 年`, href: blogUrls.archive(year) },
+    { label: `${monthNumber} 月`, href: blogUrls.archive(year, month) },
+    { label: `第 ${pageNumber} 页`, href: blogUrls.archive(year, month, pageNumber) },
+  ]}
+  heading={`${year} 年 ${monthNumber} 月归档 第 ${pageNumber} 页`}
+  activeNav="archives"
+  urls={blogUrls}
+>
+  <div class="flex min-w-0 flex-col gap-6">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <p class="flex items-center gap-2 text-sm leading-5 text-muted-foreground tabular-nums">
+        <FileText aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+        <span>共 {pageData.totalPosts} 篇</span>
+      </p>
+      <a
+        href={blogUrls.archive(year)}
+        class={buttonVariants({ variant: "outline", size: "sm" })}
+      >
+        <ArrowLeft aria-hidden="true" className="size-3.5" />
+        <span class="tabular-nums">查看 {year} 年全部</span>
+      </a>
+    </div>
+    <BlogPostGrid posts={pageData.posts} urls={blogUrls} headingLevel="h2" />
+    <BlogPagination
+      currentPage={pageData.currentPage}
+      totalPages={pageData.totalPages}
+      hrefForPage={(page) => blogUrls.archive(year, month, page)}
+      label={`${year} 年 ${monthNumber} 月归档分页`}
+    />
+  </div>
+</BlogLayout>

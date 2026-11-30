@@ -1,0 +1,77 @@
+---
+import { FileText } from "lucide-react";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import BlogPagination from "@/components/blog/BlogPagination.astro";
+import BlogPostGrid from "@/components/blog/BlogPostGrid.astro";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+export async function getStaticPaths() {
+  const blog = await getBlogService();
+  return blog.archives().map(({ year }) => ({
+    params: { year },
+  }));
+}
+
+const year = Astro.params.year;
+if (!year) {
+  throw new Error("Missing year parameter");
+}
+
+const blog = await getBlogService();
+const pageData = blog.archivePage(year, undefined, 1);
+if (!pageData) {
+  throw new Error(`Blog archive year ${year} does not exist`);
+}
+
+const yearArchive = blog.archives().find((entry) => entry.year === year);
+const months = yearArchive?.months ?? [];
+---
+
+<BlogLayout
+  title={`${year} 年归档 - Blog`}
+  description={`浏览 ${year} 年发布的 22/7 成员官方博客文章。`}
+  breadcrumbs={[
+    { label: "Blog", href: blogUrls.home() },
+    { label: "归档", href: blogUrls.archives() },
+    { label: `${year} 年`, href: blogUrls.archive(year) },
+  ]}
+  heading={`${year} 年归档`}
+  activeNav="archives"
+  urls={blogUrls}
+>
+  <div class="flex min-w-0 flex-col gap-6">
+    <p class="flex items-center gap-2 text-sm leading-5 text-muted-foreground tabular-nums">
+      <FileText aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+      <span>共 {pageData.totalPosts} 篇</span>
+    </p>
+
+    {months.length > 0 && (
+      <nav aria-label={`${year} 年按月归档`}>
+        <ul class="flex flex-wrap gap-2">
+          {months.map((item) => (
+            <li>
+              <a
+                href={blogUrls.archive(year, item.month)}
+                class="group inline-flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm leading-5 transition-colors hover:border-foreground/20 hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none"
+              >
+                <span class="font-medium text-foreground group-hover:text-(--wiki-brand) tabular-nums">
+                  {Number(item.month)} 月
+                </span>
+                <span class="text-muted-foreground tabular-nums">{item.count} 篇</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    <BlogPostGrid posts={pageData.posts} urls={blogUrls} headingLevel="h2" />
+    <BlogPagination
+      currentPage={pageData.currentPage}
+      totalPages={pageData.totalPages}
+      hrefForPage={(page) => blogUrls.archive(year, undefined, page)}
+      label={`${year} 年归档分页`}
+    />
+  </div>
+</BlogLayout>

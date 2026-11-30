@@ -13,7 +13,7 @@ export const sectionPages = {
   radio: { title: "Radio", path: "/radio/", description: "22/7 广播节目索引。" },
   web: { title: "Web", path: "/web/", description: "22/7 网络节目与直播索引。" },
   game: { title: "Game", path: "/game/", description: "22/7 游戏档案入口。" },
-  blog: { title: "Archive", path: "/archive/blog/", description: "22/7 成员博客档案入口。" },
+  blog: { title: "Blog", path: "/blog/", description: "22/7 成员官方博客收录与浏览。" },
 } as const;
 
 export type SectionKey = keyof typeof sectionPages;
@@ -73,9 +73,9 @@ export const navigationGroups: readonly NavigationGroup[] = [
     links: [navigationLink("game")],
   },
   {
-    key: "archive",
-    label: "Archive",
-    description: "成员博客等历史资料。",
+    key: "blog",
+    label: "Blog",
+    description: "22/7 成员官方博客与历史归档。",
     links: [navigationLink("blog")],
   },
 ];

@@ -19,6 +19,8 @@ npm run build
 npm run preview
 ```
 
+博客 Markdown 的完整镜像在 `src/content/blog/`，由 `blog_spider` 的 Workflow 从博客仓库同步，构建不依赖外部仓库。读取其他目录时设置 `BLOG_POSTS_DIR`，`BLOG_DATA_MODE=fixture npm run dev` 只加载少量样例。正式构建需要完整数据，固定版本、审计命令及查询接口见 [Blog 数据层文档](docs/blog-data-model.md)。
+
 ## Live Detail 头像与成员卡预览
 
 `src/config/member-avatars.ts` 管理 Live Detail 与成员卡 demo 的专用方形头像：
@@ -67,7 +69,7 @@ npx shadcn@latest add @coss/button @coss/card @coss/dialog @coss/colors-neutral 
 | `/discography/releases/1st-single/`、`/discography/releases/1st-album/` | 0 scripts、0 islands |
 | 三个 `/discography/songs/[slug]/` 详情页 | 0 scripts、0 islands |
 | `/live/`、`/anime/`、`/tv/`、`/radio/`、`/web/` | 0 scripts、0 islands |
-| `/game/`、`/archive/blog/`、`/404.html` | 0 scripts、0 islands |
+| `/game/`、`/blog/`、`/404.html` | 0 scripts、0 islands |
 | `/lab/ui/` | 1 个 `CossDialogProbe` React island，`client:idle` |
 
 `/lab/ui/` 不在主导航中，专门验证 Coss Button + Dialog 的客户端交互。它在构建时仍生成 HTML，浏览器空闲后仅激活 probe。`dist/_astro/` 中存在 React / Dialog bundle 不代表普通页面加载它：普通路由没有脚本或 hydration 入口。

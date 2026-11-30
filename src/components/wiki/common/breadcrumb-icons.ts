@@ -1,7 +1,7 @@
 // Section paths that breadcrumbs show as an icon instead of a word. The word stays
 // as the accessible name and tooltip; entity titles (songs, Releases, Lives) stay text.
 import {
-  Archive, Clapperboard, Disc3, Drama, Gamepad2, Globe, Music, Radio, Ticket, Tv, Users, type LucideIcon,
+  BookOpen, Clapperboard, Disc3, Drama, Gamepad2, Globe, Music, Radio, Ticket, Tv, Users, type LucideIcon,
 } from "lucide-react";
 
 export const breadcrumbIcons: Readonly<Record<string, LucideIcon>> = {
@@ -15,5 +15,5 @@ export const breadcrumbIcons: Readonly<Record<string, LucideIcon>> = {
   "/radio/": Radio,
   "/web/": Globe,
   "/game/": Gamepad2,
-  "/archive/blog/": Archive,
+  "/blog/": BookOpen,
 };

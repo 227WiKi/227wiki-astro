@@ -1,0 +1,48 @@
+---
+import { getCollection } from "astro:content";
+import BlogHomeView from "@/components/blog/BlogHomeView.astro";
+import BlogLayout from "@/components/blog/BlogLayout.astro";
+import { sectionPages } from "@/config/site";
+import { resourceUrl } from "@/lib/assets";
+import { getBlogService } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
+
+const [blog, memberEntries] = await Promise.all([
+  getBlogService(),
+  getCollection("members"),
+]);
+
+const memberById = new Map(memberEntries.map((entry) => [entry.id, entry.data]));
+const members = blog.members().map((member) => {
+  const data = memberById.get(member.id);
+  const photoPath = data?.avatar ?? data?.officialPhotos[0]?.path;
+  return {
+    ...member,
+    photoUrl: photoPath ? resourceUrl(photoPath) : undefined,
+  };
+});
+
+const featured = blog.featured();
+const recommendations = blog.recommendations("homepage");
+const firstPage = blog.page(1);
+if (!firstPage) throw new Error("Missing first Blog page");
+const archives = blog.archives();
+---
+
+<BlogLayout
+  title={sectionPages.blog.title}
+  description={sectionPages.blog.description}
+  breadcrumbs={[{ label: sectionPages.blog.title, href: blogUrls.home() }]}
+  activeNav="home"
+  urls={blogUrls}
+>
+  <h1 class="sr-only">{sectionPages.blog.title}</h1>
+  <BlogHomeView
+    featured={featured}
+    recommendations={recommendations}
+    firstPage={firstPage}
+    members={members}
+    archives={archives}
+    urls={blogUrls}
+  />
+</BlogLayout>
