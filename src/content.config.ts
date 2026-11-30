@@ -1,3 +1,4 @@
+import { blogLoader } from "../scripts/lib/blog/loader";
 import { defineCollection } from "astro:content";
 import { file, glob } from "astro/loaders";
 import { z } from "astro/zod";
@@ -230,4 +231,19 @@ const webPrograms = defineCollection({ loader: file("./src/content/web/programs.
 const webEpisodes = defineCollection({ loader: file("./src/content/web/episodes.json"), schema: webEpisodeSchema });
 const webArchives = defineCollection({ loader: file("./src/content/web/archives.json"), schema: webArchiveSchema });
 
-export const collections = { members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople, radioPrograms, radioEpisodes, animeWorks, animeEpisodes, webPrograms, webEpisodes, webArchives };
+const blogPosts = defineCollection({
+  loader: blogLoader,
+  schema: z.object({
+    id: z.string().regex(/^[0-9a-f]{32}$/),
+    title: z.string(),
+    date: z.iso.date(),
+    author: z.string().min(1),
+    otherAuthorNames: z.array(z.string()),
+    description: z.string().optional(),
+    cover: z.string().optional(),
+    originalHtml: z.string().min(1),
+    translatedHtml: z.string().min(1).optional(),
+  }),
+});
+
+export const collections = { blogPosts, members, releases, songs, songLyrics, liveEvents, tvPrograms, tvSeasons, tvEpisodes, tvPeople, radioPrograms, radioEpisodes, animeWorks, animeEpisodes, webPrograms, webEpisodes, webArchives };
