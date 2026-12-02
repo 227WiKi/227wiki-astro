@@ -323,66 +323,7 @@ const wikiNavLinkClass = "rounded-lg px-3 py-2 text-sm font-medium text-muted-fo
 </style>
 
 <script>
-  import type { TransitionBeforeSwapEvent } from "astro:transitions/client";
+  import { initBlogHeader } from "@/lib/blog-client";
 
-  function closeOpenMenus(root: HTMLElement) {
-    root.querySelectorAll<HTMLDetailsElement>("details[open]").forEach((menu) => {
-      menu.open = false;
-    });
-    root.querySelectorAll<HTMLElement>("[popover]").forEach((el) => {
-      if (typeof el.hidePopover === "function" && el.matches(":popover-open")) {
-        el.hidePopover();
-      }
-    });
-  }
-
-  function setupNavSwitch() {
-    const stage = document.querySelector<HTMLElement>("[data-nav-mode]");
-    const blogBar = stage?.querySelector<HTMLElement>('[data-nav-bar="blog"]');
-    const wikiBar = stage?.querySelector<HTMLElement>('[data-nav-bar="wiki"]');
-    const toWiki = blogBar?.querySelector<HTMLButtonElement>('[data-nav-switch="wiki"]');
-    const toBlog = wikiBar?.querySelector<HTMLButtonElement>('[data-nav-switch="blog"]');
-    if (!stage || !blogBar || !wikiBar || !toWiki || !toBlog || stage.hasAttribute("data-nav-ready")) return;
-
-    stage.setAttribute("data-nav-ready", "");
-    toWiki.hidden = false;
-
-    function switchTo(mode: "blog" | "wiki", next: HTMLElement, previous: HTMLElement, focusTarget: HTMLButtonElement) {
-      closeOpenMenus(previous);
-      next.inert = false;
-      next.removeAttribute("aria-hidden");
-      stage?.setAttribute("data-nav-mode", mode);
-      toWiki?.setAttribute("aria-expanded", String(mode === "wiki"));
-      toBlog?.setAttribute("aria-expanded", String(mode === "blog"));
-      focusTarget.focus({ preventScroll: true });
-      previous.inert = true;
-      previous.setAttribute("aria-hidden", "true");
-    }
-
-    toWiki.addEventListener("click", () => switchTo("wiki", wikiBar, blogBar, toBlog));
-    toBlog.addEventListener("click", () => switchTo("blog", blogBar, wikiBar, toWiki));
-  }
-
-  function navMode(doc: Document) {
-    return doc.querySelector<HTMLElement>("[data-nav-mode]")?.dataset.navMode === "blog" ? "blog" : "wiki";
-  }
-
-  document.addEventListener("astro:before-swap", (event: TransitionBeforeSwapEvent) => {
-    const { newDocument } = event;
-    const toWiki = newDocument.querySelector<HTMLButtonElement>('[data-nav-switch="wiki"]');
-    // Reserve the button's space before the browser captures the incoming header.
-    if (toWiki) toWiki.hidden = false;
-
-    const fromMode = navMode(document);
-    const toMode = navMode(newDocument);
-    const root = newDocument.documentElement;
-    if (fromMode === toMode) {
-      delete root.dataset.headerTransition;
-    } else {
-      root.dataset.headerTransition = `to-${toMode}`;
-    }
-  });
-  document.addEventListener("astro:after-swap", setupNavSwitch);
-  document.addEventListener("astro:page-load", setupNavSwitch);
-  setupNavSwitch();
+  initBlogHeader();
 </script>

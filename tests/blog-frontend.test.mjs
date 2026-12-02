@@ -137,6 +137,8 @@ test("Built Blog pages retain native menus and prioritize their leading images w
 }, () => {
   const home = readDoc("blog/index.html");
   const detail = readDoc("blog/posts/a37409d244b2e2633cf15f05e5b79a4c/index.html");
+  assert.equal(descendants(detail, (node) => node.tagName === "script" && attr(node, "src") === undefined
+    && /data-blog-(?:lang-bound|bilingual)/.test(textOf(node))).length, 0);
   for (const doc of [home, detail]) {
     assert.equal(descendants(doc, (node) => node.tagName === "astro-island").length, 0);
     const [blogBar] = descendants(doc, (node) => attr(node, "data-nav-bar") === "blog");

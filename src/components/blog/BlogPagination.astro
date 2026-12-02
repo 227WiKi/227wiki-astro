@@ -117,40 +117,9 @@ const pageTemplate = show
 )}
 
 <script>
-  import { navigate } from "astro:transitions/client";
+  import { initBlogPageJump } from "@/lib/blog-client";
 
-  function setupBlogPageJump() {
-    document.querySelectorAll<HTMLFormElement>("form[data-blog-page-jump]").forEach((form) => {
-      if (form.dataset.blogPageJumpBound) return;
-      const input = form.querySelector<HTMLInputElement>('input[name="page"]');
-      const { pageFirst, pageTemplate, totalPages } = form.dataset;
-      if (!input || !pageFirst || !pageTemplate?.includes("__PAGE__") || !totalPages) return;
-      const max = Number(totalPages);
-
-      form.dataset.blogPageJumpBound = "true";
-      input.addEventListener("input", () => {
-        input.setCustomValidity("");
-      });
-      form.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const raw = input.value.trim();
-        const validDigits = /^\d+$/.test(raw);
-        const page = validDigits ? Number(raw) : NaN;
-        if (!validDigits || !Number.isSafeInteger(page) || page < 1 || page > max) {
-          input.setCustomValidity(`请输入 1 到 ${max} 之间的页码`);
-          input.reportValidity();
-          return;
-        }
-        input.setCustomValidity("");
-        const target = page === 1 ? pageFirst : pageTemplate.replace("__PAGE__", String(page));
-        navigate(target);
-      });
-      form.hidden = false;
-    });
-  }
-
-  setupBlogPageJump();
-  document.addEventListener("astro:page-load", setupBlogPageJump);
+  initBlogPageJump();
 </script>
 
 <style>

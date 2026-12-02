@@ -64,31 +64,7 @@ const hasHeaderSlot = Astro.slots.has("header");
 </BaseLayout>
 
 <script>
-  import { defaultBlogCover } from "@/config/blog";
+  import { initBlogImageFallback } from "@/lib/blog-client";
 
-  const fallbackSelector = "img[data-blog-cover], .blog-prose img";
-
-  function useFallback(img: HTMLImageElement) {
-    if (img.dataset.fallbackApplied) return;
-    img.dataset.fallbackApplied = "true";
-    img.removeAttribute("srcset");
-    if (img.getAttribute("src") !== defaultBlogCover) img.src = defaultBlogCover;
-  }
-
-  function sweepFailedImages() {
-    document.querySelectorAll<HTMLImageElement>(fallbackSelector).forEach((img) => {
-      if (img.complete && img.naturalWidth === 0 && (img.getAttribute("src") || img.getAttribute("srcset"))) {
-        useFallback(img);
-      }
-    });
-  }
-
-  // The bundled Astro module runs once per document, even across ClientRouter swaps.
-  document.addEventListener("error", (event) => {
-    if (event.target instanceof HTMLImageElement && event.target.matches(fallbackSelector)) {
-      useFallback(event.target);
-    }
-  }, true);
-  document.addEventListener("astro:page-load", sweepFailedImages);
-  sweepFailedImages();
+  initBlogImageFallback();
 </script>

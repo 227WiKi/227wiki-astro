@@ -63,6 +63,10 @@ const canonicalUrl = canonicalUrlProp ?? new URL(Astro.url.pathname, siteUrl).hr
       <SiteFooter />
     </div>
     <script>
+      import { initBlogClient } from "@/lib/blog-client";
+
+      initBlogClient();
+
       function setupAnimatedDisclosures() {
         document.querySelectorAll("details:has(.disclosure-content)").forEach((details) => {
           const summary = details.querySelector("summary");
@@ -93,6 +97,7 @@ const canonicalUrl = canonicalUrlProp ?? new URL(Astro.url.pathname, siteUrl).hr
       }
 
       setupAnimatedDisclosures();
+      document.addEventListener("astro:after-swap", setupAnimatedDisclosures);
       document.addEventListener("astro:page-load", setupAnimatedDisclosures);
     </script>
   </body>
