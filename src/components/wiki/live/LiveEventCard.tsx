@@ -1,11 +1,12 @@
 // One LiveEvent on the Live index. Same card structure as the program index
-// card (ProgramCard): optional top poster inset 8px on three sides with a
+// card (ProgramCard): top poster (site placeholder when absent) inset 8px on three sides with a
 // concentric radius, brand title reserved at two lines, 14px field icons.
 // Follows docs/ui-rules.md; listed in RULED_FILES in tests/ui-rules.test.mjs.
 import type { CollectionEntry } from "astro:content";
 import { CalendarDays, MapPin } from "lucide-react";
 import { Badge, type BadgeProps } from "@/components/ui/badge";
 import { Card, CardPanel } from "@/components/ui/card";
+import { defaultBlogCover } from "@/config/blog";
 import { resourceUrl } from "@/lib/assets";
 import { deriveLiveEvent, formatLiveDateRange, liveKindLabel } from "@/lib/live";
 
@@ -24,9 +25,9 @@ export function LiveEventCard({ event: { id, data } }: { event: Pick<CollectionE
       className="group w-full min-w-0 rounded-2xl outline-none transition-colors hover:border-foreground/20 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none"
     >
       <CardPanel className="flex min-w-0 flex-1 flex-col gap-4 p-4">
-        {data.poster && <div className="-mx-2 -mt-2">
+        <div className="-mx-2 -mt-2">
           <img
-            src={resourceUrl(data.poster)}
+            src={data.poster ? resourceUrl(data.poster) : defaultBlogCover}
             alt=""
             width={1920}
             height={1080}
@@ -34,7 +35,7 @@ export function LiveEventCard({ event: { id, data } }: { event: Pick<CollectionE
             decoding="async"
             className="aspect-video w-full rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*2-1px))] bg-muted object-cover"
           />
-        </div>}
+        </div>
         <div className="flex min-w-0 flex-col gap-1">
           <h3 lang="ja" title={data.titleJa} className="line-clamp-2 [min-block-size:2.5rem] font-heading text-base leading-5 font-medium text-(--wiki-brand) underline-offset-4 group-hover:underline [overflow-wrap:anywhere]">
             {data.titleJa}
