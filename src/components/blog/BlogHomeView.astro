@@ -113,25 +113,27 @@ const iconClass = "size-3.5 shrink-0 text-muted-foreground";
         {hasRecommendations && (
           <section aria-label="推荐阅读" class="flex min-w-0 flex-col">
             <Card className="min-w-0 flex-1">
-              <ol class="flex flex-1 flex-col divide-y px-4">
+              <ol class="flex flex-1 flex-col divide-y px-2">
                 {recommendations.map((post) => (
-                  <li class="flex min-w-0 flex-1 items-center py-2">
+                  <li class="flex min-w-0 flex-1 items-stretch py-2">
                     <a
                       href={urls.post(post.id)}
                       aria-label={post.title ? undefined : `${post.author} ${post.date} 博客文章`}
-                      class="group flex w-full min-w-0 items-center gap-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                      class="group flex w-full min-w-0 flex-1 items-stretch gap-3 rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*2-1px))] pe-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                     >
-                      <img
-                        data-blog-cover=""
-                        src={post.cover ?? defaultBlogCover}
-                        alt=""
-                        width={96}
-                        height={54}
-                        loading="lazy"
-                        decoding="async"
-                        class="aspect-video w-24 shrink-0 rounded-lg bg-muted object-cover"
-                      />
-                      <div class="flex min-w-0 flex-col gap-1">
+                      <div class="relative w-28 min-h-14 shrink-0 self-stretch overflow-hidden rounded-[max(0px,calc(var(--radius-2xl)-var(--spacing)*2-1px))] bg-muted sm:w-32">
+                        <img
+                          data-blog-cover=""
+                          src={post.cover ?? defaultBlogCover}
+                          alt=""
+                          width={128}
+                          height={72}
+                          loading="lazy"
+                          decoding="async"
+                          class="absolute inset-0 size-full object-cover object-center"
+                        />
+                      </div>
+                      <div class="flex min-w-0 flex-1 flex-col justify-center gap-1 py-1">
                         {post.title && (
                           <h2 lang="ja" title={post.title} class="line-clamp-2 text-base leading-5 font-medium text-(--wiki-brand) underline-offset-4 transition-[color] duration-(--duration-fast) group-hover:underline motion-reduce:transition-none [overflow-wrap:anywhere]">
                             {post.title}
