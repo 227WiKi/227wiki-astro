@@ -1,0 +1,71 @@
+---
+import { ArrowRight, CalendarDays } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { Card, CardPanel } from "@/components/ui/card";
+import { defaultBlogCover } from "@/config/blog";
+import type { latestResponse } from "@/lib/blog-api";
+import { MemberRecentBlogsScroller } from "./MemberRecentBlogsScroller";
+
+interface Props {
+  posts: ReadonlyArray<ReturnType<typeof latestResponse>["posts"][number]>;
+  memberName: string;
+  memberBlogHref: string;
+}
+
+const { posts, memberName, memberBlogHref } = Astro.props;
+---
+
+<section aria-labelledby="recent-blog" class="mb-6 flex min-w-0 flex-col gap-4 border-t border-border pt-6">
+  <div class="flex flex-wrap items-center justify-between gap-4">
+    <h2 id="recent-blog" class="m-0 font-heading text-xl font-semibold tracking-tight text-foreground sm:text-2xl">最近博客</h2>
+    <a
+      href={memberBlogHref}
+      aria-label={`查看更多 ${memberName} 的博客`}
+      class={buttonVariants({ variant: "outline", size: "sm", className: "motion-reduce:transition-none" })}
+    >
+      <span>查看更多</span>
+      <ArrowRight aria-hidden="true" className="size-3.5 shrink-0" />
+    </a>
+  </div>
+  <MemberRecentBlogsScroller client:visible>
+    <ol role="list" class="m-0 flex list-none items-stretch gap-3 p-0">
+      {posts.map((post) => (
+        <li class="m-0 flex min-w-68 flex-1 shrink-0">
+          <a
+            href={post.href}
+            aria-label={post.title ? undefined : `${post.author} ${post.date} 博客文章`}
+            class="group flex min-w-0 flex-1 rounded-xl no-underline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring"
+          >
+            <Card className="w-full min-w-0 rounded-xl before:rounded-[calc(var(--radius-xl)-1px)] transition-[border-color] duration-(--duration-fast) group-hover:border-foreground/20 motion-reduce:transition-none">
+              <CardPanel className="flex min-w-0 flex-1 items-stretch gap-3 p-2 pe-4">
+                <div class="relative w-28 min-h-16 shrink-0 self-stretch overflow-hidden rounded-[max(0px,calc(var(--radius-xl)-var(--spacing)*2-1px))] bg-muted">
+                  <img
+                    data-blog-cover=""
+                    src={post.cover ?? defaultBlogCover}
+                    alt=""
+                    width={112}
+                    height={64}
+                    loading="lazy"
+                    decoding="async"
+                    class="absolute inset-0 size-full object-cover object-center"
+                  />
+                </div>
+                <div class="flex min-w-0 flex-1 flex-col justify-center gap-1 py-1">
+                  {post.title && (
+                    <span lang="ja" title={post.title} class="line-clamp-2 text-sm leading-4 font-medium text-(--wiki-brand) underline-offset-4 group-hover:underline group-focus-visible:underline [overflow-wrap:anywhere]">
+                      {post.title}
+                    </span>
+                  )}
+                  <span class="inline-flex items-center gap-1 text-xs leading-4 text-muted-foreground tabular-nums">
+                    <CalendarDays aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
+                    <time datetime={post.date}>{post.date}</time>
+                  </span>
+                </div>
+              </CardPanel>
+            </Card>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </MemberRecentBlogsScroller>
+</section>

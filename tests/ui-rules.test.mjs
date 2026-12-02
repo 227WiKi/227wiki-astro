@@ -68,6 +68,8 @@ export const RULED_FILES = [
   "src/components/wiki/common/PageHeader.astro",
   "src/components/site/StaticHeaderNav.astro",
   "src/components/wiki/member/VoiceSampleReferences.astro",
+  "src/components/wiki/member/MemberRecentBlogs.astro",
+  "src/components/wiki/member/MemberRecentBlogsScroller.tsx",
   "src/components/wiki/song/SongLiveHistory.astro",
   "src/components/wiki/song/SongLiveHistoryYear.astro",
   "src/components/wiki/song/SongLiveCard.tsx",

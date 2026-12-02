@@ -3,16 +3,18 @@
 interface Props {
   infoboxWidth?: "default" | "wide";
   infoboxPlacement?: "before-content" | "after-content";
+  showAfterMain?: boolean;
 }
 
-const { infoboxWidth = "default", infoboxPlacement = "before-content" } = Astro.props;
+const { infoboxWidth = "default", infoboxPlacement = "before-content", showAfterMain = true } = Astro.props;
 const hasContext = Astro.slots.has("context");
 const hasInfobox = Astro.slots.has("infobox");
+const hasAfterMain = showAfterMain && Astro.slots.has("after-main");
 const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
 ---
 
 <div
-  class:list={["article-layout", { "has-context": hasContext, "has-infobox": hasInfobox }]}
+  class:list={["article-layout", { "has-context": hasContext, "has-infobox": hasInfobox, "has-after-main": hasAfterMain }]}
   style={`--article-infobox-width: ${articleInfoboxWidth}`}
 >
   <div class="article-header min-w-0 flex flex-col gap-6">
@@ -22,6 +24,7 @@ const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
   {hasContext && <div class="article-context min-w-0"><slot name="context" /></div>}
   <div class="article-main min-w-0"><slot /></div>
   {hasInfobox && infoboxPlacement === "after-content" && <div class="article-infobox min-w-0"><slot name="infobox" /></div>}
+  {hasAfterMain && <div class="article-after-main min-w-0"><slot name="after-main" /></div>}
 </div>
 <slot name="toc" />
 
@@ -39,6 +42,7 @@ const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
       grid-template-rows: auto auto 1fr;
       align-items: start;
     }
+    .article-layout.has-after-main { grid-template-rows: auto auto 1fr auto; }
     .article-layout.has-infobox {
       grid-template-columns: minmax(0, 1fr) var(--article-infobox-width);
       column-gap: 2rem;
@@ -47,6 +51,7 @@ const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
     .article-context { grid-area: 2 / 1; }
     .article-main { grid-area: 3 / 1; }
     .article-infobox { grid-area: 1 / 2 / 4 / 3; align-self: stretch; }
+    .article-after-main { grid-area: 4 / 1 / 5 / -1; }
   }
 
   @media (min-width: 80rem) {
@@ -60,5 +65,7 @@ const articleInfoboxWidth = infoboxWidth === "wide" ? "20rem" : "17.5rem";
     .has-context > .article-main { grid-area: 2 / 2 / 4 / 3; }
     .has-context > .article-context { grid-area: 1 / 1 / 4 / 2; align-self: stretch; }
     .has-context > .article-infobox { grid-column: 3; }
+    .has-context.has-after-main > .article-context { grid-row-end: 5; }
+    .has-context > .article-after-main { grid-column-start: 2; }
   }
 </style>

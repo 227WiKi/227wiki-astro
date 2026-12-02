@@ -20,6 +20,48 @@ function descendants(node, predicate) {
 const hasBuild = fs.existsSync(new URL("blog/index.html", dist));
 const readDoc = (relative) => parse(fs.readFileSync(new URL(relative, dist), "utf8"));
 
+test("Member articles show up to three recent blog cards in API order before their references", {
+  skip: !hasBuild && "Run the full build to check Blog output",
+}, () => {
+  const cases = [
+    { memberId: "mao", count: 3, hasFootnotes: true },
+    { memberId: "nagomi", count: 3, hasFootnotes: true, hasSources: true },
+    { memberId: "emma", count: 2 },
+    { memberId: "mei", count: 0 },
+  ];
+  for (const { memberId, count, hasFootnotes, hasSources } of cases) {
+    const doc = readDoc(`member/${memberId}/index.html`);
+    const [afterMain] = descendants(doc, (node) => (attr(node, "class") ?? "").split(/\s+/).includes("article-after-main"));
+    if (count === 0) {
+      assert.equal(afterMain, undefined, `${memberId} should have no after-main section`);
+      assert.equal(descendants(doc, (node) => attr(node, "id") === "recent-blog").length, 0);
+      continue;
+    }
+
+    const [recentBlogs] = descendants(afterMain, (node) => attr(node, "aria-labelledby") === "recent-blog");
+    assert.ok(recentBlogs, `${memberId} should have recent blogs below the article`);
+    const [heading] = descendants(recentBlogs, (node) => node.tagName === "h2" && attr(node, "id") === "recent-blog");
+    assert.ok(heading);
+    const content = descendants(afterMain, (node) => node.tagName !== undefined);
+    if (hasFootnotes) {
+      const footnoteIndex = content.findIndex((node) => attr(node, "data-footnotes") !== undefined);
+      assert.ok(footnoteIndex > content.indexOf(heading), `${memberId}: footnotes should follow recent blogs`);
+    }
+    if (hasSources) {
+      const sourceIndex = content.findIndex((node) => attr(node, "id") === "资料来源");
+      assert.ok(sourceIndex > content.indexOf(heading), `${memberId}: source notes should follow recent blogs`);
+    }
+    const [moreLink, ...articleLinks] = descendants(recentBlogs, (node) => node.tagName === "a");
+    assert.equal(attr(moreLink, "href"), blogUrls.member(memberId));
+    assert.equal(textOf(moreLink).trim(), "查看更多");
+    assert.equal(descendants(recentBlogs, (node) => attr(node, "data-slot") === "card").length, count);
+
+    const api = JSON.parse(fs.readFileSync(new URL(`api/blog/member/${memberId}/latest.json`, dist), "utf8"));
+    const postHrefs = api.posts.slice(0, 3).map((post) => post.href);
+    assert.deepEqual(articleLinks.map((node) => attr(node, "href")), postHrefs);
+  }
+});
+
 test("Blog detail shows only configured covers while listing cards still use the fallback", {
   skip: !hasBuild && "Run the full build to check Blog output",
 }, () => {

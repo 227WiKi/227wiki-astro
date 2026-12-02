@@ -1,5 +1,6 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
+import { parseFragment } from "parse5";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import WikiArticleLayout from "@/components/wiki/article/WikiArticleLayout.astro";
 import ContextNav from "@/components/wiki/article/ContextNav.astro";
@@ -8,9 +9,13 @@ import MemberHitokoto from "@/components/wiki/member/MemberHitokoto.astro";
 import VoiceSampleReferences from "@/components/wiki/member/VoiceSampleReferences.astro";
 import MemberVoiceSamples from "@/components/wiki/member/MemberVoiceSamples.astro";
 import MemberChronology from "@/components/wiki/member/MemberChronology.astro";
+import MemberRecentBlogs from "@/components/wiki/member/MemberRecentBlogs.astro";
 import { MemberBreadcrumbs } from "@/components/wiki/member/MemberBreadcrumbs";
 import MemberInfobox from "@/components/wiki/member/MemberInfobox.astro";
 import WikiArticle from "@/components/wiki/WikiArticle.astro";
+import { latestResponse } from "@/lib/blog-api";
+import { getLatestBlogPostsByMember } from "@/lib/blog-content";
+import { blogUrls } from "@/lib/blog-urls";
 import { getMemberSignatureSvg } from "@/lib/signatures";
 
 interface Props {
@@ -29,8 +34,30 @@ export async function getStaticPaths() {
 const { member } = Astro.props;
 const displayName = member.data.nameJa;
 const primaryName = member.data.nameJa;
-const { Content, headings } = await render(member);
-const siblings = await getCollection("members");
+const [{ Content, headings }, siblings, recentBlogMetadata] = await Promise.all([
+  render(member),
+  getCollection("members"),
+  getLatestBlogPostsByMember(member.id, 3),
+]);
+const recentBlogPosts = latestResponse(recentBlogMetadata, blogUrls).posts;
+const hasRecentBlogs = recentBlogPosts.length > 0;
+const referenceHeadingIds = new Set(["资料来源", "参考资料"]);
+const bodyHtml = member.rendered?.html ?? "";
+// Use offsets from the rendered Markdown so footnote anchors and source markup stay intact.
+const referenceStart = hasRecentBlogs && bodyHtml
+  ? parseFragment(bodyHtml, { sourceCodeLocationInfo: true }).childNodes.find((node) =>
+      "tagName" in node && (
+        (node.tagName === "h2" && node.attrs.some(({ name, value }) => name === "id" && referenceHeadingIds.has(value))) ||
+        (node.tagName === "section" && node.attrs.some(({ name }) => name === "data-footnotes"))
+      ))?.sourceCodeLocation?.startOffset
+  : undefined;
+const bodyBeforeReferences = referenceStart === undefined ? undefined : bodyHtml.slice(0, referenceStart);
+const bodyReferences = referenceStart === undefined ? undefined : bodyHtml.slice(referenceStart);
+const tocHeadings = [...headings];
+if (hasRecentBlogs) {
+  const index = tocHeadings.findIndex(({ depth, slug }) => depth === 2 && referenceHeadingIds.has(slug));
+  tocHeadings.splice(index === -1 ? tocHeadings.length : index, 0, { depth: 2, slug: "recent-blog", text: "最近博客" });
+}
 const contextItems = siblings
   .sort((a, b) => (a.data.nameZh ?? a.data.nameJa).localeCompare(b.data.nameZh ?? b.data.nameJa, "zh-CN"))
   .map((entry) => ({
@@ -42,7 +69,7 @@ const signatureSvg = getMemberSignatureSvg(member.data.signature);
 ---
 
 <BaseLayout title={displayName} description={`${displayName}的 22/7 成员资料。`} wide>
-  <WikiArticleLayout infoboxWidth="wide">
+  <WikiArticleLayout infoboxWidth="wide" showAfterMain={hasRecentBlogs}>
     <ContextNav slot="context" title="成员" collapsedLabel="其他成员" items={contextItems} />
     <div slot="header" class="min-w-0">
       <h1 class="sr-only">{primaryName}</h1>
@@ -69,9 +96,22 @@ const signatureSvg = getMemberSignatureSvg(member.data.signature);
         timeline={member.data.timeline}
         themeColor={member.data.themeColor}
       />
-      <Content />
-      <VoiceSampleReferences sets={member.data.voiceSampleSets} existingContent={member.body} />
+      {bodyBeforeReferences === undefined ? <Content /> : <Fragment set:html={bodyBeforeReferences} />}
+      {!hasRecentBlogs && <VoiceSampleReferences sets={member.data.voiceSampleSets} existingContent={member.body} />}
     </WikiArticle>
-    <FloatingTOC slot="toc" headings={headings} />
+    <Fragment slot="after-main">
+      <MemberRecentBlogs
+        posts={recentBlogPosts}
+        memberName={primaryName}
+        memberBlogHref={blogUrls.member(member.id)}
+      />
+      {(bodyReferences !== undefined || member.data.voiceSampleSets?.length > 0) && (
+        <WikiArticle>
+          {bodyReferences !== undefined && <Fragment set:html={bodyReferences} />}
+          <VoiceSampleReferences sets={member.data.voiceSampleSets} existingContent={member.body} />
+        </WikiArticle>
+      )}
+    </Fragment>
+    <FloatingTOC slot="toc" headings={tocHeadings} />
   </WikiArticleLayout>
 </BaseLayout>
