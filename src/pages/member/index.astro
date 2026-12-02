@@ -11,15 +11,43 @@ members.sort((a, b) => {
   const nameB = b.data.nameZh ?? b.data.nameJa;
   return nameA.localeCompare(nameB, "zh-CN");
 });
+
+const groups = [
+  {
+    id: "active-members",
+    title: "现役成员",
+    items: members.filter(({ data }) => data.status === "active" && Boolean(data.characterRole?.name)),
+  },
+  {
+    id: "third-generation-members",
+    title: "三期生",
+    items: members.filter(({ data }) => data.status === "active" && !data.characterRole?.name),
+  },
+  {
+    id: "graduated-members",
+    title: "毕业成员",
+    items: members.filter(({ data }) => data.status === "graduated"),
+  },
+];
 ---
 
 <BaseLayout title="Member" description="22/7 成员索引。" wide>
-  <div class="flex flex-col gap-8">
+  <div class="flex min-w-0 flex-col gap-8">
     <Breadcrumbs items={[{ label: "Member", href: "/member/" }]} />
     <PageHeader title="Member" />
 
-    <div class="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 xl:grid-cols-4 lg:gap-6">
-      {members.map((member) => <MemberCard member={member} />)}
+    <div class="flex min-w-0 flex-col gap-10">
+      {groups.map((group) => (
+        <section aria-labelledby={group.id} class="flex min-w-0 flex-col gap-4">
+          <h2 id={group.id} class="flex items-baseline gap-3 font-heading text-xl font-semibold tracking-tight sm:text-2xl">
+            <span>{group.title}</span>
+            <span class="font-sans text-sm font-normal tabular-nums text-muted-foreground">{group.items.length}</span>
+          </h2>
+          <div class="grid grid-cols-2 gap-4 md:grid-cols-3 lg:gap-6 xl:grid-cols-4">
+            {group.items.map((member, index) => <MemberCard member={member} priority={group.id === "active-members" && index < 4} />)}
+          </div>
+        </section>
+      ))}
     </div>
   </div>
 </BaseLayout>
